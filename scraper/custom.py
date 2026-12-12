@@ -174,11 +174,11 @@ def rmk(src, s, ctx):
                     continue
                 tr = a.find_parent("tr") or a.find_parent("li") or a.parent
                 loc_el = tr.select_one(".jobLocation, [class*='jobLocation'], [class*='location']") if tr else None
-                row = tr.get_text(" ", strip=True).replace(a.get_text(" ", strip=True), "")[:300] if tr else ""
+                rowtext = tr.get_text(" ", strip=True).replace(a.get_text(" ", strip=True), "")[:300] if tr else ""
                 date_el = tr.select_one(".jobDate, [class*='jobDate']") if tr else None
                 out[href] = Job(title=a.get_text(" ", strip=True), url=href,
                                 ext_id=href.rstrip("/").split("/")[-1],
-                                locations=[loc_el.get_text(" ", strip=True) if loc_el else "", row,
+                                locations=[loc_el.get_text(" ", strip=True) if loc_el else "", rowtext,
                                            re.sub(r"[-_/]+", " ", href.split("/job/")[-1])],
                                 posted=date_el.get_text(" ", strip=True) if date_el else "")
                 n += 1

@@ -59,6 +59,8 @@ def run_source(firm, src, key, renderer=None):
     t0 = time.time()
     ctx = Ctx(firm, renderer)
     res = {"firm": firm["name"], "ft": firm.get("type", ""), "key": key, "adapter": src["adapter"]}
+    if src.get("disabled"):              # a site that refuses automated access is not asked again
+        return res | {"ok": False, "jobs": [], "error": f"disabled: {src['disabled']}", "ms": 0, "warn": []}
     try:
         jobs = REGISTRY[src["adapter"]](src, session(), ctx)
         res.update(ok=True, jobs=jobs)

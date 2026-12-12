@@ -206,7 +206,7 @@ firms:
     type: hedge fund
     careers: https://www.jainglobal.com/careers
     sources:
-      - {adapter: workday, url: "https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite"}
+      - {adapter: workday, url: "https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite", disabled: "Workday refuses automated access from GitHub servers"}
   - name: Balyasny
     type: hedge fund
     careers: https://www.bamfunds.com/careers
@@ -249,12 +249,12 @@ firms:
     type: bank
     careers: https://jobs.citi.com/
     sources:
-      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", search: [graduate, intern]}
+      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", disabled: "Workday refuses automated access from GitHub servers", search: [graduate, intern]}
   - name: Barclays
     type: bank
     careers: https://search.jobs.barclays/
     sources:
-      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", search: [graduate, internship]}
+      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", disabled: "Workday refuses automated access from GitHub servers", search: [graduate, internship]}
   - name: Deutsche Bank
     type: bank
     careers: https://careers.db.com/students-graduates/
@@ -310,8 +310,6 @@ firms:
   - name: Standard Chartered
     type: bank
     careers: https://www.sc.com/en/careers/
-    sources:
-      - {adapter: rmk, base: "https://jobs.standardchartered.com", search: [graduate, intern, analyst]}
   - name: Macquarie
     type: bank
     careers: https://www.macquarie.com/careers
@@ -369,7 +367,7 @@ firms:
     type: asset manager
     careers: https://www.pimco.com/gbl/en/careers
     sources:
-      - {adapter: workday, url: "https://pimco.wd1.myworkdayjobs.com/pimco-careers"}
+      - {adapter: workday, url: "https://pimco.wd1.myworkdayjobs.com/pimco-careers", disabled: "Workday refuses automated access from GitHub servers"}
   - name: Schroders
     type: asset manager
     careers: https://www.schroders.com/en/global/individual/careers/
@@ -379,13 +377,13 @@ firms:
     type: asset manager
     careers: https://careers.fidelityinternational.com/
     sources:
-      - {adapter: workday, url: "https://fil.wd3.myworkdayjobs.com/001", search: [graduate, intern]}
+      - {adapter: workday, url: "https://fil.wd3.myworkdayjobs.com/001", disabled: "Workday refuses automated access from GitHub servers", search: [graduate, intern]}
       - {adapter: oleeo, region: europe, url: "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/"}
   - name: M&G
     type: asset manager
     careers: https://www.mandg.com/careers
     sources:
-      - {adapter: workday, url: "https://mgpru.wd3.myworkdayjobs.com/mandgprudential", search: [graduate, intern]}
+      - {adapter: workday, url: "https://mgpru.wd3.myworkdayjobs.com/mandgprudential", disabled: "Workday refuses automated access from GitHub servers", search: [graduate, intern]}
   - name: Amundi
     type: asset manager
     careers: https://jobs.amundi.com/
@@ -395,12 +393,12 @@ firms:
     type: asset manager
     careers: https://www.wellington.com/en/careers
     sources:
-      - {adapter: workday, url: "https://wellington.wd5.myworkdayjobs.com/External"}
+      - {adapter: workday, url: "https://wellington.wd5.myworkdayjobs.com/External", disabled: "Workday refuses automated access from GitHub servers"}
   - name: Invesco
     type: asset manager
     careers: https://careers.invesco.com/
     sources:
-      - {adapter: workday, url: "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers"}
+      - {adapter: workday, url: "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers", disabled: "Workday refuses automated access from GitHub servers"}
 
   # ------------------------------------------------------------------ central banks / IFIs
   - name: ECB
