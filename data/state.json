@@ -1,4 +1,5 @@
 {
+"baseline": "2026-12-12",
 "jobs": {
 "e09de5cf0e7b": {
 "id": "e09de5cf0e7b",
@@ -437,6 +438,30 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"63cdfc766def": {
+"id": "63cdfc766def",
+"firm": "Brevan Howard",
+"ft": "hedge fund",
+"title": "3 – 6 Month Off Cycle Internship",
+"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
+"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
+"countries": [
+"Switzerland",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-15",
+"src": "Brevan Howard#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "1e265117b6cb": {
 "id": "1e265117b6cb",
 "firm": "Brevan Howard",
@@ -479,30 +504,6 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-09-07",
-"src": "Brevan Howard#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"63cdfc766def": {
-"id": "63cdfc766def",
-"firm": "Brevan Howard",
-"ft": "hedge fund",
-"title": "3 – 6 Month Off Cycle Internship",
-"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
-"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
-"countries": [
-"Switzerland",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-15",
 "src": "Brevan Howard#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -9435,6 +9436,170 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"47ff22763e6f": {
+"id": "47ff22763e6f",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "Digital Assets Trader",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8278361",
+"loc": "Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-13",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"cc39d0028bbe": {
+"id": "cc39d0028bbe",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "Digital Assets Trader",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/7862011",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-28",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"01e4b6602983": {
+"id": "01e4b6602983",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "Digital Assets Trader",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/7770955",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-01",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4d859ade53e5": {
+"id": "4d859ade53e5",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "PhD Graduate Quantitative Researcher",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-18",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"300a57f387fc": {
+"id": "300a57f387fc",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "PhD Graduate Quantitative Researcher",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8156203",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-25",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"507726758746": {
+"id": "507726758746",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "PhD Graduate Quantitative Researcher",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8266897",
+"loc": "Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-09",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"84c01c4d5deb": {
+"id": "84c01c4d5deb",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "Summer Trading Internship",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8260920",
+"loc": "Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-07",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "880036aa6708": {
 "id": "880036aa6708",
 "firm": "G-Research",
@@ -15920,6 +16085,229 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"f146c6cedcc2": {
+"id": "f146c6cedcc2",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 - Internship, Business Data Analytics",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
+"loc": "London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-11-02",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"bc240cf16e30": {
+"id": "bc240cf16e30",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 - Internship, Data Engineering",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002",
+"loc": "Paris, London; London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-09-09",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"1e9b5a0dcdab": {
+"id": "1e9b5a0dcdab",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 – Internship, Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773447002",
+"loc": "London, Paris; London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-08",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5cae3b78910c": {
+"id": "5cae3b78910c",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 – Internship or Graduate, FPGA Engineering",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002",
+"loc": "London, Paris, New York; London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-09-08",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b5dcf273729d": {
+"id": "b5dcf273729d",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 - Internship, Quantitative Research and Trading",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002",
+"loc": "Aarhus, Budapest, Dubai, London, Paris, Zurich; Aarhus; Aarhus, Central Denmark Region, Denmark",
+"countries": [
+"United Kingdom",
+"France",
+"Switzerland",
+"Denmark",
+"Hungary"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-09-08",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ebde4f418733": {
+"id": "ebde4f418733",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 Internship – Security Engineer",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002",
+"loc": "London, Paris, New York; London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-09-08",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a500e29759e9": {
+"id": "a500e29759e9",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 - Internship, Software Engineering and Quantitative Development",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002",
+"loc": "London, Paris, Wrocław, Zurich, Dubai, Amsterdam; Amsterdam; London",
+"countries": [
+"United Kingdom",
+"Netherlands",
+"France",
+"Switzerland",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-08",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"d6e763a66593": {
+"id": "d6e763a66593",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 - Internship, Surveillance",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926644002",
+"loc": "London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-11-02",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8fb439dfc42b": {
+"id": "8fb439dfc42b",
+"firm": "Qube Research & Technologies",
+"ft": "prop",
+"title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+"loc": "London; London, Greater London, England, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "rolling",
+"posted": "2026-11-30",
+"src": "Qube Research & Technologies#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "25ff06095ee9": {
 "id": "25ff06095ee9",
 "firm": "RBC Capital Markets",
@@ -17000,6 +17388,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"06d9efbac6ec": {
+"id": "06d9efbac6ec",
+"firm": "Susquehanna (SIG)",
+"ft": "prop",
+"title": "Trading Operations Analyst Graduate: 2027",
+"url": "https://careers.sig.com/jobs/13928?lang=en-us",
+"loc": "Dublin, Ireland",
+"countries": [
+"Ireland"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-12-03",
+"src": "Susquehanna (SIG)#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "3f4fb43f205f": {
 "id": "3f4fb43f205f",
 "firm": "Tower Research Capital",
@@ -17045,6 +17456,306 @@
 "deadline": "",
 "posted": "2026-09-01",
 "src": "Tower Research Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"55da2733947b": {
+"id": "55da2733947b",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Curricular Internship- Wealth Management Network – Milano",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Curricular-Internship-Wealth-Managment-Network-Milano/123459",
+"loc": "Curricular Internship Wealth Managment Network Milano",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"affb4a7dbea2": {
+"id": "affb4a7dbea2",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Internship - ESG & Start Lab Italy – Milano",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Internship-ESG-Start-Lab-Italy-Milano/115560",
+"loc": "Internship ESG Start Lab Italy Milano",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"fcf7a19f70b0": {
+"id": "fcf7a19f70b0",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Privatkundenberater:in Junior (w/m/d) in Wien - BestStart-Programm",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/AT-EXT-UCBA-Professional-Retail-Network-BestStarter-Wien-2027/118079",
+"loc": "Wien",
+"countries": [
+"Austria"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e3d08f1c9600": {
+"id": "e3d08f1c9600",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Ferialpraktikant:in (w/m/d) in Wien - 2027",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/AT-EXT-UCBA-FP-Wien-2027-V/117701",
+"loc": "AT EXT UCBA FP Wien 2027 V",
+"countries": [
+"Austria"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e5af65c867fd": {
+"id": "e5af65c867fd",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Intern Regulatory Affairs Germany (f/m/d)",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Intern-Regulatory-Affairs-Germany-f-m-d/114664",
+"loc": "Intern Regulatory Affairs Germany f m d",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e519eb085c51": {
+"id": "e519eb085c51",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Internship - Client Solutions - Group Advisory & Financing Solutions - Milan",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Internship-Client-Solutions-Group-Advisory-Financing-Solutions-Milan/114524",
+"loc": "Milan",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5d69f7914e47": {
+"id": "5d69f7914e47",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Intern - Debt Syndicate Germany (f/m/d)",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Intern-Debt-Syndicate-Germany-f-m-d/118069",
+"loc": "Intern Debt Syndicate Germany f m d",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c27cc2057609": {
+"id": "c27cc2057609",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Trainee Immobiliengutachter (m/w/d) - UniCredit Graduate Program",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/2027-Trainee-Immobiliengutachter-m-w-d-Berlin/110396",
+"loc": "2027 Trainee Immobiliengutachter m w d Berlin",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3cd24c0b2d95": {
+"id": "3cd24c0b2d95",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "2027 Hamburg | Ausbildung Bankkaufmann / Bankkauffrau (m/w/d)",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/2027-Hamburg-Ausbildung-Bankkaufmann-Bankkauffrau-m-w-d/79541",
+"loc": "2027 Hamburg Ausbildung Bankkaufmann Bankkauffrau m w d",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"fd9408a70dad": {
+"id": "fd9408a70dad",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "2027 Berlin | Ausbildung Bankkaufmann / Bankkauffrau (m/w/d)",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/2027-Berlin-Ausbildung-Bankkaufmann-Bankkauffrau-m-w-d/79532",
+"loc": "2027 Berlin Ausbildung Bankkaufmann Bankkauffrau m w d",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8bff92915d5c": {
+"id": "8bff92915d5c",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Consulente buddy Junior - Milano, Roma e Napoli - contratto di apprendistato",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Consulente-buddy-Junior-Milano-Roma-e-Napoli-contratto-di-apprendistato/91525",
+"loc": "Milano, Roma, Napoli",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"32fdd256a66d": {
+"id": "32fdd256a66d",
+"firm": "Virtu Financial",
+"ft": "prop",
+"title": "2027 Internship - Software Engineer",
+"url": "https://job-boards.greenhouse.io/virtu/jobs/8551566002",
+"loc": "Dublin, Ireland; Dublin",
+"countries": [
+"Ireland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-07-20",
+"src": "Virtu Financial#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4952265c6d4a": {
+"id": "4952265c6d4a",
+"firm": "Winton",
+"ft": "hedge fund",
+"title": "Quantitative Developer/Researcher, Graduate",
+"url": "https://job-boards.eu.greenhouse.io/winton/jobs/4986765101",
+"loc": "London, United Kingdom; London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-25",
+"src": "Winton#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
@@ -19304,7 +20015,7 @@
 "status_since": "2026-12-12"
 },
 "https://www.algebris.com/careers/": {
-"hash": "8199d800f494",
+"hash": "f689aec1e880",
 "status": "unknown",
 "changed": "2026-12-12",
 "status_since": "2026-12-12"
@@ -19323,13 +20034,13 @@
 },
 "https://www.bankofengland.co.uk/careers/future-talent/graduate-programmes": {
 "hash": "e9ae7374806d",
-"status": "open",
+"status": "soon",
 "changed": "2026-12-12",
 "status_since": "2026-12-12"
 },
 "https://www.bis.org/careers/graduate_programme.htm": {
 "hash": "630e1dbc481a",
-"status": "open",
+"status": "soon",
 "changed": "2026-12-12",
 "status_since": "2026-12-12"
 }
