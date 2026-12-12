@@ -100,7 +100,7 @@ T_INTERN = re.compile(r"\bintern(?:ship)?s?\b|traineeships?|summer (?:analyst|as
 T_INSIGHT = re.compile(r"spring (?:week|insight|programme|program)|insight (?:week|day|programme|program|event)|"
                        r"discovery (?:day|week|programme|program)|open day|first[- ]year|taster|"
                        r"\bsophomore|freshman|tomorrow'?s talent", re.I)
-T_PHD = re.compile(r"\bph\.?d\b|doctora(?:te|l)|post[- ]?doc", re.I)
+T_PHD = re.compile(r"\bph\.?d\.?s?\b|doctora(?:te|l)|post[- ]?doc", re.I)
 T_APPRENTICE = re.compile(r"apprentice|apprendistato|ausbildung|duales studium|dual(?:es)? student|school leaver|"
                           r"degree apprenticeship|\bazubi", re.I)
 T_GRAD = re.compile(r"\bgraduates?\b|\bgrads?\b|new[- ]grads?|new analyst|\bcampus\b|analyst (?:programme|program|class)|"
