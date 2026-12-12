@@ -80,13 +80,13 @@ def europe_locations(locations) -> list[str]:
 
 
 # ----------------------------------------------------------------------------- seniority / programme type
-T_INTERN = re.compile(r"\bintern(?:ship)?s?\b|summer (?:analyst|associate|programme|program|internship)|"
+T_INTERN = re.compile(r"\bintern(?:ship)?s?\b|traineeships?|summer (?:analyst|associate|programme|program|internship)|"
                       r"\bplacements?\b|off[- ]cycle|work experience|vacation scheme|summer 20\d\d|"
                       r"\bstage\b|stagiaire|werkstudent|praktik", re.I)
 T_INSIGHT = re.compile(r"spring (?:week|insight|programme|program)|insight (?:week|day|programme|program|event)|"
                        r"discovery (?:day|week|programme|program)|open day|first[- ]year|taster|"
                        r"\bsophomore|freshman", re.I)
-T_GRAD = re.compile(r"\bgraduates?\b|\bgrad\b|new[- ]grads?|\bcampus\b|analyst (?:programme|program|class)|"
+T_GRAD = re.compile(r"\bgraduates?\b|\bgrads?\b|new[- ]grads?|new analyst|\bcampus\b|analyst (?:programme|program|class)|"
                     r"graduate (?:programme|program|scheme)|class of 20\d\d|20\d\d (?:start|intake)|"
                     r"entry[- ]level|\bjunior\b|\btrainee\b|\buniversity\b|\bstudents?\b|early careers?|"
                     r"rotational|\bfellowship\b|\bapprentice|\bVIE\b|\bv\.i\.e\b|full[- ]time analyst", re.I)
@@ -103,12 +103,21 @@ D_EARLY = re.compile(
 D_EXPERIENCED = re.compile(r"\b(?:[3-9]|1\d)\+?\s*(?:years|yrs)(?:'|’)?\s*(?:of\s*)?(?:relevant |professional |industry |work )?experience", re.I)
 
 
+T_NOT_ROLE = re.compile(r"recruit(?:er|ers|ment|ing)\b|talent acquisition|campus (?:relations|events?|engagement)|"
+                        r"\bcoordinator\b|people partner|human resources|\bhr\b|employer brand", re.I)
+T_STUDENT_JOB = re.compile(r"working student|werkstudent|part[- ]time student|student assistant", re.I)
+
+
 def programme_type(title: str, employment: str, desc: str) -> str | None:
     emp = employment or ""
+    if T_NOT_ROLE.search(title):
+        return None
     if re.search(r"experienced", emp, re.I) and not T_GRAD.search(title):
         return None
     if T_INSIGHT.search(title):
         return "insight"
+    if T_STUDENT_JOB.search(title):
+        return "internship"
     intern = T_INTERN.search(title) or re.search(r"\bintern", emp, re.I)
     grad = T_GRAD.search(title) or re.search(r"new grad|graduate|campus|entry", emp, re.I)
     if T_SENIOR.search(title) and not (grad or intern):
@@ -144,18 +153,28 @@ _OTHER_HAY = re.compile(r"investment bank|\bib\b|m&a|corporate finance|coverage|
                         r"\btax\b|wealth|private bank|retail|marketing|sales\b(?! (?:&|and) trading)", re.I)
 
 
-def functions(title: str, department: str) -> tuple[str, list[str]]:
-    hay = f"{title} | {department}"
-    tags = [name for name, rx in FUNCS if rx.search(hay)] or ["Other"]
+_POOL = re.compile(r"talent (?:community|pool|network)|general application|expression of interest|"
+                   r"register (?:your )?interest|campus programme\b", re.I)
+_ORDER = ("Trading", "Quant", "Macro & research", "Tech")
+
+
+def functions(title: str, department: str, firm_type: str = "") -> tuple[str, list[str]]:
+    t_tags = [name for name, rx in FUNCS if rx.search(title)]
+    d_tags = [name for name, rx in FUNCS if rx.search(department or "")]
+    tags = list(dict.fromkeys(t_tags + d_tags)) or ["Other"]
     core_in_title = _CORE_TITLE.search(title)
     if _TECH_TITLE.search(title) and not re.search(r"trad|quantitative research|researcher", title, re.I):
         primary = "Tech"
     elif _OTHER_HAY.search(title) and not core_in_title:
         primary = "Other"
-    elif not core_in_title and _OTHER_HAY.search(department or "") and "Trading" not in tags:
+    elif t_tags:   # the title decides first: "Quantitative Researcher" is Quant even on a Trading team
+        primary = next((t for t in _ORDER if t in t_tags), "Other")
+    elif _OTHER_HAY.search(department or "") and "Trading" not in d_tags:
         primary = "Other"
     else:
-        primary = next((t for t in ("Trading", "Quant", "Macro & research", "Tech") if t in tags), "Other")
+        primary = next((t for t in _ORDER if t in d_tags), "Other")
+    if primary == "Other" and _POOL.search(title) and firm_type in ("prop", "hedge fund"):
+        primary, tags = "Trading", tags + ["Application pool"]
     return primary, tags
 
 
@@ -196,10 +215,14 @@ _START = re.compile(r"(?:start(?:ing|s)?|commenc\w+|join(?:ing)? us|intake)\D{0,
 _CLASS = re.compile(r"(?:class of|graduat(?:ing|e|ed)\s+(?:in|by|between)\s+(?:\w+\s+)?)(20(?:2[6-9]))", re.I)
 
 
-def start_year(title: str, desc: str, ptype: str) -> str:
+def title_year(title: str) -> str:
     ys = _YEAR.findall(title or "")
-    if ys:
-        return "20" + max(ys)
+    return "20" + max(ys) if ys else ""
+
+
+def start_year(title: str, desc: str, ptype: str) -> str:
+    if ty := title_year(title):
+        return ty
     if m := _START.search(desc or ""):
         return m.group(1)
     if ptype == "graduate":

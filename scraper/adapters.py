@@ -37,7 +37,15 @@ def _join(*parts, sep=" / "):
 @adapter
 def greenhouse(src, s, ctx):
     host = "boards-api.eu.greenhouse.io" if src.get("eu") else "boards-api.greenhouse.io"
-    d = get_json(s, f"https://{host}/v1/boards/{src['token']}/jobs", params={"content": "true"})
+    d, err = None, None
+    for token in src.get("tokens") or [src["token"]]:   # `tokens`: candidates, first live board wins
+        try:
+            d = get_json(s, f"https://{host}/v1/boards/{token}/jobs", params={"content": "true"})
+            break
+        except Exception as e:
+            err = e
+    if d is None:
+        raise err
     out = []
     for j in d.get("jobs", []):
         locs = [(j.get("location") or {}).get("name", "")]
@@ -311,6 +319,7 @@ def _loc_from_path(href):
 @adapter
 def radancy(src, s, ctx):
     host = src["host"]
+    base = (src.get("base") or f"https://{host}").rstrip("/")
     out: dict = {}
     for kw in src.get("search") or ["graduate", "analyst", "intern"]:
         page, pages = 1, 1
@@ -321,7 +330,7 @@ def radancy(src, s, ctx):
                       "FacetType": 0, "SearchResultsModuleName": "Search Results",
                       "SearchFiltersModuleName": "Search Filters", "SortCriteria": 0,
                       "SortDirection": 0, "SearchType": 5}
-            d = get_json(s, f"https://{host}/search-jobs/results", params=params,
+            d = get_json(s, f"{base}/search-jobs/results", params=params,
                          headers={"X-Requested-With": "XMLHttpRequest"})
             soup = BeautifulSoup(d.get("results") or "", "lxml")
             sec = soup.select_one("[data-total-pages]")
@@ -381,8 +390,9 @@ def avature(src, s, ctx):
                 continue
             box = a.find_parent(["article", "li"]) or a.parent
             loc_el = box.select_one("[class*='ocation']") if box else None
-            out[href] = Job(title=title, url=href, ext_id=href.rstrip("/").split("/")[-1],
-                            locations=[loc_el.get_text(" ", strip=True) if loc_el else ""],
+            slug = href.split("JobDetail/")[-1].rsplit("/", 1)[0].replace("-", " ") if "JobDetail/" in href else ""
+            out[href] = Job(title=title, url=href, ext_id=href.rstrip("/").split("/")[-1].split("=")[-1],
+                            locations=[loc_el.get_text(" ", strip=True) if loc_el else slug],
                             description=box.get_text(" ", strip=True)[:600] if box else "")
             n += 1
         if n == 0:
@@ -410,11 +420,14 @@ def links(src, s, ctx):
             if not pat.search(href) or href.rstrip("/") == u.rstrip("/") or href in out:
                 continue
             t_el = a.select_one(src["title_sel"]) if src.get("title_sel") else None
-            title = (t_el or a.find(["h2", "h3", "h4"]) or a).get_text(" ", strip=True)
+            lines = [x.strip() for x in a.get_text("\n", strip=True).split("\n")
+                     if x.strip() and not re.fullmatch(r"(?i)apply( now)?|learn more|view( job)?|read more|see more", x.strip())]
+            title = (t_el or a.find(["h2", "h3", "h4"])).get_text(" ", strip=True) if (t_el or a.find(["h2", "h3", "h4"])) \
+                else (lines[0] if lines else "")
             if not (6 <= len(title) <= 200) or (excl and excl.search(title)):
                 continue
             box = a.find_parent(["li", "article", "tr"]) or a.parent
-            loc = src.get("loc", "")
+            loc = src.get("loc", "") or " ".join(lines[1:3])
             if not loc and src.get("loc_sel") and box:
                 el = box.select_one(src["loc_sel"])
                 loc = el.get_text(" ", strip=True) if el else ""

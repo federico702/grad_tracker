@@ -25,13 +25,17 @@ from . import notify
 from . import watch as watchmod
 from .adapters import REGISTRY
 from .classify import (countries, deadline, europe_locations, functions, programme_type,
-                       start_year, worth_detail)
+                       start_year, title_year, worth_detail)
 from .render import Renderer
 from .util import now_iso, session, today
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS, DATA = ROOT / "docs", ROOT / "data"
 CORE = {"Trading", "Quant", "Macro & research"}
+NON_EU = re.compile(r"new york|chicago|boston|san francisco|greenwich|stamford|miami|houston|dallas|toronto|montreal|"
+                    r"tokyo|hong kong|singapore|sydney|melbourne|mumbai|bangalore|bengaluru|hyderabad|shanghai|"
+                    r"beijing|shenzhen|seoul|dubai|abu dhabi|riyadh|doha|tel aviv|são paulo|sao paulo|mexico|"
+                    r"\b(?:usa|united states|canada|india|china|japan|australia|apac|americas|amer|amrs)\b", re.I)
 
 
 class Ctx:
@@ -70,7 +74,7 @@ def row_id(firm, job):
 
 def to_row(firm, src, key, job):
     cs = countries(job.locations)
-    if not cs and src.get("region") == "europe":
+    if not cs and src.get("region") == "europe" and not NON_EU.search(" ".join(job.locations) + " " + job.title):
         cs = ["Europe"]
     if not cs:
         return None
@@ -80,20 +84,21 @@ def to_row(firm, src, key, job):
     for rx in filter(None, [src.get("exclude"), firm.get("exclude")]):
         if re.search(rx, job.title, re.I):
             return None
-    primary, tags = functions(job.title, job.department)
+    primary, tags = functions(job.title, job.department, firm.get("type", ""))
     eu = [l for l in (europe_locations(job.locations) or job.locations) if len(l) <= 60]
     return {
         "id": row_id(firm["name"], job), "firm": firm["name"], "ft": firm.get("type", ""),
         "title": " ".join(job.title.split()), "url": job.url,
         "loc": "; ".join(eu[:3]) or ", ".join(cs), "countries": cs,
         "type": ptype, "fn": primary, "tags": tags,
-        "start": start_year(job.title, job.description, ptype),
+        "start": start_year(job.title, job.description, ptype), "ty": title_year(job.title),
         "deadline": deadline(job.description), "posted": job.posted, "src": key,
     }
 
 
 def interesting(r):
-    return r["type"] == "graduate" and r["fn"] in CORE and r["start"] in ("2027", "")
+    """Default view: graduate roles in trading/quant/macro whose title doesn't name another start year."""
+    return r["type"] == "graduate" and r["fn"] in CORE and r.get("ty", "") in ("", "2027")
 
 
 def load_json(p, default):
@@ -203,12 +208,13 @@ def main():
         "generated": now_iso(),
         "stats": {"open": len(jobs), "focus": sum(interesting(r) for r in jobs),
                   "new7": sum(r["first_seen"] >= week_ago and interesting(r) for r in jobs),
-                  "firms": len(firms), "sources_ok": sum(h["ok"] for h in health), "sources": len(health)},
+                  "firms": sum(bool(f.get("sources") or f.get("watch")) for f in firms), "sources_ok": sum(h["ok"] for h in health), "sources": len(health)},
         "jobs": jobs,
         "closed": sorted(closed.values(), key=lambda r: r["closed"], reverse=True),
         "watch": watch_rows,
         "sources": sorted(health, key=lambda h: (h["ok"], h["firm"])),
-        "firms": [{"name": f["name"], "type": f.get("type", ""), "careers": f.get("careers", "")} for f in firms],
+        "firms": [{"name": f["name"], "type": f.get("type", ""), "careers": f.get("careers", "")}
+                  for f in firms if f.get("sources") or f.get("watch")],
     }
     print(json.dumps(out["stats"]), f"| new: {len(new_rows)}")
     for h in out["sources"]:

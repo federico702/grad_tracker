@@ -11,12 +11,21 @@ class Renderer:
         self._pw = None
         self._browser = None
 
-    def html(self, url: str, src: dict | None = None) -> str:
-        src = src or {}
+    def _ensure(self):
         if self._browser is None:
             from playwright.sync_api import sync_playwright
             self._pw = sync_playwright().start()
             self._browser = self._pw.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+
+    def new_page(self):
+        """(page, close) for adapters that need to click through a site themselves."""
+        self._ensure()
+        ctx = self._browser.new_context(user_agent=UA, locale="en-GB", viewport={"width": 1366, "height": 900})
+        return ctx.new_page(), ctx.close
+
+    def html(self, url: str, src: dict | None = None) -> str:
+        src = src or {}
+        self._ensure()
         ctx = self._browser.new_context(user_agent=UA, locale="en-GB", viewport={"width": 1366, "height": 900})
         page = ctx.new_page()
         try:

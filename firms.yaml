@@ -3,10 +3,13 @@
 #   type     prop | hedge fund | bank | asset manager | central bank
 #   careers  page used by tools/discover.py to fingerprint the ATS
 #   sources  list of {adapter: ..., ...}; adapters live in scraper/adapters.py and scraper/custom.py
-#            common options: region: europe (board only lists European roles), exclude: <regex on title>
-#   watch    programme pages to monitor for "applications open/closed" wording
+#            common options: region: europe (board only lists European roles), exclude: <regex on title>,
+#            search: [keywords] (large bank boards are keyword-searched instead of fetched whole),
+#            render: true (needs headless Chromium)
+#   watch    programme pages monitored for "applications open / closed / opening soon" wording
 #
 # Adding a firm: put its careers URL here, run the "discover" workflow, then add the source it reports.
+# Firms with neither sources nor watch pages are kept for future discovery but not counted as covered.
 
 firms:
   # ------------------------------------------------------------------ prop trading / market makers
@@ -60,56 +63,70 @@ firms:
     careers: https://fiveringsllc.com/careers/
     sources:
       - {adapter: greenhouse, token: fiveringsllc}
+  - name: Maven Securities
+    type: prop
+    careers: https://www.mavensecurities.com/careers/
+    sources:
+      - {adapter: greenhouse, token: mavensecuritiesholdingltd}
+  - name: Quadrature Capital
+    type: prop
+    careers: https://www.quadraturecapital.com/careers/
+    sources:
+      - {adapter: greenhouse, token: quadraturecapital}
+  - name: Mako Trading
+    type: prop
+    careers: https://www.mako.com/careers
+    sources:
+      - {adapter: greenhouse, tokens: [mako, makotrading, makogroup, makoglobal, makoglobalinvestors, makotradinggroup]}
   - name: Citadel Securities
     type: prop
     careers: https://www.citadelsecurities.com/careers/open-opportunities/
+    sources:
+      - {adapter: citadel, url: "https://www.citadelsecurities.com/careers/open-opportunities/", render: true}
   - name: Susquehanna (SIG)
     type: prop
     careers: https://careers.sig.com/
+    sources:
+      - {adapter: jibe, host: careers.sig.com}
+  - name: G-Research
+    type: prop
+    careers: https://www.gresearch.com/join-us/
+    sources:
+      - {adapter: links, url: "https://www.gresearch.com/vacancies/", pattern: '/vacancies/[a-z0-9-]+/?$', render: true, scrolls: 6}
+    watch:
+      - {url: "https://www.gresearch.com/students-graduates/graduates/", label: Graduate programme}
+  - name: Tibra
+    type: prop
+    careers: https://tibra.com/careers/
+    sources:
+      - {adapter: workable, token: tibra-capital-1}
   - name: Flow Traders
     type: prop
     careers: https://www.flowtraders.com/careers/open-positions
   - name: Da Vinci Trading
     type: prop
     careers: https://www.davincitrading.com/careers/
-  - name: Maven Securities
-    type: prop
-    careers: https://www.mavensecurities.com/careers/
-  - name: Mako Trading
-    type: prop
-    careers: https://www.mako.com/careers
   - name: Virtu Financial
     type: prop
     careers: https://www.virtu.com/careers/
-  - name: G-Research
-    type: prop
-    careers: https://www.gresearch.com/join-us/
-  - name: Quadrature Capital
-    type: prop
-    careers: https://www.quadraturecapital.com/careers/
   - name: Qube Research & Technologies
     type: prop
     careers: https://www.qube-rt.com/careers/
   - name: Wintermute
     type: prop
     careers: https://www.wintermute.com/careers
-  - name: Tibra
-    type: prop
-    careers: https://tibra.com/careers/
-  - name: Marex
-    type: prop
-    careers: https://www.marex.com/careers/
 
   # ------------------------------------------------------------------ hedge funds
   - name: Citadel
     type: hedge fund
     careers: https://www.citadel.com/careers/open-opportunities/
+    sources:
+      - {adapter: citadel, url: "https://www.citadel.com/careers/open-opportunities/", render: true}
   - name: Millennium
     type: hedge fund
     careers: https://www.mlp.com/careers/
-  - name: Balyasny
-    type: hedge fund
-    careers: https://www.bamfunds.com/careers
+    sources:
+      - {adapter: eightfold, host: career.mlp.com, domain: mlp.com, search: [graduate, analyst, intern, campus, "2027"]}
   - name: Point72
     type: hedge fund
     careers: https://careers.point72.com/
@@ -128,74 +145,185 @@ firms:
   - name: Brevan Howard
     type: hedge fund
     careers: https://www.brevanhoward.com/careers/
-  - name: Rokos Capital
-    type: hedge fund
-    careers: https://www.rokoscapital.com/careers/
-  - name: Capula
-    type: hedge fund
-    careers: https://www.capulaglobal.com/careers/
-  - name: Marshall Wace
-    type: hedge fund
-    careers: https://www.mwam.com/careers/
+    sources:
+      - {adapter: phenom, host: careers.brevanhoward.com, refNum: BHABHAGB, lang: en_gb, country: gb, path: gb/en}
+    watch:
+      - {url: "https://careers.brevanhoward.com/gb/en/early-careers", label: Early careers, render: true}
   - name: Man Group
     type: hedge fund
     careers: https://www.man.com/careers
-  - name: Winton
-    type: hedge fund
-    careers: https://www.winton.com/careers
+    sources:
+      - {adapter: greenhouse, token: mangroup, eu: true}
   - name: AQR
     type: hedge fund
     careers: https://careers.aqr.com/
+    sources:
+      - adapter: aqr
   - name: Two Sigma
     type: hedge fund
     careers: https://careers.twosigma.com/careers/
-  - name: D. E. Shaw
-    type: hedge fund
-    careers: https://www.deshaw.com/careers/choose-your-path
+    sources:
+      - {adapter: avature, url: "https://careers.twosigma.com/careers/SearchJobs"}
   - name: Graham Capital
     type: hedge fund
     careers: https://www.grahamcapital.com/careers/
+    sources:
+      - {adapter: greenhouse, token: grahamcapitalmanagement}
+  - name: Capula
+    type: hedge fund
+    careers: https://www.capulaglobal.com/careers/
+    sources:
+      - {adapter: workable, token: capula-investment-management-ltd}
   - name: Caxton
     type: hedge fund
     careers: https://www.caxton.com/careers/
-  - name: Eisler Capital
-    type: hedge fund
-    careers: https://www.eislercapital.com/careers/
-  - name: GSA Capital
-    type: hedge fund
-    careers: https://www.gsacapital.com/careers/
+    sources:
+      - {adapter: workable, token: caxton}
   - name: Systematica
     type: hedge fund
     careers: https://www.systematica.com/careers/
+    sources:
+      - {adapter: pinpoint, token: systematica}
+  - name: GSA Capital
+    type: hedge fund
+    careers: https://www.gsacapital.com/careers/
+    sources:
+      - {adapter: greenhouse, tokens: [gsacapital, gsacapitalpartners, gsacapitalpartnersllp, gsa]}
   - name: Jain Global
     type: hedge fund
     careers: https://www.jainglobal.com/careers
+    sources:
+      - {adapter: workday, url: "https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite"}
+  - name: Balyasny
+    type: hedge fund
+    careers: https://www.bamfunds.com/careers
+    watch:
+      - {url: "https://www.bamfunds.com/careers/early-career", label: Early career programmes, render: true}
+  - name: Rokos Capital
+    type: hedge fund
+    careers: https://www.rokoscapital.com/careers/
+    watch:
+      - {url: "https://www.rokoscapital.com/careers/", label: Careers page}
+  - name: Marshall Wace
+    type: hedge fund
+    careers: https://www.mwam.com/careers/
+    watch:
+      - {url: "https://www.mwam.com/join-us/", label: Join us page}
+  - name: Winton
+    type: hedge fund
+    careers: https://www.winton.com/careers
+    watch:
+      - {url: "https://www.winton.com/careers", label: Careers page, render: true}
   - name: Algebris
     type: hedge fund
     careers: https://www.algebris.com/careers/
+    watch:
+      - {url: "https://www.algebris.com/careers/", label: Careers page}
+  - name: D. E. Shaw
+    type: hedge fund
+    careers: https://www.deshaw.com/careers/choose-your-path
 
   # ------------------------------------------------------------------ banks
   - name: Goldman Sachs
     type: bank
     careers: https://higher.gs.com/campus
+    sources:
+      - {adapter: goldman, render: true}
   - name: J.P. Morgan
     type: bank
     careers: https://careers.jpmorgan.com/global/en/students/programs
+    sources:
+      - {adapter: oracle, host: jpmc.fa.oraclecloud.com, site: CX_1001, search: [analyst program, graduate, "2027", intern]}
+  - name: Citi
+    type: bank
+    careers: https://jobs.citi.com/
+    sources:
+      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", search: [analyst program, graduate, summer analyst, intern, "2027"]}
+  - name: Barclays
+    type: bank
+    careers: https://search.jobs.barclays/
+    sources:
+      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", search: [graduate, internship, analyst programme, "2027"]}
+  - name: Deutsche Bank
+    type: bank
+    careers: https://careers.db.com/students-graduates/
+    sources:
+      - {adapter: beesite, url: "https://api-deutschebank.beesite.de/graduatesearch/"}
+  - name: Nomura
+    type: bank
+    careers: https://www.nomura.com/europe/careers/
+    sources:
+      - adapter: oleeo
+        region: europe
+        urls:
+          - https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/
+          - https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/
+  - name: Jefferies
+    type: bank
+    careers: https://www.jefferies.com/careers/
+    sources:
+      - {adapter: oracle, host: hdid.fa.us2.oraclecloud.com, site: CX_1, search: [analyst, graduate, intern, "2027"]}
+      - adapter: oleeo
+        region: europe
+        urls:
+          - https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/
+          - https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/
+  - name: RBC Capital Markets
+    type: bank
+    careers: https://jobs.rbc.com/ca/en/
+    sources:
+      - {adapter: phenom, host: jobs.rbc.com, refNum: RBCAA0088, lang: en_ca, country: ca, path: ca/en, search: [analyst, intern, graduate, london]}
+  - name: ING
+    type: bank
+    careers: https://careers.ing.com/en
+    sources:
+      - {adapter: radancy, host: careers.ing.com, base: "https://careers.ing.com/en", search: [graduate, trainee, intern, international talent]}
+  - name: Credit Agricole CIB
+    type: bank
+    careers: https://jobs.ca-cib.com/
+    sources:
+      - {adapter: talentsoft, base: "https://jobs.ca-cib.com", lcid: 2057}
+  - name: Intesa Sanpaolo
+    type: bank
+    careers: https://group.intesasanpaolo.com/en/careers
+    sources:
+      - {adapter: rmk, base: "https://jobs.intesasanpaolo.com", search: [graduate, intern, stage, analyst, trainee]}
+  - name: Commerzbank
+    type: bank
+    careers: https://jobs.commerzbank.com/
+    sources:
+      - {adapter: beesite, url: "https://api-jobs.commerzbank.com/search/", method: post, lang: EN}
+  - name: NatWest
+    type: bank
+    careers: https://jobs.natwestgroup.com/
+    sources:
+      - {adapter: radancy, host: jobs.natwestgroup.com, search: [graduate, intern, markets]}
+  - name: Standard Chartered
+    type: bank
+    careers: https://www.sc.com/en/careers/
+    sources:
+      - {adapter: rmk, base: "https://jobs.standardchartered.com", search: [graduate, intern, analyst]}
+  - name: Macquarie
+    type: bank
+    careers: https://www.macquarie.com/careers
+    sources:
+      - {adapter: avature, url: "https://recruitment.macquarie.com/en_US/careers/SearchJobs"}
+  - name: SMBC
+    type: bank
+    careers: https://www.smbcgroup.com/emea/careers
+    sources:
+      - {adapter: rmk, base: "https://careersemea.smbcgroup.com", search: [graduate, intern, analyst]}
+  - name: Lloyds Banking Group
+    type: bank
+    careers: https://www.lloydsbankinggrouptalent.com/
+    watch:
+      - {url: "https://www.lloydsbankinggrouptalent.com/our-opportunities/graduates/", label: Graduate programmes}
   - name: Morgan Stanley
     type: bank
     careers: https://www.morganstanley.com/careers/students-graduates/programs/emea
   - name: Bank of America
     type: bank
     careers: https://campus.bankofamerica.com/
-  - name: Citi
-    type: bank
-    careers: https://jobs.citi.com/
-  - name: Barclays
-    type: bank
-    careers: https://search.jobs.barclays/
-  - name: Deutsche Bank
-    type: bank
-    careers: https://careers.db.com/students-graduates/
   - name: BNP Paribas
     type: bank
     careers: https://group.bnpparibas/en/careers/all-job-offers
@@ -208,109 +336,75 @@ firms:
   - name: HSBC
     type: bank
     careers: https://www.hsbc.com/careers/students-and-graduates
-  - name: Nomura
-    type: bank
-    careers: https://www.nomura.com/europe/careers/
-  - name: Jefferies
-    type: bank
-    careers: https://www.jefferies.com/careers/
   - name: MUFG
     type: bank
     careers: https://www.mufgemea.com/careers/
-  - name: RBC Capital Markets
-    type: bank
-    careers: https://jobs.rbc.com/ca/en/
-  - name: Santander CIB
-    type: bank
-    careers: https://www.santandercareers.com/
-  - name: ING
-    type: bank
-    careers: https://www.ing.jobs/
-  - name: Natixis CIB
-    type: bank
-    careers: https://recrutement.natixis.com/
-  - name: Credit Agricole CIB
-    type: bank
-    careers: https://jobs.ca-cib.com/
   - name: UniCredit
     type: bank
     careers: https://www.unicreditgroup.eu/en/careers.html
-  - name: Intesa Sanpaolo
+  - name: Natixis CIB
     type: bank
-    careers: https://group.intesasanpaolo.com/en/careers
-  - name: Mediobanca
-    type: bank
-    careers: https://www.mediobanca.com/en/careers/
-  - name: Commerzbank
-    type: bank
-    careers: https://jobs.commerzbank.com/
-  - name: NatWest
-    type: bank
-    careers: https://jobs.natwestgroup.com/
-  - name: Lloyds Banking Group
-    type: bank
-    careers: https://www.lloydsbankinggrouptalent.com/
-  - name: Standard Chartered
-    type: bank
-    careers: https://www.sc.com/en/careers/
-  - name: Macquarie
-    type: bank
-    careers: https://www.macquarie.com/careers
-  - name: Wells Fargo
-    type: bank
-    careers: https://www.wellsfargojobs.com/
-  - name: Mizuho
-    type: bank
-    careers: https://www.mizuhogroup.com/emea/careers
-  - name: SMBC
-    type: bank
-    careers: https://www.smbcgroup.com/emea/careers
+    careers: https://recrutement.natixis.com/
 
   # ------------------------------------------------------------------ asset managers
   - name: BlackRock
     type: asset manager
     careers: https://careers.blackrock.com/early-careers/
+    sources:
+      - {adapter: radancy, host: careers.blackrock.com, search: [analyst program, internship, graduate]}
   - name: PIMCO
     type: asset manager
     careers: https://www.pimco.com/gbl/en/careers
+    sources:
+      - {adapter: workday, url: "https://pimco.wd1.myworkdayjobs.com/pimco-careers"}
   - name: Schroders
     type: asset manager
     careers: https://www.schroders.com/en/global/individual/careers/
+    sources:
+      - {adapter: oracle, host: ekbq.fa.em2.oraclecloud.com, site: CX_2, search: [graduate, intern, analyst]}
   - name: Fidelity International
     type: asset manager
     careers: https://careers.fidelityinternational.com/
+    sources:
+      - {adapter: workday, url: "https://fil.wd3.myworkdayjobs.com/001", search: [graduate, intern, analyst]}
+      - {adapter: oleeo, region: europe, url: "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/"}
   - name: M&G
     type: asset manager
     careers: https://www.mandg.com/careers
-  - name: Legal & General
-    type: asset manager
-    careers: https://group.legalandgeneral.com/en/careers
+    sources:
+      - {adapter: workday, url: "https://mgpru.wd3.myworkdayjobs.com/mandgprudential", search: [graduate, intern, analyst]}
   - name: Amundi
     type: asset manager
     careers: https://jobs.amundi.com/
+    sources:
+      - {adapter: talentsoft, base: "https://jobs.amundi.com", lcid: 2057}
   - name: Wellington Management
     type: asset manager
     careers: https://www.wellington.com/en/careers
-  - name: Vanguard
-    type: asset manager
-    careers: https://www.vanguardjobs.com/
+    sources:
+      - {adapter: workday, url: "https://wellington.wd5.myworkdayjobs.com/External"}
   - name: Invesco
     type: asset manager
     careers: https://careers.invesco.com/
+    sources:
+      - {adapter: workday, url: "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers"}
+      - {adapter: workday, url: "https://invesco.wd1.myworkdayjobs.com/IVZ", search: [graduate, intern, analyst]}
 
   # ------------------------------------------------------------------ central banks / IFIs
   - name: ECB
     type: central bank
-    careers: https://www.ecb.europa.eu/careers/what-we-offer/graduate-programme/html/index.en.html
+    careers: https://talent.ecb.europa.eu/careers/SearchJobs
+    sources:
+      - {adapter: avature, url: "https://talent.ecb.europa.eu/careers/SearchJobs", region: europe}
+    watch:
+      - {url: "https://www.ecb.europa.eu/careers/what-we-offer/graduate/html/index.en.html", label: Graduate Programme}
   - name: Bank of England
     type: central bank
-    careers: https://www.bankofengland.co.uk/careers/early-careers
+    careers: https://www.bankofengland.co.uk/careers/future-talent/graduate-programmes
+    watch:
+      - {url: "https://www.bankofengland.co.uk/careers/future-talent/graduate-programmes", label: Graduate Development Programme (Sep 2027 start)}
   - name: BIS
     type: central bank
     careers: https://www.bis.org/careers/graduate_programme.htm
-  - name: EIB
-    type: central bank
-    careers: https://www.eib.org/en/about/careers/index.htm
-  - name: EBRD
-    type: central bank
-    careers: https://www.ebrd.com/careers.html
+    watch:
+      - {url: "https://www.bis.org/careers/graduate_programme.htm", label: Graduate Programme (advertised in spring)}

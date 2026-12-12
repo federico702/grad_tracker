@@ -176,7 +176,7 @@ function rows() {
     st.fns.has(j.fn) &&
     (!st.ft || j.ft === st.ft) &&
     (!st.country || (j.countries || []).includes(st.country)) &&
-    (st.start === '' || (st.start === 'focus' ? (j.start === '2027' || !j.start) : j.start === st.start)) &&
+    (st.start === '' || (st.start === 'focus' ? (!j.ty || j.ty === '2027') : j.start === st.start)) &&
     (!st.newOnly || j.first_seen >= wk) &&
     (!st.saved || marks[j.id]) &&
     (!q || `${j.firm} ${j.title} ${j.loc} ${(j.countries||[]).join(' ')}`.toLowerCase().includes(q)));
