@@ -83,6 +83,7 @@ firms:
     careers: https://www.chicagotrading.com/careers
     sources:
       - {adapter: greenhouse, token: chicagotradingcampus}
+      - {adapter: greenhouse, token: ctccampusboard}
   - name: Citadel Securities
     type: prop
     careers: https://www.citadelsecurities.com/careers/open-opportunities/
@@ -129,7 +130,48 @@ firms:
     sources:
       - {adapter: lever, token: wintermute-trading}
 
+  - name: Geneva Trading
+    type: prop
+    careers: https://www.genevatrading.com/careers
+    sources:
+      - {adapter: greenhouse, token: genevatrading}
+  - name: Akuna Capital
+    type: prop
+    careers: https://akunacapital.com/careers
+    sources:
+      - {adapter: greenhouse, token: akunacapital}
+  - name: GSR
+    type: prop
+    careers: https://www.gsr.io/careers
+    sources:
+      - {adapter: greenhouse, token: gsrmarkets}
+  - name: Keyrock
+    type: prop
+    careers: https://keyrock.com/careers/
+    sources:
+      - {adapter: ashby, token: keyrock}
+  - name: B2C2
+    type: prop
+    careers: https://www.b2c2.com/careers
+    sources:
+      - {adapter: greenhouse, token: b2c2}
+
   # ------------------------------------------------------------------ hedge funds
+  - name: Capstone Investment Advisors
+    type: hedge fund
+    careers: https://www.capstoneco.com/careers/
+    sources:
+      - {adapter: greenhouse, token: capstoneinvestmentadvisors}
+  - name: Garda Capital
+    type: hedge fund
+    careers: https://www.gardacp.com/careers
+    sources:
+      - {adapter: greenhouse, token: gardacp}
+  - name: BlueCrest
+    type: hedge fund
+    careers: https://www.bluecrestcapital.com/careers
+    sources:
+      - {adapter: smartrecruiters, token: bluecrest}
   - name: Citadel
     type: hedge fund
     careers: https://www.citadel.com/careers/open-opportunities/
