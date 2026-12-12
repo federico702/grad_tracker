@@ -50,6 +50,7 @@ def jibe(src, s, ctx):
         d = get_json(s, f"https://{host}/api/jobs", params={"page": page, "sortBy": "relevance",
                                                             "descending": "false", "internal": "false"})
         jobs = d.get("jobs") or []
+        n_before = len(out)
         for item in jobs:
             j = item.get("data") or item
             slug = str(j.get("slug") or j.get("req_id") or "")
@@ -64,8 +65,7 @@ def jibe(src, s, ctx):
                             locations=uniq(locs), department=cats,
                             employment=str(j.get("employment_type") or ""), posted=iso_date(j.get("posted_date")),
                             description=text(j.get("description")))
-        before = len(out)
-        if not jobs or len(out) >= int(d.get("totalCount") or d.get("count") or 10**6) or (page > 1 and len(out) == before):
+        if not jobs or len(out) == n_before:
             break
         page += 1
     return list(out.values())
@@ -141,10 +141,10 @@ def beesite(src, s, ctx):
             level = f"{_names(m.get('CareerLevel'))} {_names(m.get('PositionOfferingType'))}"
             if re.search(r"intern|praktik|werkstud|student|stage", level, re.I):
                 emp = "Intern"
-            elif re.search(r"graduate|absolvent|einsteiger|trainee|entry|junior", level, re.I):
+            elif re.search(r"graduate programme|absolvent|trainee", level, re.I) and not re.search(r"professional|erfahren|experienced", level, re.I):
                 emp = "Graduate programme"
             else:
-                emp = "Experienced"
+                emp = ""          # career-level labels like "career starters & professionals" are not a signal
             out.setdefault(pid, Job(
                 title=m.get("PositionTitle", ""), url=m.get("PositionURI") or src.get("job_url", "").format(id=pid),
                 ext_id=pid, locations=uniq(locs),

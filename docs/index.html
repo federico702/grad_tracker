@@ -197,7 +197,7 @@ function rows() {
 const LBL = {none:'Save', saved:'Saved', applied:'Applied'};
 function card(j, wk) {
   const isNew = j.first_seen >= wk, m = marks[j.id] || 'none';
-  const TYPE = {graduate:'Graduate', internship:'Internship', insight:'Insight / spring week', apprenticeship:'Apprenticeship'};
+  const TYPE = {graduate:'Graduate', internship:'Internship', insight:'Insight / spring week', apprenticeship:'Apprenticeship', phd:'PhD'};
   const facts = [j.loc, TYPE[j.type] || j.type, j.fn,
                  j.start ? `${j.start} start` : 'Start not stated'].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('');
   const soon = /^\d{4}/.test(j.deadline) && j.deadline <= new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10);

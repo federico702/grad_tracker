@@ -94,13 +94,14 @@ def europe_locations(locations) -> list[str]:
 
 
 # ----------------------------------------------------------------------------- seniority / programme type
-T_INTERN = re.compile(r"\bintern(?:ship)?s?\b|traineeships?|summer (?:analyst|associate|programme|program|internship)|"
+T_INTERN = re.compile(r"\bintern(?:ship)?s?\b|traineeships?|summer (?:analyst|associate|programme|program|internship|research)|"
                       r"\bplacements?\b|off[- ]cycle|work experience|vacation scheme|summer 20\d\d|"
                       r"\bstage\b|stagiaire|praktik|tirocinio|stagista", re.I)
 T_INSIGHT = re.compile(r"spring (?:week|insight|programme|program)|insight (?:week|day|programme|program|event)|"
                        r"discovery (?:day|week|programme|program)|open day|first[- ]year|taster|"
                        r"\bsophomore|freshman|tomorrow'?s talent", re.I)
-T_APPRENTICE = re.compile(r"apprentice|ausbildung|duales studium|dual(?:es)? student|school leaver|"
+T_PHD = re.compile(r"\bph\.?d\b|doctora(?:te|l)|post[- ]?doc", re.I)
+T_APPRENTICE = re.compile(r"apprentice|apprendistato|ausbildung|duales studium|dual(?:es)? student|school leaver|"
                           r"degree apprenticeship|\bazubi", re.I)
 T_GRAD = re.compile(r"\bgraduates?\b|\bgrads?\b|new[- ]grads?|new analyst|\bcampus\b|analyst (?:programme|program|class)|"
                     r"graduate (?:programme|program|scheme)|class of 20\d\d|20\d\d (?:start|intake)|"
@@ -131,6 +132,8 @@ def programme_type(title: str, employment: str, desc: str) -> str | None:
         return None
     if T_APPRENTICE.search(title):
         return "apprenticeship"
+    if T_PHD.search(title) and not re.search(r"\bgrads\b|bachelor|master", title, re.I):
+        return "phd"
     if T_INSIGHT.search(title):
         return "insight"
     if T_STUDENT_JOB.search(title):
@@ -184,7 +187,7 @@ def functions(title: str, department: str, firm_type: str = "") -> tuple[str, li
     d_tags = [name for name, rx in FUNCS if rx.search(department or "")]
     tags = list(dict.fromkeys(t_tags + d_tags)) or ["Other"]
     core_in_title = _CORE_TITLE.search(title)
-    if _TECH_TITLE.search(title) and not re.search(r"\btraders?\b|research|algorithm", title, re.I):
+    if _TECH_TITLE.search(title) and not re.search(r"\btraders?\b|quant(?:itative)? research|researcher|algorithm", title, re.I):
         primary = "Tech"
     elif _OTHER_HAY.search(title) and not core_in_title:
         primary = "Other"
