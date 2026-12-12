@@ -35,7 +35,7 @@
   "json": {},
   "joblinks": [],
   "n_requests": 1,
-  "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://www.davincitrading.com/careers/\nCall log:\n  - navigating to \"https://www.davincitrading.com/careers/\", waiting until \"domcontentloaded\"\n"
+  "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.davincitrading.com/careers/\nCall log:\n  - navigating to \"https://www.davincitrading.com/careers/\", waiting until \"domcontentloaded\"\n"
  },
  {
   "firm": "Virtu Financial",
@@ -43,18 +43,63 @@
   "visited": [
    "https://www.virtu.com/careers/"
   ],
-  "ats": {},
+  "ats": {
+   "greenhouse": [
+    "boards.greenhouse.io/embed",
+    "job-boards.greenhouse.io/embed/job_board?for=virtu"
+   ]
+  },
   "apis": [
    {
     "m": "GET",
     "u": "https://www.virtu.com/careers/",
     "p": "",
     "t": "document"
+   },
+   {
+    "m": "GET",
+    "u": "https://job-boards.greenhouse.io/embed/job_board?for=virtu&validityToken=bj6pUgnWyAqZmMY9PCWBty8SsFy9508avTrMsYyVsvwGvGcp3anPzNUEENg7yEfyYc814ivCN6GJbXx5DKBaZlUo8zCrKRc3zDpvxz9qPkYy591FGd5TNmBecOOssmPcC4xral8Fsd2MzTL9unfHeJPAMhPfPWlgFKPIfJIRl-IWk8JEu_zX_S8o62bady3jHinUDHnJfzXxPqy-NF208tCtxC70EglEnBjhoc-t0hueQcuHfTzsJUcYoum3qyJKJhl2Oi7b8KsEH4_qPEwmbshNoXqCZ9LSurgK9ltACNlSXITO_TuHjMgA1U5m0nFBfMT7zn3SRjuJMtP-hPgPzA%3D%3D",
+    "p": "",
+    "t": "document"
+   },
+   {
+    "m": "GET",
+    "u": "https://job-boards.cdn.greenhouse.io/locales/en/board.EQO05ZisDgYicUYtxKdpBR223TBY8oPWLgDi4VZ3dQU.json",
+    "p": "",
+    "t": "fetch"
+   },
+   {
+    "m": "GET",
+    "u": "https://job-boards.cdn.greenhouse.io/locales/en/job_post.Ra-y6xbf2YboU4ZDdVRIK-YXJu06TL2OHb-TBDzXnWc.json",
+    "p": "",
+    "t": "fetch"
+   },
+   {
+    "m": "GET",
+    "u": "https://job-boards.cdn.greenhouse.io/locales/en/common.JhgW1MtlxQMWLxqjNtT6nMMubUGRVw8hHuLsUmHD0-8.json",
+    "p": "",
+    "t": "fetch"
    }
   ],
-  "json": {},
+  "json": {
+   "https://job-boards.cdn.greenhouse.io/locales/en/board.EQO05ZisDgYicUYtxKdpBR223TBY8oPWLgDi4VZ3dQU.json": {
+    "status": 200,
+    "len": 697,
+    "snippet": "{\n  \"page_title\": \"Jobs at {{ companyName }}\",\n  \"current_openings\": \"Current openings at {{ companyName }}\",\n  \"total_jobs_one\": \"{{count}} job\",\n  \"total_jobs_other\": \"{{count}} jobs\",\n  \"no_department\": \"No Department\",\n  \"featured_jobs\": \"Featured Jobs\",\n  \"job_posts\": {\n    \"no_job_posts\": \"There are no current openings.\",\n    \"no_jobs_matching_filter\": \"There are no jobs that fit these filter criteria\",\n    \"change_filters\": \"Please change filters to view other jobs\",\n    \"job_header\": \"Job\",\n    \"contacts_header\": \"Contacts\"\n  },\n  \"filters\": {\n    \"department\": \"Department\",\n    \"office\": \"Office\",\n    \"search\": {\n      \"label\": \"Search\",\n      \"placeholder\": \"Search\"\n    }\n  }\n}\n"
+   },
+   "https://job-boards.cdn.greenhouse.io/locales/en/job_post.Ra-y6xbf2YboU4ZDdVRIK-YXJu06TL2OHb-TBDzXnWc.json": {
+    "status": 200,
+    "len": 14537,
+    "snippet": "{\n  \"page_title\": \"Job Application for {{ title }} at {{ companyName }}\",\n  \"select\": {\n    \"placeholder\": \"Select...\",\n    \"clear_selection\": \"Clear selections\",\n    \"remove_selection\": \"Remove selection\",\n    \"toggle_flyout\": \"Toggle flyout\",\n    \"loading\": \"Loading...\"\n  },\n  \"ai_disclaimer\": {\n    \"learn_more\": \"Learn more\",\n    \"done\": \"Done\"\n  },\n  \"application\": {\n    \"apply_to_job\": \"Apply for this job\",\n    \"is_required\": \"{{ fieldName }} is required.\",\n    \"field_is_required\": \"This field is required.\",\n    \"invalid_email\": \"Please enter a valid email address (example@domain.com).\",\n    \"email_suggestion_prompt\": \"Did you mean:\",\n    \"missing_country\": \"Select a country\",\n    \"inva"
+   },
+   "https://job-boards.cdn.greenhouse.io/locales/en/common.JhgW1MtlxQMWLxqjNtT6nMMubUGRVw8hHuLsUmHD0-8.json": {
+    "status": 200,
+    "len": 432,
+    "snippet": "{\n  \"errors\": {\n    \"generic\": \"Uh oh, something went wrong...\",\n    \"page_not_found\": \"Page not found\",\n    \"job_board_inactive\": \"The job board you were viewing is no longer active.\",\n    \"job_post_inactive\": \"The job you are looking for is no longer open.\"\n  },\n  \"labels\": {\n    \"greenhouse_logo\": \"Greenhouse logo\",\n    \"logo\": \"Logo\",\n    \"banner\": \"Banner\"\n  },\n  \"tags\": {\n    \"new\": \"New\",\n    \"featured\": \"Featured\"\n  }\n}\n"
+   }
+  },
   "joblinks": [],
-  "n_requests": 7,
+  "n_requests": 90,
   "error": ""
  },
  {
@@ -73,7 +118,7 @@
   "json": {},
   "joblinks": [],
   "n_requests": 1,
-  "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://www.qube-rt.com/careers/\nCall log:\n  - navigating to \"https://www.qube-rt.com/careers/\", waiting until \"domcontentloaded\"\n"
+  "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.qube-rt.com/careers/\nCall log:\n  - navigating to \"https://www.qube-rt.com/careers/\", waiting until \"domcontentloaded\"\n"
  },
  {
   "firm": "Citadel",
@@ -92,7 +137,7 @@
   ],
   "json": {},
   "joblinks": [],
-  "n_requests": 18,
+  "n_requests": 19,
   "error": ""
  },
  {
@@ -138,13 +183,15 @@
   ],
   "json": {},
   "joblinks": [],
-  "n_requests": 120,
+  "n_requests": 118,
   "error": ""
  },
  {
   "firm": "Morgan Stanley",
   "careers": "https://morganstanley.eightfold.ai/careers?query=2027&location=London",
-  "visited": [],
+  "visited": [
+   "https://morganstanley.eightfold.ai/careers?query=2027&start=0&location=London&pid=549799679185&sort_by=relevance&filter_distance=160&filter_include_remote=1&filter_include_relocation=0"
+  ],
   "ats": {
    "eightfold": [
     "morganstanley.eightfold.ai"
@@ -156,12 +203,193 @@
     "u": "https://morganstanley.eightfold.ai/careers?query=2027&location=London",
     "p": "",
     "t": "document"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=2027&location=London&start=0&",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en&queried_location=London",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/match_details?position_id=549799679185&domain=morganstanley.com",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/position_insights?position_id=549799679185&domain=morganstanley.com",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/suggest?term=2027&dictionary=job_search&domain=morganstanley.com",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/suggest?term=London&dictionary=position_profile_locations&domain=morganstanley.com&enableLocationGeocodeNormalization=true",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/overrides?position_id=549799679185&domain=morganstanley.com&hl=en",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/similar_positions?domain=morganstanley.com&position_id=549799679185",
+    "p": "",
+    "t": "xhr"
+   },
+   {
+    "m": "POST",
+    "u": "https://morganstanley.eightfold.ai/vslog?event=pageInteractiveTime&namespace=pcsx_job_search",
+    "p": "{\"data_json\":{\"appName\":\"pcsx\",\"pageNamespace\":\"pcsx_job_search\",\"path\":\"/careers\",\"visitCount\":1,\"pageVisitTs\":1797062483504,\"pageVisitTimeFromPageLoad\":921.8999999999978,\"events\":[{\"eventName\":\"pcsx_search_results_loaded\",\"ts\":1797062484186,\"timeFromPageLoad\":1603.5000000000036},{\"eventName\":\"pcsx_job_details_loaded\",\"ts\":1797062484617,\"timeFromPageLoad\":2034.2000000000007}],\"apiMetrics\":[{\"name\":\"https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=2027&location=London&start=0&\",\"entryType\":\"resource\",\"startTime\":1012.5000000000036,\"duration\":404.29999999999563,\"navigationId\":8772,\"initiatorType\":\"xmlhttprequest\",\"deliveryType\":\"\",\"nextHopProtocol\":\"h3\",\"renderBlockingStatus\":\"non-blocking\",\"contentType\":\"application/json\",\"contentEncoding\":\"gzip\",\"workerStart\":0,\"workerRouterEvaluationStart\":0,\"workerCacheLookupStart\":0,\"workerMatchedRouterSource\":\"\",\"workerFinalRouterSource\":\"\",\"workerMatchedSourceType\":\"\",\"workerFinalSourceType\":\"\",\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":1012.5000000000036,\"domainLookupStart\":1012.5000000000036,\"domainLookupEnd\":1012.5000000000036,\"connectStart\":1012.5000000000036,\"secureConnectionStart\":1012.5000000000036,\"connectEnd\":1012.5000000000036,\"requestStart\":1012.7999999999993,\"responseStart\":1416.2000000000007,\"firstInterimResponseStart\":0,\"finalResponseHeadersStart\":1416.2000000000007,\"responseEnd\":1416.7999999999993,\"transferSize\":3959,\"encodedBodySize\":3659,\"decodedBodySize\":16685,\"responseStatus\":200,\"serverTiming\":[],\"traceId\":\"732d787f813f418b9b4b8af23bf72e6b\"},{\"name\":\"https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en&queried_location=London\",\"entryType\":\"resource\",\"startTime\":1618.2000000000007,\"duration\":411.59999999999854,\"navigationId\":8772,\"initiatorType\":\"xmlhttprequest\",\"deliveryType\":\"\",\"nextHopProtocol\":\"h3\",\"renderBlockingStatus\":\"non-blocking\",\"contentType\":\"application/json\",\"contentEncoding\":\"gzip\",\"workerStart\":0,\"workerRouterEvaluationStart\":0,\"workerCacheLookupStart\":0,\"workerMatchedRouterSource\":\"\",\"workerFinalRouterSource\":\"\",\"workerMatchedSourceType\":\"\",\"workerFinalSourceType\":\"\",\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":1618.2000000000007,\"domainLookupStart\":1618.2000000000007,\"domainLookupEnd\":1618.2000000000007,\"connectStart\":1618.2000000000007,\"secureConnectionStart\":1618.2000000000007,\"connectEnd\":1618.2000000000007,\"requestStart\":1619.1000000000022,\"responseStart\":2027.7999999999993,\"firstInterimResponseStart\":0,\"finalResponseHeadersStart\":2027.7999999999993,\"responseEnd\":2029.7999999999993,\"transferSize\":4019,\"encodedBodySize\":3719,\"decodedBodySize\":9044,\"responseStatus\":200,\"serverTiming\":[],\"traceId\":\"b50ff54724944d52a432182c8c3a228e\"}],\"navigationType\":\"initialVisit\",\"performanceNavigationTiming\":{\"name\":\"https://morganstanley.eightfold.ai/careers?query=2027&location=London\",\"entryType\":\"navigation\",\"startTime\":0,\"duration\":1369.0000000000036,\"navigationId\":8772,\"initiat",
+    "t": "xhr"
+   },
+   {
+    "m": "GET",
+    "u": "https://www.morganstanley.com/people-opportunities/students-graduates",
+    "p": "",
+    "t": "document"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/careers/job/549799679185",
+    "p": "",
+    "t": "document"
+   },
+   {
+    "m": "GET",
+    "u": "https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en",
+    "p": "",
+    "t": "xhr"
    }
   ],
-  "json": {},
-  "joblinks": [],
-  "n_requests": 50,
-  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://morganstanley.eightfold.ai/careers?query=2027&location=London\", waiting until \"domcontentloaded\"\n"
+  "json": {
+   "https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=2027&location=London&start=0&": {
+    "status": 200,
+    "len": 16685,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"positions\": [{\"id\": 549799679185, \"displayJobId\": \"PT-JR042449\", \"name\": \"Private Equity Funds and Transactional Lawyer\", \"locations\": [\"London, United Kingdom\"], \"standardizedLocations\": [\"London, England, GB\"], \"postedTs\": 1787270400, \"solrScore\": null, \"stars\": 0, \"department\": \"Coverage Advisory\", \"creationTs\": 1786924800, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"PT-JR042449\", \"positionUrl\": \"/careers/job/549799679185\"}, {\"id\": 549801641827, \"displayJobId\": \"PT-JR047258\", \"name\": \"Security Manager - Director (Equivalent to AVP)\", \"locations\": [\"London, United Kingdom\"], \"standardi"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/match_details?position_id=549799679185&domain=morganstanley.com": {
+    "status": 200,
+    "len": 84,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {}, \"metadata\": null}\n"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/position_insights?position_id=549799679185&domain=morganstanley.com": {
+    "status": 200,
+    "len": 935,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"insights\": {\"skills\": {\"Brokerage\": 2, \"Tax Planning\": 1, \"Portfolio Management\": 1, \"Risk Management\": 1}, \"company\": {\"JP Morgan Chase & Co\": {\"name\": \"JPMorgan Chase & Co.\", \"count\": 2, \"logo\": \"https://static.vscdn.net/images/logos/1780486293-jpmorgan.com_jpmorgan_chase_co.png\"}, \"JP Morgan\": {\"name\": \"J.P. Morgan\", \"count\": 2, \"logo\": \"https://static.vscdn.net/images/logos/1780484650-jpmorgan.com_j_p_morgan.png\"}, \"Wipro Technologies\": {\"name\": \"Wipro\", \"count\": 1, \"logo\": \"https://static.vscdn.net/images/wipro.com/Wipro_Secondary Logo_Color_RGB.png\"}, \"Wells Fargo\": {\"name\": \"Wells Fargo\", \"count\": 1, \"logo\": \"https://stat"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en&queried_location=London": {
+    "status": 200,
+    "len": 9044,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"id\": 549799679185, \"displayJobId\": \"PT-JR042449\", \"name\": \"Private Equity Funds and Transactional Lawyer\", \"locations\": [\"London, United Kingdom\"], \"standardizedLocations\": [\"London, England, GB\"], \"postedTs\": 1787270400, \"stars\": 0, \"department\": \"Coverage Advisory\", \"creationTs\": 1786924800, \"jobDescription\": \"<p><span><b>Private Equity Funds and Transactional Lawyer</b><br><b>Location: London</b></span></p><p><span><b>JR042449</b></span></p><p></p><p>The EMEA Legal and Compliance Department oversees the Firm's compliance with regulatory, transactional, and operational requirements across Morgan Stanley's businesses in the EME"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/overrides?position_id=549799679185&domain=morganstanley.com&hl=en": {
+    "status": 200,
+    "len": 113,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"pcsxBaseConfigOverrides\": {}}, \"metadata\": null}\n"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/similar_positions?domain=morganstanley.com&position_id=549799679185": {
+    "status": 200,
+    "len": 4960,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"positions\": [{\"id\": 549798852973, \"displayJobId\": \"JR040297\", \"name\": \"Investment Banking Division - France FIG - Vice President\", \"locations\": [\"Paris, France\"], \"standardizedLocations\": [\"Paris, IDF, FR\"], \"postedTs\": 1783555200, \"solrScore\": null, \"stars\": 0, \"department\": \"Banking\", \"creationTs\": 1783468800, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"JR040297\", \"positionUrl\": \"/careers/job/549798852973\"}, {\"id\": 549800739495, \"displayJobId\": \"JR045461\", \"name\": \"Investment Banking Industrials Associate / Vice President - New York\", \"locations\": [\"New York, New York, United States of"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en": {
+    "status": 200,
+    "len": 9044,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"id\": 549799679185, \"displayJobId\": \"PT-JR042449\", \"name\": \"Private Equity Funds and Transactional Lawyer\", \"locations\": [\"London, United Kingdom\"], \"standardizedLocations\": [\"London, England, GB\"], \"postedTs\": 1787270400, \"stars\": 0, \"department\": \"Coverage Advisory\", \"creationTs\": 1786924800, \"jobDescription\": \"<p><span><b>Private Equity Funds and Transactional Lawyer</b><br><b>Location: London</b></span></p><p><span><b>JR042449</b></span></p><p></p><p>The EMEA Legal and Compliance Department oversees the Firm's compliance with regulatory, transactional, and operational requirements across Morgan Stanley's businesses in the EME"
+   }
+  },
+  "joblinks": [
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549799679185",
+    "Private Equity Funds and Transactional Lawyer\nLondon, United Kingdom\nCoverage Ad"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549801641827",
+    "Security Manager - Director (Equivalent to AVP)\nLondon, United Kingdom\nSecurity "
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549799953515",
+    "Structured and Exchange-Traded Product Market-Making Developer - VP\nLondon, Unit"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549801642190",
+    "Security Control Room Manager\nLondon, United Kingdom\nSecurity & Investigations\nH"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549799980246",
+    "Global Financial Crimes - Director (Equivalent to AVP Level)\nLondon, United King"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549801018280",
+    "Full Stack Software Engineer - VP\nLondon, United Kingdom\nSoftware Engineering\nHy"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800678803",
+    "EMEA Head of Travel & Expense Management - Vice President\nLondon, United Kingdom"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800232889",
+    "Developer (Python)\nLondon, United Kingdom\nSoftware Engineering\nPosted 10 days ag"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549798852973",
+    "Investment Banking Division - France FIG - Vice President\nParis, France\nBanking\n"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800739495",
+    "Investment Banking Industrials Associate / Vice President - New York\nNew York, N"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549797933122",
+    "Investment Banking Vice President – Latin America Coverage, New York\nNew York, N"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549795516662",
+    "Investment Banking Associate / Vice President – New York\nNew York, New York, Uni"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800429045",
+    "GIMA Operational Due Diligence (OpDD) Vice President/Executive Director\nPurchase"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549801182674",
+    "Investment Banking Healthcare Vice President – New York or San Francisco\nNew Yor"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549801607133",
+    "Fixed Income Division - Vice President, BCU Docs Negotiator (Mumbai)\nMumbai, Mah"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800896338",
+    "Research Division - Vice President/Executive Director, Chief Operating Officer ("
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800864779",
+    "Legal and Compliance, FID Compliance, Vice President or Executive Director\nTokyo"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549800784212",
+    "Institutional Equity Division - Vice President, Delta 1 Strat (London)\nLondon, U"
+   ]
+  ],
+  "n_requests": 212,
+  "error": " follow https://www.morganstanley.com/people-opportunities/students-: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.morganstanley.com/people follow https://morganstanley.eightfold.ai/careers/job/549799679185: Page.goto: Navigation to \"https://morganstanley.eightfold.ai/careers/job/5497996"
  },
  {
   "firm": "Bank of America",
@@ -228,11 +456,11 @@
    "https://careers.societegenerale.com/sg-careers-offers/get-token": {
     "status": 200,
     "len": 1386,
-    "snippet": "{\"token\":\"eyJ0eXAiOiJKV1QiLCJraWQiOiJyK0JHODQ5WExGUXFnSkJhaThBMGdVd3I0U0E9IiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJjdHMiOiJPQVVUSDJfU1RBVEVMRVNTX0dSQU5UIiwiYXVkaXRUcmFja2luZ0lkIjoiOTIwMGEwYTQtYWJjYS00YWVhLTkwZTctNmQxMDM3YjAxOGZkLTU0MjI2MDUzOCIsInN1Ym5hbWUiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJpc3MiOiJodHRwczovL3Nzby5zZ21hcmtldHMuY29tOjQ0My9zZ2Nvbm5lY3Qvb2F1dGgyIiwidG9rZW5OYW1lIjoiYWNjZXNzX3Rva2VuIiwidG9rZW5fdHlwZSI6IkJlYXJlciIsImF1dGhHcmFudElkIjoiUjU4T0VyVENxWjIzdWxoRG9pU2JuVDc1WXBRIiwiY2xpZW50X2lkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwiYXVkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwibmJmIjoxNzk3MDYxNjE"
+    "snippet": "{\"token\":\"eyJ0eXAiOiJKV1QiLCJraWQiOiJyK0JHODQ5WExGUXFnSkJhaThBMGdVd3I0U0E9IiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJjdHMiOiJPQVVUSDJfU1RBVEVMRVNTX0dSQU5UIiwiYXVkaXRUcmFja2luZ0lkIjoiMDQwNjk4ODgtOWRkMi00MWQ5LWI5ODgtNWQ1NGRmMzZmOTk4LTU0MjU1Nzg2OSIsInN1Ym5hbWUiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJpc3MiOiJodHRwczovL3Nzby5zZ21hcmtldHMuY29tOjQ0My9zZ2Nvbm5lY3Qvb2F1dGgyIiwidG9rZW5OYW1lIjoiYWNjZXNzX3Rva2VuIiwidG9rZW5fdHlwZSI6IkJlYXJlciIsImF1dGhHcmFudElkIjoiSEFoemx5Tjk0cERTZ3ZWMDFldFlaMnNjT1FFIiwiY2xpZW50X2lkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwiYXVkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwibmJmIjoxNzk3MDYyMTY"
    }
   },
   "joblinks": [],
-  "n_requests": 50,
+  "n_requests": 51,
   "error": ""
  },
  {
@@ -280,30 +508,149 @@
    "https://www.ubs.com/bin/ubs/caas/v2/searchContentAbstracts": {
     "status": 200,
     "len": 15049,
-    "snippet": "{\"totalHits\":11,\"documents\":[{\"fields\":{\".score\":[375.69327],\"aem_pageID\":[\"1a511cba-1477-40ca-8d61-b5c234071506\"],\"as_contentTypes\":[\"CONTENT\"],\"title\":[\"Join our team in Poland.\"],\"as_teaserText\":[\"Picture yourself here.\"],\"as_videoAvailable\":[false],\"as_mainImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/mainimage.1790720009132.jpg\"],\"as_squareImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized11.1790720009132.jpg\"],\"as_thumbnailImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized43.1790720009132.jpg\"],\"as_displayD"
+    "snippet": "{\"totalHits\":11,\"documents\":[{\"fields\":{\".score\":[389.4535],\"aem_pageID\":[\"1a511cba-1477-40ca-8d61-b5c234071506\"],\"as_contentTypes\":[\"CONTENT\"],\"title\":[\"Join our team in Poland.\"],\"as_teaserText\":[\"Picture yourself here.\"],\"as_videoAvailable\":[false],\"as_mainImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/mainimage.1790720009132.jpg\"],\"as_squareImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized11.1790720009132.jpg\"],\"as_thumbnailImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized43.1790720009132.jpg\"],\"as_displayDa"
    }
   },
   "joblinks": [],
-  "n_requests": 513,
+  "n_requests": 539,
   "error": ""
  },
  {
   "firm": "HSBC",
-  "careers": "https://mycareer.hsbc.com/en_GB/external/SearchJobs",
-  "visited": [],
+  "careers": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
+  "visited": [
+   "https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
+   "https://www.hsbc.com/investors/fixed-income-investors/issuance-programmes?page=1&take=20",
+   "https://www.hsbc.com/careers/students-and-graduates"
+  ],
   "ats": {},
   "apis": [
    {
     "m": "GET",
-    "u": "https://mycareer.hsbc.com/en_GB/external/SearchJobs",
+    "u": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
+    "p": "",
+    "t": "document"
+   },
+   {
+    "m": "GET",
+    "u": "https://www.hsbc.com/careers/students-and-graduates",
     "p": "",
     "t": "document"
    }
   ],
   "json": {},
-  "joblinks": [],
-  "n_requests": 1,
-  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mycareer.hsbc.com/en_GB/external/SearchJobs\nCall log:\n  - navigating to \"https://mycareer.hsbc.com/en_GB/external/SearchJobs\", waiting until \"domcontentloaded\"\n"
+  "joblinks": [
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Data-Graduate-S1-4NB/1379804357/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Data - Graduate\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Markets-Sales-and-Trading-Internship-NY-10001/1378833857/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Markets - Sales and Trading - Internship\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Global-Investment-Research-Internship-USA%2C-New-York-NY-10001/1378833557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Global Investment Research - Internship - USA, New York\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Relationship-Management-Corporate-and-Institutional-Banking-Internship-NY-10001/1378904357/?feedId=434057&utm_source=CareerSite&utm_campaign=",
+    "Relationship Management - Corporate and Institutional Banking - Internship\n(open"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Relationship-Management-Corporate-and-Institutional-Banking-Internship-NY-10001/1378904357/?feedId=434057&utm_source=CareerSite&utm_campaign=",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Investment-Banking-Internship-NY-10001/1378904557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Investment Banking - Internship\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-HSBC-Infrastructure-Finance-and-Sustainability-Internship-NY-10001/1378904457/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalen",
+    "HSBC Infrastructure Finance and Sustainability - Internship\n(opens in new window"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/New-York-HSBC-Infrastructure-Finance-and-Sustainability-Internship-NY-10001/1378904457/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalen",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Houston-Relationship-Management-Corporate-and-Institutional-Banking-Internship-TX-77056/1378903857/?feedId=434057&utm_source=CareerSite&utm_campaign=E",
+    "Relationship Management - Corporate and Institutional Banking - Internship\n(open"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Houston-Relationship-Management-Corporate-and-Institutional-Banking-Internship-TX-77056/1378903857/?feedId=434057&utm_source=CareerSite&utm_campaign=E",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/San-Francisco-Relationship-Management-Corporate-and-Institutional-Banking-Internship-CA-94111/1378897957/?feedId=434057&utm_source=CareerSite&utm_camp",
+    "Relationship Management - Corporate and Institutional Banking - Internship\n(open"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/San-Francisco-Relationship-Management-Corporate-and-Institutional-Banking-Internship-CA-94111/1378897957/?feedId=434057&utm_source=CareerSite&utm_camp",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Any-Relationship-Management-Corporate-and-Institutional-Banking-Internship-US%2C-Los-Angeles-CA-95814/1378905757/?feedId=434057&utm_source=CareerSite&",
+    "Relationship Management - Corporate and Institutional Banking - Internship - US,"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Any-Relationship-Management-Corporate-and-Institutional-Banking-Internship-US%2C-Los-Angeles-CA-95814/1378905757/?feedId=434057&utm_source=CareerSite&",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Singapore-HSBC-Apprenticeship-Programme-018983/1378670157/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "HSBC Apprenticeship Programme\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Singapore-HSBC-Student-Work-Placement-Internship-Singapore-018983/1378767157/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "HSBC Student Work Placement Internship - Singapore\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Investment-Banking-Graduate-Duba/1377484757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Investment Banking - Graduate\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Business-Analyst-International-Wealth-and-Premier-Banking-Graduate-Duba/1377484557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTal",
+    "Business Analyst - International Wealth and Premier Banking - Graduate\n(opens in"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Business-Analyst-International-Wealth-and-Premier-Banking-Graduate-Duba/1377484557/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTal",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Relationship-Management-Corporate-and-Institutional-Banking-Graduate-Duba/1377484357/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingT",
+    "Relationship Management - Corporate and Institutional Banking - Graduate\n(opens "
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Relationship-Management-Corporate-and-Institutional-Banking-Graduate-Duba/1377484357/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingT",
+    "View vacancy\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Women-in-Technology-Women-who-code-Insight-Programme-S1-4NB/1376922757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Women in Technology - Women who code - Insight Programme\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Sheffield Tech Insight Programme\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Commercial-Banking-Internship-Hong/1371079357/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Relationship Management - Commercial Banking - Internship\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Retail-Banking-and-Wealth-Internship-Hong/1371076757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Relationship Management - Retail Banking and Wealth - Internship\n(opens in new w"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Guangzhou-Engineering-Graduate-GD-510170/1371118457/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Engineering - Graduate\n(opens in new window)"
+   ],
+   [
+    "https://apply.careers.hsbc.com/emergingtalent/job/Xi'an-Engineering-Graduate-SN-710077/1371118957/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
+    "Engineering - Graduate\n(opens in new window)"
+   ]
+  ],
+  "n_requests": 98,
+  "error": ""
  },
  {
   "firm": "MUFG",
@@ -376,7 +723,7 @@
    }
   },
   "joblinks": [],
-  "n_requests": 261,
+  "n_requests": 260,
   "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
  },
  {
@@ -413,7 +760,7 @@
    }
   },
   "joblinks": [],
-  "n_requests": 90,
+  "n_requests": 92,
   "error": ""
  }
 ]
