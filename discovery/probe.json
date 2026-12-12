@@ -1,24 +1,171 @@
 [
  {
-  "firm": "Flow Traders",
+  "firm": "Chicago Trading Company",
   "adapter": "greenhouse",
-  "token": "flowtraders",
-  "jobs": 43,
-  "url": "https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs"
+  "token": "chicagotradingcampus",
+  "jobs": 4,
+  "url": "https://boards-api.greenhouse.io/v1/boards/chicagotradingcampus/jobs"
  },
  {
-  "firm": "Virtu Financial",
+  "firm": "Chicago Trading Company",
   "adapter": "greenhouse",
-  "token": "virtu",
-  "jobs": 39,
-  "url": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs"
+  "token": "ctccampusboard",
+  "jobs": 2,
+  "url": "https://boards-api.greenhouse.io/v1/boards/ctccampusboard/jobs"
  },
  {
-  "firm": "Qube Research & Technologies",
+  "firm": "Akuna Capital",
+  "adapter": "greenhouse",
+  "token": "akunacapital",
+  "jobs": 32,
+  "url": "https://boards-api.greenhouse.io/v1/boards/akunacapital/jobs"
+ },
+ {
+  "firm": "Belvedere Trading",
+  "adapter": "lever",
+  "token": "belvederetrading",
+  "jobs": 10,
+  "url": "https://api.lever.co/v0/postings/belvederetrading?mode=json"
+ },
+ {
+  "firm": "Geneva Trading",
+  "adapter": "greenhouse",
+  "token": "genevatrading",
+  "jobs": 10,
+  "url": "https://boards-api.greenhouse.io/v1/boards/genevatrading/jobs"
+ },
+ {
+  "firm": "Vatic Labs",
+  "adapter": "greenhouse",
+  "token": "vaticlabs",
+  "jobs": 4,
+  "url": "https://boards-api.greenhouse.io/v1/boards/vaticlabs/jobs"
+ },
+ {
+  "firm": "Vatic Labs",
+  "adapter": "smartrecruiters",
+  "token": "vaticlabs",
+  "jobs": 1,
+  "url": "https://api.smartrecruiters.com/v1/companies/vaticlabs/postings?limit=100"
+ },
+ {
+  "firm": "Simplex",
+  "adapter": "greenhouse",
+  "token": "simplextrading",
+  "jobs": 5,
+  "url": "https://boards-api.greenhouse.io/v1/boards/simplextrading/jobs"
+ },
+ {
+  "firm": "BlueCrest",
+  "adapter": "smartrecruiters",
+  "token": "bluecrest",
+  "jobs": 1,
+  "url": "https://api.smartrecruiters.com/v1/companies/bluecrest/postings?limit=100"
+ },
+ {
+  "firm": "Fulcrum",
+  "adapter": "ashby",
+  "token": "fulcrum",
+  "jobs": 10,
+  "url": "https://api.ashbyhq.com/posting-api/job-board/fulcrum"
+ },
+ {
+  "firm": "Garda Capital",
+  "adapter": "greenhouse",
+  "token": "gardacp",
+  "jobs": 6,
+  "url": "https://boards-api.greenhouse.io/v1/boards/gardacp/jobs"
+ },
+ {
+  "firm": "TP ICAP",
+  "adapter": "smartrecruiters",
+  "token": "tpicap",
+  "jobs": 4,
+  "url": "https://api.smartrecruiters.com/v1/companies/tpicap/postings?limit=100"
+ },
+ {
+  "firm": "Hudson River Trading",
+  "adapter": "greenhouse",
+  "token": "wehrtyou",
+  "jobs": 84,
+  "url": "https://boards-api.greenhouse.io/v1/boards/wehrtyou/jobs"
+ },
+ {
+  "firm": "Tower Research",
+  "adapter": "greenhouse",
+  "token": "towerresearchcapital",
+  "jobs": 90,
+  "url": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs"
+ },
+ {
+  "firm": "Qube RT",
   "adapter": "greenhouse",
   "token": "quberesearchandtechnologies",
   "jobs": 211,
   "url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"
+ },
+ {
+  "firm": "Jane Street",
+  "adapter": "greenhouse",
+  "token": "janestreet",
+  "jobs": 220,
+  "url": "https://boards-api.greenhouse.io/v1/boards/janestreet/jobs"
+ },
+ {
+  "firm": "Man Group",
+  "adapter": "greenhouse",
+  "token": "mangroup",
+  "jobs": 55,
+  "url": "https://boards-api.greenhouse.io/v1/boards/mangroup/jobs"
+ },
+ {
+  "firm": "Winton",
+  "adapter": "greenhouse",
+  "token": "winton",
+  "jobs": 9,
+  "url": "https://boards-api.greenhouse.io/v1/boards/winton/jobs"
+ },
+ {
+  "firm": "Capstone",
+  "adapter": "greenhouse",
+  "token": "capstoneinvestmentadvisors",
+  "jobs": 7,
+  "url": "https://boards-api.greenhouse.io/v1/boards/capstoneinvestmentadvisors/jobs"
+ },
+ {
+  "firm": "Systematica",
+  "adapter": "pinpoint",
+  "token": "systematica",
+  "jobs": 1,
+  "url": "https://systematica.pinpointhq.com/postings.json"
+ },
+ {
+  "firm": "Graviton",
+  "adapter": "greenhouse",
+  "token": "gravitonresearchcapital",
+  "jobs": 22,
+  "url": "https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs"
+ },
+ {
+  "firm": "Jump Trading",
+  "adapter": "greenhouse",
+  "token": "jumptrading",
+  "jobs": 71,
+  "url": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs"
+ },
+ {
+  "firm": "Maven",
+  "adapter": "greenhouse",
+  "token": "mavensecuritiesholdingltd",
+  "jobs": 33,
+  "url": "https://boards-api.greenhouse.io/v1/boards/mavensecuritiesholdingltd/jobs"
+ },
+ {
+  "firm": "Mako",
+  "adapter": "greenhouse",
+  "token": "mako",
+  "jobs": 3,
+  "url": "https://boards-api.greenhouse.io/v1/boards/mako/jobs"
  },
  {
   "firm": "Wintermute",
@@ -28,24 +175,38 @@
   "url": "https://api.lever.co/v0/postings/wintermute-trading?mode=json"
  },
  {
-  "firm": "Mako Trading",
+  "firm": "GSR",
   "adapter": "greenhouse",
-  "token": "mako",
+  "token": "gsrmarkets",
+  "jobs": 8,
+  "url": "https://boards-api.greenhouse.io/v1/boards/gsrmarkets/jobs"
+ },
+ {
+  "firm": "Keyrock",
+  "adapter": "ashby",
+  "token": "keyrock",
+  "jobs": 14,
+  "url": "https://api.ashbyhq.com/posting-api/job-board/keyrock"
+ },
+ {
+  "firm": "B2C2",
+  "adapter": "greenhouse",
+  "token": "b2c2",
   "jobs": 3,
-  "url": "https://boards-api.greenhouse.io/v1/boards/mako/jobs"
+  "url": "https://boards-api.greenhouse.io/v1/boards/b2c2/jobs"
  },
  {
-  "firm": "GSA Capital",
+  "firm": "Flow Traders",
   "adapter": "greenhouse",
-  "token": "gsacapital",
-  "jobs": 10,
-  "url": "https://boards-api.greenhouse.io/v1/boards/gsacapital/jobs"
+  "token": "flowtraders",
+  "jobs": 43,
+  "url": "https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs"
  },
  {
-  "firm": "Winton",
+  "firm": "Virtu",
   "adapter": "greenhouse",
-  "token": "winton",
-  "jobs": 9,
-  "url": "https://boards-api.greenhouse.io/v1/boards/winton/jobs"
+  "token": "virtu",
+  "jobs": 39,
+  "url": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs"
  }
 ]

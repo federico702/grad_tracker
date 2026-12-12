@@ -58,7 +58,7 @@
    },
    {
     "m": "GET",
-    "u": "https://job-boards.greenhouse.io/embed/job_board?for=virtu&validityToken=bj6pUgnWyAqZmMY9PCWBty8SsFy9508avTrMsYyVsvwGvGcp3anPzNUEENg7yEfyYc814ivCN6GJbXx5DKBaZlUo8zCrKRc3zDpvxz9qPkYy591FGd5TNmBecOOssmPcC4xral8Fsd2MzTL9unfHeJPAMhPfPWlgFKPIfJIRl-IWk8JEu_zX_S8o62bady3jHinUDHnJfzXxPqy-NF208tCtxC70EglEnBjhoc-t0hueQcuHfTzsJUcYoum3qyJKJhl2Oi7b8KsEH4_qPEwmbshNoXqCZ9LSurgK9ltACNlSXITO_TuHjMgA1U5m0nFBfMT7zn3SRjuJMtP-hPgPzA%3D%3D",
+    "u": "https://job-boards.greenhouse.io/embed/job_board?for=virtu&validityToken=WBgWnpCHfwl_xhChgaf39dN9iVjF-WNiiCkTHEw8dBDj8WhnelPWrs4LXZMPyFSE2K5s9eyEuTe_YTYXSn8GP-qqWCW_gn4PXN5KpnAq4oOqORIoDi9R-heznHMhz9RW-17lbQc4XenLeGMaOkBeFU3YraHkDyHSCHmwdaOqQSFfSZPyuULUuW7KjikACuV26V8hiZm863hepkvnK9urABmcycERZWS7vMENcAO6eVZr-4E1iqXRVRnsr5V5EOEqp1tQYNL-u6R89Wnh4pg-uul-icRTgwMkMwiDsUKgZn0C3OIahm8wrwnmy2-TEu5Kz-dTj-7MI8w9G1HqkgUe2Q%3D%3D",
     "p": "",
     "t": "document"
    },
@@ -99,7 +99,7 @@
    }
   },
   "joblinks": [],
-  "n_requests": 90,
+  "n_requests": 92,
   "error": ""
  },
  {
@@ -183,7 +183,7 @@
   ],
   "json": {},
   "joblinks": [],
-  "n_requests": 118,
+  "n_requests": 119,
   "error": ""
  },
  {
@@ -194,7 +194,8 @@
   ],
   "ats": {
    "eightfold": [
-    "morganstanley.eightfold.ai"
+    "morganstanley.eightfold.ai",
+    "vs-errors.eightfold.ai"
    ]
   },
   "apis": [
@@ -255,7 +256,7 @@
    {
     "m": "POST",
     "u": "https://morganstanley.eightfold.ai/vslog?event=pageInteractiveTime&namespace=pcsx_job_search",
-    "p": "{\"data_json\":{\"appName\":\"pcsx\",\"pageNamespace\":\"pcsx_job_search\",\"path\":\"/careers\",\"visitCount\":1,\"pageVisitTs\":1797062483504,\"pageVisitTimeFromPageLoad\":921.8999999999978,\"events\":[{\"eventName\":\"pcsx_search_results_loaded\",\"ts\":1797062484186,\"timeFromPageLoad\":1603.5000000000036},{\"eventName\":\"pcsx_job_details_loaded\",\"ts\":1797062484617,\"timeFromPageLoad\":2034.2000000000007}],\"apiMetrics\":[{\"name\":\"https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=2027&location=London&start=0&\",\"entryType\":\"resource\",\"startTime\":1012.5000000000036,\"duration\":404.29999999999563,\"navigationId\":8772,\"initiatorType\":\"xmlhttprequest\",\"deliveryType\":\"\",\"nextHopProtocol\":\"h3\",\"renderBlockingStatus\":\"non-blocking\",\"contentType\":\"application/json\",\"contentEncoding\":\"gzip\",\"workerStart\":0,\"workerRouterEvaluationStart\":0,\"workerCacheLookupStart\":0,\"workerMatchedRouterSource\":\"\",\"workerFinalRouterSource\":\"\",\"workerMatchedSourceType\":\"\",\"workerFinalSourceType\":\"\",\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":1012.5000000000036,\"domainLookupStart\":1012.5000000000036,\"domainLookupEnd\":1012.5000000000036,\"connectStart\":1012.5000000000036,\"secureConnectionStart\":1012.5000000000036,\"connectEnd\":1012.5000000000036,\"requestStart\":1012.7999999999993,\"responseStart\":1416.2000000000007,\"firstInterimResponseStart\":0,\"finalResponseHeadersStart\":1416.2000000000007,\"responseEnd\":1416.7999999999993,\"transferSize\":3959,\"encodedBodySize\":3659,\"decodedBodySize\":16685,\"responseStatus\":200,\"serverTiming\":[],\"traceId\":\"732d787f813f418b9b4b8af23bf72e6b\"},{\"name\":\"https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en&queried_location=London\",\"entryType\":\"resource\",\"startTime\":1618.2000000000007,\"duration\":411.59999999999854,\"navigationId\":8772,\"initiatorType\":\"xmlhttprequest\",\"deliveryType\":\"\",\"nextHopProtocol\":\"h3\",\"renderBlockingStatus\":\"non-blocking\",\"contentType\":\"application/json\",\"contentEncoding\":\"gzip\",\"workerStart\":0,\"workerRouterEvaluationStart\":0,\"workerCacheLookupStart\":0,\"workerMatchedRouterSource\":\"\",\"workerFinalRouterSource\":\"\",\"workerMatchedSourceType\":\"\",\"workerFinalSourceType\":\"\",\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":1618.2000000000007,\"domainLookupStart\":1618.2000000000007,\"domainLookupEnd\":1618.2000000000007,\"connectStart\":1618.2000000000007,\"secureConnectionStart\":1618.2000000000007,\"connectEnd\":1618.2000000000007,\"requestStart\":1619.1000000000022,\"responseStart\":2027.7999999999993,\"firstInterimResponseStart\":0,\"finalResponseHeadersStart\":2027.7999999999993,\"responseEnd\":2029.7999999999993,\"transferSize\":4019,\"encodedBodySize\":3719,\"decodedBodySize\":9044,\"responseStatus\":200,\"serverTiming\":[],\"traceId\":\"b50ff54724944d52a432182c8c3a228e\"}],\"navigationType\":\"initialVisit\",\"performanceNavigationTiming\":{\"name\":\"https://morganstanley.eightfold.ai/careers?query=2027&location=London\",\"entryType\":\"navigation\",\"startTime\":0,\"duration\":1369.0000000000036,\"navigationId\":8772,\"initiat",
+    "p": "{\"data_json\":{\"appName\":\"pcsx\",\"pageNamespace\":\"pcsx_job_search\",\"path\":\"/careers\",\"visitCount\":1,\"pageVisitTs\":1797072895962,\"pageVisitTimeFromPageLoad\":1233.0999999999767,\"events\":[{\"eventName\":\"pcsx_search_results_loaded\",\"ts\":1797072896647,\"timeFromPageLoad\":1917.4000000000233},{\"eventName\":\"pcsx_job_details_loaded\",\"ts\":1797072896927,\"timeFromPageLoad\":2197.3000000000466}],\"apiMetrics\":[{\"name\":\"https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=2027&location=London&start=0&\",\"entryType\":\"resource\",\"startTime\":1448.5999999999767,\"duration\":181.90000000002328,\"navigationId\":2376,\"initiatorType\":\"xmlhttprequest\",\"deliveryType\":\"\",\"nextHopProtocol\":\"h3\",\"renderBlockingStatus\":\"non-blocking\",\"contentType\":\"application/json\",\"contentEncoding\":\"gzip\",\"workerStart\":0,\"workerRouterEvaluationStart\":0,\"workerCacheLookupStart\":0,\"workerMatchedRouterSource\":\"\",\"workerFinalRouterSource\":\"\",\"workerMatchedSourceType\":\"\",\"workerFinalSourceType\":\"\",\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":1448.5999999999767,\"domainLookupStart\":1448.5999999999767,\"domainLookupEnd\":1448.5999999999767,\"connectStart\":1448.5999999999767,\"secureConnectionStart\":1448.5999999999767,\"connectEnd\":1448.5999999999767,\"requestStart\":1456.5,\"responseStart\":1629.8000000000466,\"firstInterimResponseStart\":0,\"finalResponseHeadersStart\":1629.8000000000466,\"responseEnd\":1630.5,\"transferSize\":3959,\"encodedBodySize\":3659,\"decodedBodySize\":16685,\"responseStatus\":200,\"serverTiming\":[],\"traceId\":\"47396582df684a30bf97f29b95830e13\"},{\"name\":\"https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en&queried_location=London\",\"entryType\":\"resource\",\"startTime\":1940.8000000000466,\"duration\":154.5,\"navigationId\":2376,\"initiatorType\":\"xmlhttprequest\",\"deliveryType\":\"\",\"nextHopProtocol\":\"h3\",\"renderBlockingStatus\":\"non-blocking\",\"contentType\":\"application/json\",\"contentEncoding\":\"gzip\",\"workerStart\":0,\"workerRouterEvaluationStart\":0,\"workerCacheLookupStart\":0,\"workerMatchedRouterSource\":\"\",\"workerFinalRouterSource\":\"\",\"workerMatchedSourceType\":\"\",\"workerFinalSourceType\":\"\",\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":1940.8000000000466,\"domainLookupStart\":1940.8000000000466,\"domainLookupEnd\":1940.8000000000466,\"connectStart\":1940.8000000000466,\"secureConnectionStart\":1940.8000000000466,\"connectEnd\":1940.8000000000466,\"requestStart\":1941.5999999999767,\"responseStart\":2094.70000000007,\"firstInterimResponseStart\":0,\"finalResponseHeadersStart\":2094.70000000007,\"responseEnd\":2095.3000000000466,\"transferSize\":4019,\"encodedBodySize\":3719,\"decodedBodySize\":9044,\"responseStatus\":200,\"serverTiming\":[],\"traceId\":\"1fbb1bdd9686499a98eb27370b9a8fa5\"}],\"navigationType\":\"initialVisit\",\"performanceNavigationTiming\":{\"name\":\"https://morganstanley.eightfold.ai/careers?query=2027&location=London\",\"entryType\":\"navigation\",\"startTime\":0,\"duration\":2314.3000000000466,\"navigationId\":2376,\"initiatorType\":\"navigation\",\"deliveryType\":\"\",\"",
     "t": "xhr"
    },
    {
@@ -283,20 +284,20 @@
     "len": 16685,
     "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"positions\": [{\"id\": 549799679185, \"displayJobId\": \"PT-JR042449\", \"name\": \"Private Equity Funds and Transactional Lawyer\", \"locations\": [\"London, United Kingdom\"], \"standardizedLocations\": [\"London, England, GB\"], \"postedTs\": 1787270400, \"solrScore\": null, \"stars\": 0, \"department\": \"Coverage Advisory\", \"creationTs\": 1786924800, \"isHot\": 0, \"workLocationOption\": \"onsite\", \"locationFlexibility\": null, \"atsJobId\": \"PT-JR042449\", \"positionUrl\": \"/careers/job/549799679185\"}, {\"id\": 549801641827, \"displayJobId\": \"PT-JR047258\", \"name\": \"Security Manager - Director (Equivalent to AVP)\", \"locations\": [\"London, United Kingdom\"], \"standardi"
    },
-   "https://morganstanley.eightfold.ai/api/pcsx/match_details?position_id=549799679185&domain=morganstanley.com": {
-    "status": 200,
-    "len": 84,
-    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {}, \"metadata\": null}\n"
-   },
    "https://morganstanley.eightfold.ai/api/pcsx/position_insights?position_id=549799679185&domain=morganstanley.com": {
     "status": 200,
-    "len": 935,
-    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"insights\": {\"skills\": {\"Brokerage\": 2, \"Tax Planning\": 1, \"Portfolio Management\": 1, \"Risk Management\": 1}, \"company\": {\"JP Morgan Chase & Co\": {\"name\": \"JPMorgan Chase & Co.\", \"count\": 2, \"logo\": \"https://static.vscdn.net/images/logos/1780486293-jpmorgan.com_jpmorgan_chase_co.png\"}, \"JP Morgan\": {\"name\": \"J.P. Morgan\", \"count\": 2, \"logo\": \"https://static.vscdn.net/images/logos/1780484650-jpmorgan.com_j_p_morgan.png\"}, \"Wipro Technologies\": {\"name\": \"Wipro\", \"count\": 1, \"logo\": \"https://static.vscdn.net/images/wipro.com/Wipro_Secondary Logo_Color_RGB.png\"}, \"Wells Fargo\": {\"name\": \"Wells Fargo\", \"count\": 1, \"logo\": \"https://stat"
+    "len": 812,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"insights\": {\"skills\": {\"Portfolio Management\": 2, \"Brokerage\": 2}, \"company\": {\"JP Morgan Chase & Co\": {\"name\": \"JPMorgan Chase & Co.\", \"count\": 5, \"logo\": \"https://static.vscdn.net/images/logos/1780486293-jpmorgan.com_jpmorgan_chase_co.png\"}, \"The Bank of New York Mellon\": {\"name\": \"BNY\", \"count\": 3, \"logo\": \"\"}, \"JP Morgan\": {\"name\": \"J.P. Morgan\", \"count\": 3, \"logo\": \"https://static.vscdn.net/images/logos/1780484650-jpmorgan.com_j_p_morgan.png\"}, \"Chase\": {\"name\": \"Chase Bank\", \"count\": 2, \"logo\": \"https://static.vscdn.net/images/logos/1783343547-chase.com_chase_bank.png\"}}, \"experienceYears\": {}, \"titles\": {\"Vice President\":"
    },
    "https://morganstanley.eightfold.ai/api/pcsx/position_details?position_id=549799679185&domain=morganstanley.com&hl=en&queried_location=London": {
     "status": 200,
     "len": 9044,
     "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {\"id\": 549799679185, \"displayJobId\": \"PT-JR042449\", \"name\": \"Private Equity Funds and Transactional Lawyer\", \"locations\": [\"London, United Kingdom\"], \"standardizedLocations\": [\"London, England, GB\"], \"postedTs\": 1787270400, \"stars\": 0, \"department\": \"Coverage Advisory\", \"creationTs\": 1786924800, \"jobDescription\": \"<p><span><b>Private Equity Funds and Transactional Lawyer</b><br><b>Location: London</b></span></p><p><span><b>JR042449</b></span></p><p></p><p>The EMEA Legal and Compliance Department oversees the Firm's compliance with regulatory, transactional, and operational requirements across Morgan Stanley's businesses in the EME"
+   },
+   "https://morganstanley.eightfold.ai/api/pcsx/match_details?position_id=549799679185&domain=morganstanley.com": {
+    "status": 200,
+    "len": 84,
+    "snippet": "{\"status\": 200, \"error\": {\"message\": \"\", \"body\": \"\"}, \"data\": {}, \"metadata\": null}\n"
    },
    "https://morganstanley.eightfold.ai/api/pcsx/overrides?position_id=549799679185&domain=morganstanley.com&hl=en": {
     "status": 200,
@@ -324,12 +325,12 @@
     "Security Manager - Director (Equivalent to AVP)\nLondon, United Kingdom\nSecurity "
    ],
    [
-    "https://morganstanley.eightfold.ai/careers/job/549799953515",
-    "Structured and Exchange-Traded Product Market-Making Developer - VP\nLondon, Unit"
-   ],
-   [
     "https://morganstanley.eightfold.ai/careers/job/549801642190",
     "Security Control Room Manager\nLondon, United Kingdom\nSecurity & Investigations\nH"
+   ],
+   [
+    "https://morganstanley.eightfold.ai/careers/job/549799953515",
+    "Structured and Exchange-Traded Product Market-Making Developer - VP\nLondon, Unit"
    ],
    [
     "https://morganstanley.eightfold.ai/careers/job/549799980246",
@@ -388,7 +389,7 @@
     "Institutional Equity Division - Vice President, Delta 1 Strat (London)\nLondon, U"
    ]
   ],
-  "n_requests": 212,
+  "n_requests": 209,
   "error": " follow https://www.morganstanley.com/people-opportunities/students-: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.morganstanley.com/people follow https://morganstanley.eightfold.ai/careers/job/549799679185: Page.goto: Navigation to \"https://morganstanley.eightfold.ai/careers/job/5497996"
  },
  {
@@ -456,11 +457,11 @@
    "https://careers.societegenerale.com/sg-careers-offers/get-token": {
     "status": 200,
     "len": 1386,
-    "snippet": "{\"token\":\"eyJ0eXAiOiJKV1QiLCJraWQiOiJyK0JHODQ5WExGUXFnSkJhaThBMGdVd3I0U0E9IiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJjdHMiOiJPQVVUSDJfU1RBVEVMRVNTX0dSQU5UIiwiYXVkaXRUcmFja2luZ0lkIjoiMDQwNjk4ODgtOWRkMi00MWQ5LWI5ODgtNWQ1NGRmMzZmOTk4LTU0MjU1Nzg2OSIsInN1Ym5hbWUiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJpc3MiOiJodHRwczovL3Nzby5zZ21hcmtldHMuY29tOjQ0My9zZ2Nvbm5lY3Qvb2F1dGgyIiwidG9rZW5OYW1lIjoiYWNjZXNzX3Rva2VuIiwidG9rZW5fdHlwZSI6IkJlYXJlciIsImF1dGhHcmFudElkIjoiSEFoemx5Tjk0cERTZ3ZWMDFldFlaMnNjT1FFIiwiY2xpZW50X2lkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwiYXVkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwibmJmIjoxNzk3MDYyMTY"
+    "snippet": "{\"token\":\"eyJ0eXAiOiJKV1QiLCJraWQiOiJyK0JHODQ5WExGUXFnSkJhaThBMGdVd3I0U0E9IiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJjdHMiOiJPQVVUSDJfU1RBVEVMRVNTX0dSQU5UIiwiYXVkaXRUcmFja2luZ0lkIjoiY2VkYjNiNWQtYmIyNS00MTdlLTg3NGUtMGEyYWM3ZTMzZjA1LTU0NDQ1MzE2MiIsInN1Ym5hbWUiOiJkMDZkYzFhNi0xODczLTQ5YWItYTk2OS05ZGJiY2ZhYThmYTkiLCJpc3MiOiJodHRwczovL3Nzby5zZ21hcmtldHMuY29tOjQ0My9zZ2Nvbm5lY3Qvb2F1dGgyIiwidG9rZW5OYW1lIjoiYWNjZXNzX3Rva2VuIiwidG9rZW5fdHlwZSI6IkJlYXJlciIsImF1dGhHcmFudElkIjoiNXBVdnVNcS1LZExKal9kSDBkWF9DWkpXUHdzIiwiY2xpZW50X2lkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwiYXVkIjoiZDA2ZGMxYTYtMTg3My00OWFiLWE5NjktOWRiYmNmYWE4ZmE5IiwibmJmIjoxNzk3MDcyNjQ"
    }
   },
   "joblinks": [],
-  "n_requests": 51,
+  "n_requests": 49,
   "error": ""
  },
  {
@@ -507,12 +508,12 @@
   "json": {
    "https://www.ubs.com/bin/ubs/caas/v2/searchContentAbstracts": {
     "status": 200,
-    "len": 15049,
-    "snippet": "{\"totalHits\":11,\"documents\":[{\"fields\":{\".score\":[389.4535],\"aem_pageID\":[\"1a511cba-1477-40ca-8d61-b5c234071506\"],\"as_contentTypes\":[\"CONTENT\"],\"title\":[\"Join our team in Poland.\"],\"as_teaserText\":[\"Picture yourself here.\"],\"as_videoAvailable\":[false],\"as_mainImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/mainimage.1790720009132.jpg\"],\"as_squareImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized11.1790720009132.jpg\"],\"as_thumbnailImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized43.1790720009132.jpg\"],\"as_displayDa"
+    "len": 15050,
+    "snippet": "{\"totalHits\":11,\"documents\":[{\"fields\":{\".score\":[395.18213],\"aem_pageID\":[\"1a511cba-1477-40ca-8d61-b5c234071506\"],\"as_contentTypes\":[\"CONTENT\"],\"title\":[\"Join our team in Poland.\"],\"as_teaserText\":[\"Picture yourself here.\"],\"as_videoAvailable\":[false],\"as_mainImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/mainimage.1790720009132.jpg\"],\"as_squareImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized11.1790720009132.jpg\"],\"as_thumbnailImage\":[\"https://www.ubs.com/global/en/careers/about-us/locations/poland/_jcr_content/root/pagehead/ratiooptimized43.1790720009132.jpg\"],\"as_displayD"
    }
   },
   "joblinks": [],
-  "n_requests": 539,
+  "n_requests": 546,
   "error": ""
  },
  {
