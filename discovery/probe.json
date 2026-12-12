@@ -1,0 +1,51 @@
+[
+ {
+  "firm": "Flow Traders",
+  "adapter": "greenhouse",
+  "token": "flowtraders",
+  "jobs": 43,
+  "url": "https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs"
+ },
+ {
+  "firm": "Virtu Financial",
+  "adapter": "greenhouse",
+  "token": "virtu",
+  "jobs": 39,
+  "url": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs"
+ },
+ {
+  "firm": "Qube Research & Technologies",
+  "adapter": "greenhouse",
+  "token": "quberesearchandtechnologies",
+  "jobs": 211,
+  "url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"
+ },
+ {
+  "firm": "Wintermute",
+  "adapter": "lever",
+  "token": "wintermute-trading",
+  "jobs": 21,
+  "url": "https://api.lever.co/v0/postings/wintermute-trading?mode=json"
+ },
+ {
+  "firm": "Mako Trading",
+  "adapter": "greenhouse",
+  "token": "mako",
+  "jobs": 3,
+  "url": "https://boards-api.greenhouse.io/v1/boards/mako/jobs"
+ },
+ {
+  "firm": "GSA Capital",
+  "adapter": "greenhouse",
+  "token": "gsacapital",
+  "jobs": 10,
+  "url": "https://boards-api.greenhouse.io/v1/boards/gsacapital/jobs"
+ },
+ {
+  "firm": "Winton",
+  "adapter": "greenhouse",
+  "token": "winton",
+  "jobs": 9,
+  "url": "https://boards-api.greenhouse.io/v1/boards/winton/jobs"
+ }
+]
