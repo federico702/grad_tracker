@@ -13,6 +13,9 @@ Context (ctx) provides:
 from __future__ import annotations
 
 import re
+import threading
+import time
+from collections import defaultdict
 from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
@@ -108,18 +111,37 @@ def _wd_parts(src):
     return src["host"], src["tenant"], src["site"]
 
 
+_WD_LOCKS: dict = defaultdict(threading.Lock)
+_WD_GLOBAL = threading.Semaphore(2)      # at most two Workday tenants talking at once
+
+
+def _wd_call(s, method, url, body=None):
+    host = url.split("/")[2]
+    for attempt in range(5):
+        with _WD_GLOBAL, _WD_LOCKS[host]:
+            time.sleep(0.7)
+            r = s.post(url, json=body, headers={"Content-Type": "application/json", "Accept": "application/json"},
+                       timeout=45) if method == "POST" else s.get(url, headers={"Accept": "application/json"}, timeout=45)
+        if r.status_code == 429:
+            time.sleep(min(60, float(r.headers.get("Retry-After") or 0) or 8 * (attempt + 1)))
+            continue
+        r.raise_for_status()
+        return r.json()
+    r.raise_for_status()
+
+
 @adapter
 def workday(src, s, ctx):
     """Workday CXS JSON API (used by many banks and funds)."""
     host, tenant, site = _wd_parts(src)
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
-    cap = int(src.get("max", 800))
+    cap = int(src.get("max", 400))
     posts: dict = {}
     for q in src.get("search") or [""]:
         offset, total = 0, None
         while True:
-            d = post_json(s, f"{base}/jobs", {"appliedFacets": src.get("facets", {}), "limit": 20,
-                                              "offset": offset, "searchText": q})
+            d = _wd_call(s, "POST", f"{base}/jobs", {"appliedFacets": src.get("facets", {}), "limit": 20,
+                                                     "offset": offset, "searchText": q})
             batch = d.get("jobPostings") or []
             if total is None:
                 total = int(d.get("total") or 0)
@@ -136,7 +158,7 @@ def workday(src, s, ctx):
                   posted=workday_posted(p.get("postedOn", "")))
         if ctx.worth_detail(job):
             try:
-                info = get_json(s, f"{base}{path}").get("jobPostingInfo", {})
+                info = _wd_call(s, "GET", f"{base}{path}").get("jobPostingInfo", {})
                 job.description = text(info.get("jobDescription"))
                 job.locations = uniq([info.get("location", "")] + list(info.get("additionalLocations") or [])
                                      + [(info.get("country") or {}).get("descriptor", "")])
@@ -392,12 +414,12 @@ def avature(src, s, ctx):
             loc_el = box.select_one("[class*='ocation']") if box else None
             slug = href.split("JobDetail/")[-1].rsplit("/", 1)[0].replace("-", " ") if "JobDetail/" in href else ""
             out[href] = Job(title=title, url=href, ext_id=href.rstrip("/").split("/")[-1].split("=")[-1],
-                            locations=[loc_el.get_text(" ", strip=True) if loc_el else slug],
+                            locations=[src.get("loc") or (loc_el.get_text(" ", strip=True) if loc_el else slug)],
                             description=box.get_text(" ", strip=True)[:600] if box else "")
             n += 1
         if n == 0:
             break
-        offset += step
+        offset += n
     return list(out.values())
 
 
@@ -433,6 +455,7 @@ def links(src, s, ctx):
                 loc = el.get_text(" ", strip=True) if el else ""
             if not loc and box:
                 loc = box.get_text(" ", strip=True)[:300]
-            out[href] = Job(title=title, url=href, ext_id=href, locations=[loc],
+            slug = re.sub(r"[-_/]+", " ", href.split("://")[-1].split("/", 1)[-1])
+            out[href] = Job(title=title, url=href, ext_id=href, locations=[loc, slug],
                             description=box.get_text(" ", strip=True)[:800] if box else "")
     return list(out.values())

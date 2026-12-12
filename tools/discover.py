@@ -71,7 +71,7 @@ async def probe(browser, firm, sem):
         reqs, bodies, tasks = [], {}, []
 
         def on_req(r):
-            reqs.append({"m": r.method, "u": r.url, "p": (r.post_data or "")[:500], "t": r.resource_type})
+            reqs.append({"m": r.method, "u": r.url, "p": (r.post_data or "")[:3000], "t": r.resource_type})
 
         async def grab(resp):
             try:
@@ -90,7 +90,7 @@ async def probe(browser, firm, sem):
         async def visit(url):
             await page.goto(url, wait_until="domcontentloaded", timeout=45000)
             try:
-                await page.wait_for_load_state("networkidle", timeout=12000)
+                await page.wait_for_load_state("networkidle", timeout=15000)
             except Exception:
                 pass
             for txt in ("Accept all", "Accept All", "Accept", "I agree", "Allow all", "OK"):
@@ -141,14 +141,14 @@ async def probe(browser, firm, sem):
             if r["t"] in ("xhr", "fetch", "document") and JOBISH.search(r["u"]) and not NOISE.search(r["u"]):
                 key = (r["m"], r["u"][:300])
                 if key not in {(x["m"], x["u"]) for x in apis}:
-                    apis.append({"m": r["m"], "u": r["u"][:300], "p": r["p"][:400], "t": r["t"]})
+                    apis.append({"m": r["m"], "u": r["u"][:1500], "p": r["p"][:3000], "t": r["t"]})
         joblinks = []
         for h, t in links:
             if JOBLINK.search(h) and h not in [x[0] for x in joblinks]:
                 joblinks.append([h[:200], t[:80]])
         print(f"{firm['name']:<32} {', '.join(found) or '-':<40} {err[:60]}", flush=True)
         return {"firm": firm["name"], "careers": firm["careers"], "visited": visited, "ats": found,
-                "apis": apis[:25], "json": dict(list(bodies.items())[:8]), "joblinks": joblinks[:30],
+                "apis": apis[:60], "json": dict(list(bodies.items())[:15]), "joblinks": joblinks[:30],
                 "n_requests": len(reqs), "error": err}
 
 
@@ -160,7 +160,7 @@ async def main():
         firms = [f for f in firms if f["name"].lower() in want]
     sem = asyncio.Semaphore(6)
     async with async_playwright() as p:
-        browser = await p.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+        browser = await p.chromium.launch(args=["--disable-blink-features=AutomationControlled", "--disable-http2"])
         report = await asyncio.gather(*(probe(browser, f, sem) for f in firms))
         await browser.close()
     out = ROOT / "discovery"

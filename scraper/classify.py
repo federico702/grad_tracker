@@ -75,6 +75,20 @@ def countries(locations) -> list[str]:
     return found
 
 
+def place_names(locations) -> list[str]:
+    """Matched European place words, e.g. ['London', 'Amsterdam'] - for noisy location strings."""
+    out = []
+    for loc in locations or []:
+        loc = _NOT_EU.sub(" ", str(loc or ""))
+        for _, rx in _LOC:
+            for m in rx.finditer(loc):
+                w = m.group(0)
+                w = w.upper() if len(w) <= 3 else w.title()
+                if w not in out and w not in ("UK", "GB", "GBR", "LDN", "ITA", "FRA", "ESP", "DEU", "CHE", "NLD", "IRL"):
+                    out.append(w)
+    return out
+
+
 def europe_locations(locations) -> list[str]:
     return [l for l in locations or [] if countries([l])]
 
@@ -82,18 +96,21 @@ def europe_locations(locations) -> list[str]:
 # ----------------------------------------------------------------------------- seniority / programme type
 T_INTERN = re.compile(r"\bintern(?:ship)?s?\b|traineeships?|summer (?:analyst|associate|programme|program|internship)|"
                       r"\bplacements?\b|off[- ]cycle|work experience|vacation scheme|summer 20\d\d|"
-                      r"\bstage\b|stagiaire|werkstudent|praktik", re.I)
+                      r"\bstage\b|stagiaire|praktik|tirocinio|stagista", re.I)
 T_INSIGHT = re.compile(r"spring (?:week|insight|programme|program)|insight (?:week|day|programme|program|event)|"
                        r"discovery (?:day|week|programme|program)|open day|first[- ]year|taster|"
-                       r"\bsophomore|freshman", re.I)
+                       r"\bsophomore|freshman|tomorrow'?s talent", re.I)
+T_APPRENTICE = re.compile(r"apprentice|ausbildung|duales studium|dual(?:es)? student|school leaver|"
+                          r"degree apprenticeship|\bazubi", re.I)
 T_GRAD = re.compile(r"\bgraduates?\b|\bgrads?\b|new[- ]grads?|new analyst|\bcampus\b|analyst (?:programme|program|class)|"
                     r"graduate (?:programme|program|scheme)|class of 20\d\d|20\d\d (?:start|intake)|"
-                    r"entry[- ]level|\bjunior\b|\btrainee\b|\buniversity\b|\bstudents?\b|early careers?|"
-                    r"rotational|\bfellowship\b|\bapprentice|\bVIE\b|\bv\.i\.e\b|full[- ]time analyst", re.I)
+                    r"entry[- ]level|\btrainee\b|early careers?|rotational|\bfellowship\b|"
+                    r"\bVIE\b|\bv\.i\.e\b|full[- ]time analyst|absolvent|berufseinsteiger|neolaureat", re.I)
+T_GRAD_WEAK = re.compile(r"\bjunior\b|\buniversity\b|\bstudents?\b", re.I)
 T_SENIOR = re.compile(r"\bsenior\b|\bsr\.?\b|\blead\b|\bhead\b|\bprincipal\b|\bdirector\b|vice president|"
                       r"\bvp\b|\bavp\b|\bmanager\b|\bexperienced\b|\bexecutive\b|\bpartner\b|\bchief\b|"
                       r"\bstaff\b|managing director|\bexpert\b|\b(?:[3-9]|1\d)\+?\s*(?:years|yrs)|"
-                      r"\bassociate\b(?! programme| program)|\bpost[- ]?doc|\bphd\b", re.I)
+                      r"\bassociate\b(?! programme| program)|\bpost[- ]?doc|\bphd\b|\bspecialist\b", re.I)
 D_EARLY = re.compile(
     r"recent graduates?|graduat(?:ing|ed|e)\s+(?:in|by|between|from)\s+(?:\w+\s+)?20(?:2[5-8])|final[- ]year|"
     r"expected (?:graduation|to graduate)|class of 20(?:2[6-8])|new grads?\b|graduate (?:programme|program|scheme)|"
@@ -112,16 +129,20 @@ def programme_type(title: str, employment: str, desc: str) -> str | None:
     emp = employment or ""
     if T_NOT_ROLE.search(title):
         return None
-    if re.search(r"experienced", emp, re.I) and not T_GRAD.search(title):
-        return None
+    if T_APPRENTICE.search(title):
+        return "apprenticeship"
     if T_INSIGHT.search(title):
         return "insight"
     if T_STUDENT_JOB.search(title):
         return "internship"
-    intern = T_INTERN.search(title) or re.search(r"\bintern", emp, re.I)
-    grad = T_GRAD.search(title) or re.search(r"new grad|graduate|campus|entry", emp, re.I)
+    intern = T_INTERN.search(title)
+    grad = T_GRAD.search(title)
     if T_SENIOR.search(title) and not (grad or intern):
+        return None                      # "(Senior) ...", "Junior PM - AVP" ...
+    if re.search(r"experienced", emp, re.I) and not (grad or intern):
         return None
+    intern = intern or re.search(r"\bintern", emp, re.I)
+    grad = grad or T_GRAD_WEAK.search(title) or re.search(r"new grad|graduate|campus|entry", emp, re.I)
     if intern and not re.search(r"graduate (?:programme|program|scheme)|full[- ]time|new grad", title, re.I):
         return "internship"
     if grad:
@@ -139,7 +160,7 @@ FUNCS = [
     ("Quant", re.compile(r"\bquant|quantitative|\bstrats?\b|data scien|machine learning|\bml\b|statistic|mathemat|"
                          r"\balgo|systematic|model(?:l)?ing|researcher|research scientist|\bqr\b|\bqt\b", re.I)),
     ("Macro & research", re.compile(r"\bmacro|econom|research analyst|global research|investment (?:analyst|research|management)|"
-                                    r"portfolio|fixed income|\bcredit\b|\bdebt\b|strateg(?:y|ist)|central bank|monetary|"
+                                    r"portfolio|fixed income|\bcredit\b|\bdebt\b|strategist|central bank|monetary|"
                                     r"policy|asset management|\binvestments?\b|\bresearch\b|emerging markets", re.I)),
     ("Tech", re.compile(r"software|developer|engineer|technolog|\bswe\b|infrastructure|devops|\bsre\b|platform|cyber|"
                         r"security|\bit\b|systems|network|cloud|hardware|fpga", re.I)),
@@ -163,7 +184,7 @@ def functions(title: str, department: str, firm_type: str = "") -> tuple[str, li
     d_tags = [name for name, rx in FUNCS if rx.search(department or "")]
     tags = list(dict.fromkeys(t_tags + d_tags)) or ["Other"]
     core_in_title = _CORE_TITLE.search(title)
-    if _TECH_TITLE.search(title) and not re.search(r"trad|quantitative research|researcher", title, re.I):
+    if _TECH_TITLE.search(title) and not re.search(r"\btraders?\b|research|algorithm", title, re.I):
         primary = "Tech"
     elif _OTHER_HAY.search(title) and not core_in_title:
         primary = "Other"

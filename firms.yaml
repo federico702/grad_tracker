@@ -153,7 +153,7 @@ firms:
     type: hedge fund
     careers: https://www.man.com/careers
     sources:
-      - {adapter: greenhouse, token: mangroup, eu: true}
+      - {adapter: greenhouse, token: mangroup}
   - name: AQR
     type: hedge fund
     careers: https://careers.aqr.com/
@@ -163,7 +163,7 @@ firms:
     type: hedge fund
     careers: https://careers.twosigma.com/careers/
     sources:
-      - {adapter: avature, url: "https://careers.twosigma.com/careers/SearchJobs"}
+      - {adapter: links, url: "https://careers.twosigma.com/careers/", pattern: "/careers/JobDetail/", render: true, scrolls: 6}
   - name: Graham Capital
     type: hedge fund
     careers: https://www.grahamcapital.com/careers/
@@ -212,13 +212,11 @@ firms:
   - name: Winton
     type: hedge fund
     careers: https://www.winton.com/careers
-    watch:
-      - {url: "https://www.winton.com/careers", label: Careers page, render: true}
   - name: Algebris
     type: hedge fund
     careers: https://www.algebris.com/careers/
     watch:
-      - {url: "https://www.algebris.com/careers/", label: Careers page}
+      - {url: "https://www.algebris.com/careers/", label: Careers page, render: true}
   - name: D. E. Shaw
     type: hedge fund
     careers: https://www.deshaw.com/careers/choose-your-path
@@ -238,12 +236,12 @@ firms:
     type: bank
     careers: https://jobs.citi.com/
     sources:
-      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", search: [analyst program, graduate, summer analyst, intern, "2027"]}
+      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", search: [analyst, graduate, intern]}
   - name: Barclays
     type: bank
     careers: https://search.jobs.barclays/
     sources:
-      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", search: [graduate, internship, analyst programme, "2027"]}
+      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", search: [graduate, internship, analyst]}
   - name: Deutsche Bank
     type: bank
     careers: https://careers.db.com/students-graduates/
@@ -296,8 +294,6 @@ firms:
   - name: NatWest
     type: bank
     careers: https://jobs.natwestgroup.com/
-    sources:
-      - {adapter: radancy, host: jobs.natwestgroup.com, search: [graduate, intern, markets]}
   - name: Standard Chartered
     type: bank
     careers: https://www.sc.com/en/careers/
@@ -320,10 +316,10 @@ firms:
       - {url: "https://www.lloydsbankinggrouptalent.com/our-opportunities/graduates/", label: Graduate programmes}
   - name: Morgan Stanley
     type: bank
-    careers: https://www.morganstanley.com/careers/students-graduates/programs/emea
+    careers: https://morganstanley.eightfold.ai/careers?query=2027&location=London
   - name: Bank of America
     type: bank
-    careers: https://campus.bankofamerica.com/
+    careers: https://careers.bankofamerica.com/en-us/students/job-search?ref=search&rows=10&search=getAllJobs
   - name: BNP Paribas
     type: bank
     careers: https://group.bnpparibas/en/careers/all-job-offers
@@ -332,16 +328,16 @@ firms:
     careers: https://careers.societegenerale.com/en/job-offers
   - name: UBS
     type: bank
-    careers: https://www.ubs.com/global/en/careers/early-careers.html
+    careers: https://www.ubs.com/global/en/careers/search-jobs.html
   - name: HSBC
     type: bank
-    careers: https://www.hsbc.com/careers/students-and-graduates
+    careers: https://mycareer.hsbc.com/en_GB/external/SearchJobs
   - name: MUFG
     type: bank
-    careers: https://www.mufgemea.com/careers/
+    careers: https://www.mufgemea.com/careers/graduates-and-interns/
   - name: UniCredit
     type: bank
-    careers: https://www.unicreditgroup.eu/en/careers.html
+    careers: https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs
   - name: Natixis CIB
     type: bank
     careers: https://recrutement.natixis.com/
@@ -395,7 +391,7 @@ firms:
     type: central bank
     careers: https://talent.ecb.europa.eu/careers/SearchJobs
     sources:
-      - {adapter: avature, url: "https://talent.ecb.europa.eu/careers/SearchJobs", region: europe}
+      - {adapter: avature, url: "https://talent.ecb.europa.eu/careers/SearchJobs", region: europe, loc: "Frankfurt, Germany"}
     watch:
       - {url: "https://www.ecb.europa.eu/careers/what-we-offer/graduate/html/index.en.html", label: Graduate Programme}
   - name: Bank of England

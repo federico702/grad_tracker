@@ -42,7 +42,7 @@ def janestreet(src, s, ctx):
 def jibe(src, s, ctx):
     host, out, page = src["host"], {}, 1
     while page <= 40:
-        d = get_json(s, f"https://{host}/api/jobs", params={"page": page, "limit": 100, "sortBy": "relevance",
+        d = get_json(s, f"https://{host}/api/jobs", params={"page": page, "sortBy": "relevance",
                                                             "descending": "false", "internal": "false"})
         jobs = d.get("jobs") or []
         for item in jobs:
@@ -59,7 +59,8 @@ def jibe(src, s, ctx):
                             locations=uniq(locs), department=cats,
                             employment=str(j.get("employment_type") or ""), posted=iso_date(j.get("posted_date")),
                             description=text(j.get("description")))
-        if not jobs or len(out) >= int(d.get("totalCount") or d.get("count") or 10**6):
+        before = len(out)
+        if not jobs or len(out) >= int(d.get("totalCount") or d.get("count") or 10**6) or (page > 1 and len(out) == before):
             break
         page += 1
     return list(out.values())
@@ -132,11 +133,18 @@ def beesite(src, s, ctx):
             locs = [", ".join(x for x in (l.get("CityName"), l.get("CountryName")) if x)
                     for l in m.get("PositionLocation") or [] if isinstance(l, dict)]
             posted = m.get("PublicationStartDate") or ((m.get("PublicationChannel") or [{}])[0] or {}).get("StartDate")
+            level = f"{_names(m.get('CareerLevel'))} {_names(m.get('PositionOfferingType'))}"
+            if re.search(r"intern|praktik|werkstud|student|stage", level, re.I):
+                emp = "Intern"
+            elif re.search(r"graduate|absolvent|einsteiger|trainee|entry|junior", level, re.I):
+                emp = "Graduate programme"
+            else:
+                emp = "Experienced"
             out.setdefault(pid, Job(
                 title=m.get("PositionTitle", ""), url=m.get("PositionURI") or src.get("job_url", "").format(id=pid),
                 ext_id=pid, locations=uniq(locs),
                 department=f"{_names(m.get('JobCategory'))} {_names(m.get('CareerLevel'))}".strip(),
-                employment=f"{_names(m.get('CareerLevel'))} {_names(m.get('PositionOfferingType'))} {_names(m.get('PositionHiringYear'))}",
+                employment=emp,
                 posted=iso_date(posted),
                 description=text(_names(m.get("PositionFormattedDescription"), "Content"))))
         first += step
@@ -204,6 +212,8 @@ def aqr(src, s, ctx):
         d = post_json(s, "https://careers.aqr.com/api/appSearch", body,
                       headers={"X-XSRF-TOKEN": tok, "X-Requested-With": "XMLHttpRequest"})
         res = d.get("results") or []
+        if res and out and ((res[0].get("url") or {}).get("raw") or "") == out[0].ext_id:
+            break
         for r in res:
             g = lambda k: ((r.get(k) or {}).get("raw") or "")
             out.append(Job(title=g("title"), url=urljoin("https://careers.aqr.com/", g("url")), ext_id=str(g("url")),
@@ -285,12 +295,24 @@ def citadel(src, s, ctx):
                 page.wait_for_load_state("networkidle", timeout=15000)
             except Exception:
                 pass
-            try:
-                page.get_by_text(label, exact=True).first.click(timeout=6000)
-                page.wait_for_timeout(3000)
-            except Exception as e:
-                ctx.warn(f"filter '{label}' not clickable: {str(e)[:60]}")
-                continue
+            ok = False
+            for opener in ("Experience Level", "Experience", "Filter", "Filters"):
+                try:
+                    page.get_by_text(opener, exact=True).first.click(timeout=2500)
+                    page.wait_for_timeout(800)
+                except Exception:
+                    pass
+                try:
+                    page.get_by_text(label, exact=True).first.click(timeout=2500, force=True)
+                    page.wait_for_timeout(3000)
+                    ok = True
+                    break
+                except Exception:
+                    continue
+            if not ok:
+                el = page.query_selector(f"text={label}")
+                ctx.warn(f"filter '{label}' not clickable; html: " + ((el.evaluate("e => e.parentElement.outerHTML") or "")[:220] if el else "absent"))
+                emp = ""   # walk the unfiltered list; titles decide
             seen_page = set()
             for n in range(2, 14):
                 hrefs = []

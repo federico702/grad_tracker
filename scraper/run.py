@@ -24,8 +24,8 @@ from . import custom  # noqa: F401  (registers custom adapters)
 from . import notify
 from . import watch as watchmod
 from .adapters import REGISTRY
-from .classify import (countries, deadline, europe_locations, functions, programme_type,
-                       start_year, title_year, worth_detail)
+from .classify import (countries, deadline, europe_locations, functions, place_names,
+                       programme_type, start_year, title_year, worth_detail)
 from .render import Renderer
 from .util import now_iso, session, today
 
@@ -78,6 +78,8 @@ def to_row(firm, src, key, job):
         cs = ["Europe"]
     if not cs:
         return None
+    if NON_EU.search(job.title) and not countries([job.title]):
+        return None          # "Graduate Researcher - New York" listed under a London office
     ptype = programme_type(job.title, job.employment, job.description)
     if not ptype:
         return None
@@ -85,7 +87,9 @@ def to_row(firm, src, key, job):
         if re.search(rx, job.title, re.I):
             return None
     primary, tags = functions(job.title, job.department, firm.get("type", ""))
-    eu = [l for l in (europe_locations(job.locations) or job.locations) if len(l) <= 60]
+    eu = [l for l in (europe_locations(job.locations) or job.locations) if len(l) <= 60 and "|" not in l]
+    if not eu:
+        eu = [", ".join(place_names(job.locations)[:3])]
     return {
         "id": row_id(firm["name"], job), "firm": firm["name"], "ft": firm.get("type", ""),
         "title": " ".join(job.title.split()), "url": job.url,

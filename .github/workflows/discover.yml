@@ -32,11 +32,12 @@ jobs:
           FIRMS="${{ github.event.inputs.firms }}"
           if [ -z "$FIRMS" ] && [ -f discovery/request.txt ]; then FIRMS="$(cat discovery/request.txt)"; fi
           python tools/discover.py "$FIRMS"
+          python tools/probe.py || true
       - name: Commit report
         run: |
           git config user.name "grad-tracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add discovery/report.json
+          git add discovery/
           git diff --cached --quiet && exit 0
           git commit -m "discovery report"
           for i in 1 2 3; do
