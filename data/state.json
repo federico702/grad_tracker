@@ -7938,6 +7938,30 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"4b3a32a0504e": {
+"id": "4b3a32a0504e",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Quant Research Internship",
+"url": "https://www.gresearch.com/vacancies/quant-research-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "ae012deab9c5": {
 "id": "ae012deab9c5",
 "firm": "G-Research",
@@ -7999,30 +8023,6 @@
 "fn": "Other",
 "tags": [
 "Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"4b3a32a0504e": {
-"id": "4b3a32a0504e",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Quant Research Internship",
-"url": "https://www.gresearch.com/vacancies/quant-research-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Macro & research"
 ],
 "start": "",
 "ty": "",
@@ -15039,29 +15039,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"5a0e8de7d13d": {
-"id": "5a0e8de7d13d",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Front Office credit analyst - Internship",
-"url": "https://careersemea.smbcgroup.com/job/Paris-Front-Office-credit-analyst-Internship-75008/1440687133/",
-"loc": "Paris, FR, 75008;   Paris, FR, 75008 Paris, FR, 75008",
-"countries": [
-"France"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "4e0485bc1109": {
 "id": "4e0485bc1109",
 "firm": "SMBC",
@@ -15076,6 +15053,29 @@
 "fn": "Other",
 "tags": [
 "Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5a0e8de7d13d": {
+"id": "5a0e8de7d13d",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Front Office credit analyst - Internship",
+"url": "https://careersemea.smbcgroup.com/job/Paris-Front-Office-credit-analyst-Internship-75008/1440687133/",
+"loc": "Paris, FR, 75008;   Paris, FR, 75008 Paris, FR, 75008",
+"countries": [
+"France"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
 ],
 "start": "",
 "ty": "",
