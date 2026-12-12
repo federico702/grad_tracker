@@ -286,77 +286,50 @@ def goldman(src, s, ctx):
 
 
 # --------------------------------------------------------------------------- Citadel / Citadel Securities
-_NEXT_SEL = ["a.next", "button.next", "[aria-label='Next']", "[aria-label='Next page']", "[aria-label='next']",
-             ".pagination__next", "li.next > a", "a[rel='next']", "button[class*='next']", "a[class*='next']"]
-
-
 @adapter
 def citadel(src, s, ctx):
-    """Listing is filtered client-side; tick 'New Graduates' / 'Internships' and walk the pages."""
+    """Listing shows 10 roles per page behind numbered JS pagination; campus roles are titled
+    '... - University Graduate (Europe)' / '... - Intern (Europe)', so titles are enough to classify."""
     if not robots_ok(src["url"]):
         raise RobotsDisallowed(f"robots.txt disallows {src['url']}")
     page, close = ctx.renderer.new_page()
     out: dict = {}
+
+    def harvest():
+        n = 0
+        for a in page.query_selector_all("a[href*='/careers/details/']"):
+            href = urljoin(src["url"], a.get_attribute("href") or "")
+            lines = [x.strip() for x in (a.inner_text() or "").split("\n")
+                     if x.strip() and x.strip().lower() not in ("apply now", "apply")]
+            if href not in out and lines:
+                out[href] = Job(title=lines[0], url=href, ext_id=href.rstrip("/").split("/")[-1],
+                                locations=[" ".join(lines[1:3])])
+                n += 1
+        return n
+
     try:
-        for label, emp in (("New Graduates", "New Grad"), ("Internships", "Internship")):
-            page.goto(src["url"], wait_until="domcontentloaded", timeout=45000)
+        page.goto(src["url"], wait_until="domcontentloaded", timeout=45000)
+        try:
+            page.wait_for_load_state("networkidle", timeout=15000)
+        except Exception:
+            pass
+        harvest()
+        for n in range(2, int(src.get("pages", 12)) + 1):
+            target = None
+            for role in ("button", "link"):
+                loc = page.get_by_role(role, name=str(n), exact=True)
+                if loc.count():
+                    target = loc.first
+                    break
+            if target is None:
+                break
             try:
-                page.wait_for_load_state("networkidle", timeout=15000)
+                target.click(timeout=3000)
+                page.wait_for_timeout(2000)
             except Exception:
-                pass
-            ok = False
-            for opener in ("Experience Level", "Experience", "Filter", "Filters"):
-                try:
-                    page.get_by_text(opener, exact=True).first.click(timeout=2500)
-                    page.wait_for_timeout(800)
-                except Exception:
-                    pass
-                try:
-                    page.get_by_text(label, exact=True).first.click(timeout=2500, force=True)
-                    page.wait_for_timeout(3000)
-                    ok = True
-                    break
-                except Exception:
-                    continue
-            if not ok:
-                el = page.query_selector(f"text={label}")
-                ctx.warn(f"filter '{label}' not clickable; html: " + ((el.evaluate("e => e.parentElement.outerHTML") or "")[:220] if el else "absent"))
-                emp = ""   # walk the unfiltered list; titles decide
-            seen_page = set()
-            for n in range(2, 14):
-                hrefs = []
-                for a in page.query_selector_all("a[href*='/careers/details/']"):
-                    href = urljoin(src["url"], a.get_attribute("href") or "")
-                    lines = [x.strip() for x in (a.inner_text() or "").split("\n")
-                             if x.strip() and x.strip().lower() not in ("apply now", "apply")]
-                    hrefs.append(href)
-                    if href not in out and lines:
-                        out[href] = Job(title=lines[0], url=href, ext_id=href.rstrip("/").split("/")[-1],
-                                        locations=[" ".join(lines[1:3])], employment=emp)
-                key = tuple(hrefs)
-                if not hrefs or key in seen_page:
-                    break
-                seen_page.add(key)
-                clicked = False
-                for sel in _NEXT_SEL:
-                    loc = page.locator(sel).first
-                    if loc.count() and loc.is_visible():
-                        loc.click()
-                        clicked = True
-                        break
-                if not clicked:
-                    num = page.get_by_role("button", name=str(n), exact=True)
-                    if not num.count():
-                        num = page.get_by_role("link", name=str(n), exact=True)
-                    if num.count():
-                        num.first.click()
-                        clicked = True
-                if not clicked:
-                    break
-                page.wait_for_timeout(2500)
-        if not out:
-            pag = page.query_selector("[class*='pagination'], nav[aria-label*='agination']")
-            ctx.warn("no roles; pagination html: " + ((pag.inner_html()[:200]) if pag else "none"))
+                break
+            if harvest() == 0:
+                break
     finally:
         close()
     return list(out.values())

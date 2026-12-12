@@ -78,11 +78,16 @@ firms:
     careers: https://www.mako.com/careers
     sources:
       - {adapter: greenhouse, token: mako}
+  - name: Chicago Trading Company
+    type: prop
+    careers: https://www.chicagotrading.com/careers
+    sources:
+      - {adapter: greenhouse, token: chicagotradingcampus}
   - name: Citadel Securities
     type: prop
     careers: https://www.citadelsecurities.com/careers/open-opportunities/
     sources:
-      - {adapter: links, url: "https://www.citadelsecurities.com/careers/open-opportunities/", pattern: "/careers/details/", render: true, scrolls: 4}
+      - {adapter: citadel, url: "https://www.citadelsecurities.com/careers/open-opportunities/", render: true}
   - name: Susquehanna (SIG)
     type: prop
     careers: https://careers.sig.com/
@@ -129,7 +134,7 @@ firms:
     type: hedge fund
     careers: https://www.citadel.com/careers/open-opportunities/
     sources:
-      - {adapter: links, url: "https://www.citadel.com/careers/open-opportunities/", pattern: "/careers/details/", render: true, scrolls: 4}
+      - {adapter: citadel, url: "https://www.citadel.com/careers/open-opportunities/", render: true}
   - name: Millennium
     type: hedge fund
     careers: https://www.mlp.com/careers/
