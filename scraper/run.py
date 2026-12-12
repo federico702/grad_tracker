@@ -119,7 +119,10 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--no-notify", action="store_true")
     ap.add_argument("--no-write", action="store_true")
+    ap.add_argument("--light", action="store_true",
+                    help="fast run: JSON feeds only; browser-rendered sources and watch pages reuse the last full run")
     a = ap.parse_args()
+    prev_out = load_json(DOCS / "data.json", {})
 
     cfg = yaml.safe_load((ROOT / "firms.yaml").read_text())
     firms = cfg["firms"]
@@ -128,10 +131,14 @@ def main():
         want = {x.strip().lower() for x in a.only.split(",")}
         firms = [f for f in firms if f["name"].lower() in want]
 
-    plain, rendered = [], []
+    plain, rendered, skipped = [], [], set()
     for f in firms:
         for i, src in enumerate(f.get("sources") or []):
-            (rendered if src.get("render") else plain).append((f, src, f"{f['name']}#{i}"))
+            key = f"{f['name']}#{i}"
+            if a.light and src.get("render"):
+                skipped.add(key)
+                continue
+            (rendered if src.get("render") else plain).append((f, src, key))
 
     results = []
     with ThreadPoolExecutor(max_workers=10) as ex:
@@ -147,8 +154,8 @@ def main():
         first_run = not state["jobs"]
         baseline = state.get("baseline") or (min((p.get("first_seen", today()) for p in state["jobs"].values()), default=today()))
         prev_watch = state.get("watch", {})
-        watch_rows = []
-        for f in firms:
+        watch_rows = list(prev_out.get("watch", [])) if a.light else []
+        for f in ([] if a.light else firms):
             for w in f.get("watch") or []:
                 w = w if isinstance(w, dict) else {"url": w}
                 base = {"firm": f["name"], "ft": f.get("type", ""), "url": w["url"],
@@ -182,8 +189,9 @@ def main():
             if r and r["id"] not in rows:
                 rows[r["id"]] = r
                 kept += 1
-        health.append({k: res.get(k) for k in ("firm", "ft", "adapter", "ok", "error", "ms", "warn")}
-                      | {"found": len(res["jobs"]), "kept": kept})
+        health.append({k: res.get(k) for k in ("firm", "ft", "key", "adapter", "ok", "error", "ms", "warn")}
+                      | {"found": len(res["jobs"]), "kept": kept, "checked": now_iso()})
+    health += [h for h in prev_out.get("sources", []) if h.get("key") in skipped]
 
     # ---------------------------------------------------------------- diff against state
     t = today()
@@ -197,7 +205,7 @@ def main():
     for rid_, p in prev.items():
         if rid_ in rows or p.get("closed") or p.get("firm") not in all_firms:
             continue
-        if p.get("firm") not in by_firm:            # not part of this (--only) run: keep untouched
+        if p.get("firm") not in by_firm or p.get("src") in skipped:   # not part of this run: keep untouched
             rows[rid_] = p
         elif p.get("src") not in ok_keys and p.get("last_seen", t) >= stale_cut:
             rows[rid_] = p | {"stale": True}       # its source failed today: keep it listed
@@ -207,7 +215,7 @@ def main():
     closed = {k: v for k, v in closed.items() if v["closed"] >= cutoff}
 
     new_rows = [r for k, r in rows.items() if k not in prev or prev[k].get("closed")]
-    opened = [w for w in watch_rows if w.get("ok") and w.get("status") == "open" and w.get("prev_status") not in ("open", None, "")]
+    opened = [] if a.light else [w for w in watch_rows if w.get("ok") and w.get("status") == "open" and w.get("prev_status") not in ("open", None, "")]
     week_ago = max((date.today() - timedelta(days=7)).isoformat(), (date.fromisoformat(baseline) + timedelta(days=1)).isoformat())
     jobs = sorted(rows.values(), key=lambda r: (r["first_seen"], r["firm"]), reverse=True)
 

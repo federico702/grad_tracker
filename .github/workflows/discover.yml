@@ -2,6 +2,8 @@ name: discover
 
 # Fingerprints each firm's careers site (which ATS / API it uses). Run it after adding firms.
 on:
+  schedule:
+    - cron: "37 6 * * 1"        # weekly (Monday): look for job boards of firms not tracked yet
   workflow_dispatch:
     inputs:
       firms:
@@ -14,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   discover:
@@ -32,7 +35,9 @@ jobs:
           FIRMS="${{ github.event.inputs.firms }}"
           if [ -z "$FIRMS" ] && [ -f discovery/request.txt ]; then FIRMS="$(cat discovery/request.txt)"; fi
           python tools/discover.py "$FIRMS"
-          python tools/probe.py || true
+          python tools/probe.py --issue || true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit report
         run: |
           git config user.name "grad-tracker-bot"
