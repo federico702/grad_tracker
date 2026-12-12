@@ -21,8 +21,7 @@ import yaml
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+UA = "Mozilla/5.0 (compatible; grad-tracker/1.0; +https://github.com/federico702/grad_tracker)"
 
 PATTERNS = {
     "greenhouse": r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=|v1/boards/)?[\w-]+|boards-api(?:\.eu)?\.greenhouse\.io/v1/boards/[\w-]+|greenhouse\.io/embed/job_app\?for=[\w-]+",
@@ -160,7 +159,7 @@ async def main():
         firms = [f for f in firms if f["name"].lower() in want]
     sem = asyncio.Semaphore(6)
     async with async_playwright() as p:
-        browser = await p.chromium.launch(args=["--disable-blink-features=AutomationControlled", "--disable-http2"])
+        browser = await p.chromium.launch(args=[])
         report = await asyncio.gather(*(probe(browser, f, sem) for f in firms))
         await browser.close()
     out = ROOT / "discovery"

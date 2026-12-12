@@ -111,23 +111,27 @@ def _wd_parts(src):
     return src["host"], src["tenant"], src["site"]
 
 
-_WD_LOCKS: dict = defaultdict(threading.Lock)
-_WD_GLOBAL = threading.Semaphore(2)      # at most two Workday tenants talking at once
+_WD_LOCK = threading.Lock()             # one Workday request at a time, across all tenants
+
+
+class WorkdayRefused(Exception):
+    pass
 
 
 def _wd_call(s, method, url, body=None):
-    host = url.split("/")[2]
-    for attempt in range(5):
-        with _WD_GLOBAL, _WD_LOCKS[host]:
-            time.sleep(0.7)
+    for attempt in range(3):
+        with _WD_LOCK:
+            time.sleep(2.0)
             r = s.post(url, json=body, headers={"Content-Type": "application/json", "Accept": "application/json"},
                        timeout=45) if method == "POST" else s.get(url, headers={"Accept": "application/json"}, timeout=45)
         if r.status_code == 429:
-            time.sleep(min(60, float(r.headers.get("Retry-After") or 0) or 8 * (attempt + 1)))
+            time.sleep(min(60, float(r.headers.get("Retry-After") or 0) or 15 * (attempt + 1)))
             continue
         r.raise_for_status()
+        if "json" not in r.headers.get("content-type", ""):
+            raise WorkdayRefused("Workday returned a non-JSON page (automated access refused from this network)")
         return r.json()
-    r.raise_for_status()
+    raise WorkdayRefused("Workday rate limit (HTTP 429) persisted")
 
 
 @adapter

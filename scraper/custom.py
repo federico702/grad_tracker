@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 
 from .adapters import adapter
 from .model import Job
-from .util import from_epoch, get_html, get_json, iso_date, post_json, text, uniq
+from .util import RobotsDisallowed, from_epoch, get_html, get_json, iso_date, post_json, robots_ok, text, uniq
 
 JS_CITY = {"LDN": "London", "AMS": "Amsterdam", "NYC": "New York", "HKG": "Hong Kong",
            "SGP": "Singapore", "CHI": "Chicago"}
@@ -41,6 +41,11 @@ def janestreet(src, s, ctx):
 @adapter
 def jibe(src, s, ctx):
     host, out, page = src["host"], {}, 1
+    try:   # the site opens a visitor session before it lists jobs
+        s.get(f"https://{host}/jobs", timeout=30)
+        s.get(f"https://{host}/api/jasession", params={"context": "login"}, timeout=30)
+    except Exception:
+        pass
     while page <= 40:
         d = get_json(s, f"https://{host}/api/jobs", params={"page": page, "sortBy": "relevance",
                                                             "descending": "false", "internal": "false"})
@@ -286,6 +291,8 @@ _NEXT_SEL = ["a.next", "button.next", "[aria-label='Next']", "[aria-label='Next 
 @adapter
 def citadel(src, s, ctx):
     """Listing is filtered client-side; tick 'New Graduates' / 'Internships' and walk the pages."""
+    if not robots_ok(src["url"]):
+        raise RobotsDisallowed(f"robots.txt disallows {src['url']}")
     page, close = ctx.renderer.new_page()
     out: dict = {}
     try:

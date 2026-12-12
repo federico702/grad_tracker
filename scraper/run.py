@@ -143,6 +143,7 @@ def main():
 
         state = load_json(DATA / "state.json", {"jobs": {}, "watch": {}})
         first_run = not state["jobs"]
+        baseline = state.get("baseline") or (min((p.get("first_seen", today()) for p in state["jobs"].values()), default=today()))
         prev_watch = state.get("watch", {})
         watch_rows = []
         for f in firms:
@@ -205,11 +206,11 @@ def main():
 
     new_rows = [r for k, r in rows.items() if k not in prev or prev[k].get("closed")]
     opened = [w for w in watch_rows if w.get("ok") and w.get("status") == "open" and w.get("prev_status") not in ("open", None, "")]
-    week_ago = (date.today() - timedelta(days=7)).isoformat()
+    week_ago = max((date.today() - timedelta(days=7)).isoformat(), (date.fromisoformat(baseline) + timedelta(days=1)).isoformat())
     jobs = sorted(rows.values(), key=lambda r: (r["first_seen"], r["firm"]), reverse=True)
 
     out = {
-        "generated": now_iso(),
+        "generated": now_iso(), "baseline": baseline,
         "stats": {"open": len(jobs), "focus": sum(interesting(r) for r in jobs),
                   "new7": sum(r["first_seen"] >= week_ago and interesting(r) for r in jobs),
                   "firms": sum(bool(f.get("sources") or f.get("watch")) for f in firms), "sources_ok": sum(h["ok"] for h in health), "sources": len(health)},
@@ -237,7 +238,7 @@ def main():
         w.writerow(["first_seen", "firm", "firm_type", "title", "type", "function", "start", "location", "deadline", "url"])
         for r in jobs:
             w.writerow([r["first_seen"], r["firm"], r["ft"], r["title"], r["type"], r["fn"], r["start"], r["loc"], r["deadline"], r["url"]])
-    state = {"jobs": {k: v for k, v in rows.items()} | closed,
+    state = {"baseline": baseline, "jobs": {k: v for k, v in rows.items()} | closed,
              "watch": {w["url"]: {k: w.get(k) for k in ("hash", "status", "changed", "status_since")} for w in watch_rows}}
     (DATA / "state.json").write_text(json.dumps(state, ensure_ascii=False, indent=0))
 

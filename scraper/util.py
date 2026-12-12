@@ -3,15 +3,18 @@ from __future__ import annotations
 
 import html as _html
 import re
+import threading
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
+from urllib.robotparser import RobotFileParser
 
 import requests
 from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+# Identify honestly as a bot: sites can see who is reading and block it if they wish.
+UA = "Mozilla/5.0 (compatible; grad-tracker/1.0; +https://github.com/federico702/grad_tracker)"
 
 
 def session() -> requests.Session:
@@ -43,7 +46,34 @@ def post_json(s, url, body, **kw):
     return r.json()
 
 
+_ROBOTS: dict = {}
+_ROBOTS_LOCK = threading.Lock()
+
+
+def robots_ok(url: str) -> bool:
+    """Respect robots.txt for HTML pages we scrape (public job-board JSON APIs are meant to be read)."""
+    parts = urlsplit(url)
+    root = f"{parts.scheme}://{parts.netloc}"
+    with _ROBOTS_LOCK:
+        rp = _ROBOTS.get(root)
+        if rp is None:
+            rp = RobotFileParser()
+            try:
+                r = requests.get(root + "/robots.txt", headers={"User-Agent": UA}, timeout=15)
+                rp.parse(r.text.splitlines() if r.status_code == 200 else [])
+            except Exception:
+                rp.parse([])
+            _ROBOTS[root] = rp
+    return rp.can_fetch("*", url)
+
+
+class RobotsDisallowed(Exception):
+    pass
+
+
 def get_html(s, url, **kw) -> str:
+    if not robots_ok(url):
+        raise RobotsDisallowed(f"robots.txt disallows {url}")
     kw.setdefault("timeout", 45)
     headers = {"Accept": "text/html,application/xhtml+xml,*/*;q=0.8"}
     headers.update(kw.pop("headers", {}) or {})

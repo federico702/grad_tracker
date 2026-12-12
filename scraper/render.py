@@ -3,7 +3,7 @@
 Started lazily, used from the main thread only (Playwright's sync API is not thread-safe)."""
 from __future__ import annotations
 
-from .util import UA
+from .util import UA, RobotsDisallowed, robots_ok
 
 
 class Renderer:
@@ -15,7 +15,7 @@ class Renderer:
         if self._browser is None:
             from playwright.sync_api import sync_playwright
             self._pw = sync_playwright().start()
-            self._browser = self._pw.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+            self._browser = self._pw.chromium.launch(args=[])
 
     def new_page(self):
         """(page, close) for adapters that need to click through a site themselves."""
@@ -25,6 +25,8 @@ class Renderer:
 
     def html(self, url: str, src: dict | None = None) -> str:
         src = src or {}
+        if not robots_ok(url):
+            raise RobotsDisallowed(f"robots.txt disallows {url}")
         self._ensure()
         ctx = self._browser.new_context(user_agent=UA, locale="en-GB", viewport={"width": 1366, "height": 900})
         page = ctx.new_page()

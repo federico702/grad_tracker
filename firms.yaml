@@ -77,12 +77,12 @@ firms:
     type: prop
     careers: https://www.mako.com/careers
     sources:
-      - {adapter: greenhouse, tokens: [mako, makotrading, makogroup, makoglobal, makoglobalinvestors, makotradinggroup]}
+      - {adapter: greenhouse, token: mako}
   - name: Citadel Securities
     type: prop
     careers: https://www.citadelsecurities.com/careers/open-opportunities/
     sources:
-      - {adapter: citadel, url: "https://www.citadelsecurities.com/careers/open-opportunities/", render: true}
+      - {adapter: links, url: "https://www.citadelsecurities.com/careers/open-opportunities/", pattern: "/careers/details/", render: true, scrolls: 4}
   - name: Susquehanna (SIG)
     type: prop
     careers: https://careers.sig.com/
@@ -103,25 +103,33 @@ firms:
   - name: Flow Traders
     type: prop
     careers: https://www.flowtraders.com/careers/open-positions
+    sources:
+      - {adapter: greenhouse, token: flowtraders}
   - name: Da Vinci Trading
     type: prop
     careers: https://www.davincitrading.com/careers/
   - name: Virtu Financial
     type: prop
     careers: https://www.virtu.com/careers/
+    sources:
+      - {adapter: greenhouse, token: virtu}
   - name: Qube Research & Technologies
     type: prop
     careers: https://www.qube-rt.com/careers/
+    sources:
+      - {adapter: greenhouse, token: quberesearchandtechnologies}
   - name: Wintermute
     type: prop
     careers: https://www.wintermute.com/careers
+    sources:
+      - {adapter: lever, token: wintermute-trading}
 
   # ------------------------------------------------------------------ hedge funds
   - name: Citadel
     type: hedge fund
     careers: https://www.citadel.com/careers/open-opportunities/
     sources:
-      - {adapter: citadel, url: "https://www.citadel.com/careers/open-opportunities/", render: true}
+      - {adapter: links, url: "https://www.citadel.com/careers/open-opportunities/", pattern: "/careers/details/", render: true, scrolls: 4}
   - name: Millennium
     type: hedge fund
     careers: https://www.mlp.com/careers/
@@ -188,7 +196,7 @@ firms:
     type: hedge fund
     careers: https://www.gsacapital.com/careers/
     sources:
-      - {adapter: greenhouse, tokens: [gsacapital, gsacapitalpartners, gsacapitalpartnersllp, gsa]}
+      - {adapter: greenhouse, token: gsacapital}
   - name: Jain Global
     type: hedge fund
     careers: https://www.jainglobal.com/careers
@@ -212,6 +220,8 @@ firms:
   - name: Winton
     type: hedge fund
     careers: https://www.winton.com/careers
+    sources:
+      - {adapter: greenhouse, token: winton}
   - name: Algebris
     type: hedge fund
     careers: https://www.algebris.com/careers/
@@ -236,12 +246,12 @@ firms:
     type: bank
     careers: https://jobs.citi.com/
     sources:
-      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", search: [analyst, graduate, intern]}
+      - {adapter: workday, url: "https://citi.wd5.myworkdayjobs.com/2", search: [graduate, intern]}
   - name: Barclays
     type: bank
     careers: https://search.jobs.barclays/
     sources:
-      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", search: [graduate, internship, analyst]}
+      - {adapter: workday, url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", search: [graduate, internship]}
   - name: Deutsche Bank
     type: bank
     careers: https://careers.db.com/students-graduates/
@@ -317,6 +327,8 @@ firms:
   - name: Morgan Stanley
     type: bank
     careers: https://morganstanley.eightfold.ai/careers?query=2027&location=London
+    sources:
+      - {adapter: eightfold, host: morganstanley.eightfold.ai, domain: morganstanley.com, search: ["2027", analyst, graduate, intern]}
   - name: Bank of America
     type: bank
     careers: https://careers.bankofamerica.com/en-us/students/job-search?ref=search&rows=10&search=getAllJobs
@@ -331,13 +343,17 @@ firms:
     careers: https://www.ubs.com/global/en/careers/search-jobs.html
   - name: HSBC
     type: bank
-    careers: https://mycareer.hsbc.com/en_GB/external/SearchJobs
+    careers: https://www.hsbc.com/careers/students-and-graduates/find-a-programme
+    sources:
+      - {adapter: rmk, base: "https://apply.careers.hsbc.com/emergingtalent", search: [graduate, internship]}
   - name: MUFG
     type: bank
     careers: https://www.mufgemea.com/careers/graduates-and-interns/
   - name: UniCredit
     type: bank
     careers: https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs
+    sources:
+      - {adapter: avature, url: "https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs"}
   - name: Natixis CIB
     type: bank
     careers: https://recrutement.natixis.com/
@@ -362,13 +378,13 @@ firms:
     type: asset manager
     careers: https://careers.fidelityinternational.com/
     sources:
-      - {adapter: workday, url: "https://fil.wd3.myworkdayjobs.com/001", search: [graduate, intern, analyst]}
+      - {adapter: workday, url: "https://fil.wd3.myworkdayjobs.com/001", search: [graduate, intern]}
       - {adapter: oleeo, region: europe, url: "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/"}
   - name: M&G
     type: asset manager
     careers: https://www.mandg.com/careers
     sources:
-      - {adapter: workday, url: "https://mgpru.wd3.myworkdayjobs.com/mandgprudential", search: [graduate, intern, analyst]}
+      - {adapter: workday, url: "https://mgpru.wd3.myworkdayjobs.com/mandgprudential", search: [graduate, intern]}
   - name: Amundi
     type: asset manager
     careers: https://jobs.amundi.com/
@@ -384,7 +400,6 @@ firms:
     careers: https://careers.invesco.com/
     sources:
       - {adapter: workday, url: "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers"}
-      - {adapter: workday, url: "https://invesco.wd1.myworkdayjobs.com/IVZ", search: [graduate, intern, analyst]}
 
   # ------------------------------------------------------------------ central banks / IFIs
   - name: ECB

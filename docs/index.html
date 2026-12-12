@@ -167,7 +167,14 @@ const persist = () => { try { localStorage.setItem('gt-marks', JSON.stringify(ma
 
 $('#fns').innerHTML = '<span class="flabel">Function</span>' + FNS.map(f => `<button class="chip" data-f="${esc(f)}" aria-pressed="false">${esc(f)}</button>`).join('');
 
-function weekAgo() { const g = D ? new Date(D.generated) : new Date(); g.setDate(g.getDate() - 7); return g.toISOString().slice(0,10); }
+function weekAgo() {
+  const g = D ? new Date(D.generated) : new Date(); g.setDate(g.getDate() - 7);
+  const wk = g.toISOString().slice(0,10);
+  if (!D || !D.baseline) return wk;
+  const b = new Date(D.baseline + 'T12:00:00'); b.setDate(b.getDate() + 1);   // roles found on the very first run aren't "new"
+  const bl = b.toISOString().slice(0,10);
+  return wk > bl ? wk : bl;
+}
 
 function rows() {
   const wk = weekAgo(), q = st.q.trim().toLowerCase();
@@ -190,9 +197,12 @@ function rows() {
 const LBL = {none:'Save', saved:'Saved', applied:'Applied'};
 function card(j, wk) {
   const isNew = j.first_seen >= wk, m = marks[j.id] || 'none';
-  const facts = [j.loc, j.type === 'graduate' ? 'Graduate' : j.type === 'internship' ? 'Internship' : 'Insight', j.fn,
+  const TYPE = {graduate:'Graduate', internship:'Internship', insight:'Insight / spring week', apprenticeship:'Apprenticeship'};
+  const facts = [j.loc, TYPE[j.type] || j.type, j.fn,
                  j.start ? `${j.start} start` : 'Start not stated'].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('');
-  const dl = j.deadline ? (j.deadline === 'rolling' ? '<span class="dl">Rolling</span>' : `<span class="dl">Closes ${esc(fmt(j.deadline))}</span>`) : '';
+  const soon = /^\d{4}/.test(j.deadline) && j.deadline <= new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10);
+  const dl = j.deadline ? (j.deadline === 'rolling' ? '<span class="dl">Rolling</span>'
+    : `<span class="dl">${soon ? 'Closing soon · ' : 'Closes '}${esc(fmt(j.deadline))}</span>`) : '';
   return `<article class="card${isNew ? ' isnew' : ''}">
     <div class="firm">${esc(j.firm)} · <em>${esc(FT[j.ft] || j.ft)}</em></div>
     <div class="side">${isNew ? '<span class="badge">New</span>' : ''}<span class="seen">Seen ${esc(fmt(j.first_seen))}</span>
