@@ -6,7 +6,7 @@
 "ft": "asset manager",
 "title": "2026-118237 - STAGE - ASSISTANT(E) SPECIALISTE PRODUITS H/F H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118237&idOrigine=170287&LCID=2057&offerReference=2026-118237",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -29,7 +29,7 @@
 "ft": "asset manager",
 "title": "2026-118217 - Stage - Ingénieur de recherche en intelligence artificielle et systèmes multi-agents H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118217&idOrigine=170287&LCID=2057&offerReference=2026-118217",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -52,7 +52,7 @@
 "ft": "asset manager",
 "title": "2026-118216 - Stage - Ingénieur logiciel en intelligence artificielle H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118216&idOrigine=170287&LCID=2057&offerReference=2026-118216",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -75,7 +75,7 @@
 "ft": "asset manager",
 "title": "2026-118208 - Stage - Ingénieur quantitatif en gestion de portefeuille et intelligence artificielle H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118208&idOrigine=170287&LCID=2057&offerReference=2026-118208",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -98,7 +98,7 @@
 "ft": "asset manager",
 "title": "2026-118203 - Stage - Chargé(e) de secrétariat général épargne salariale et retraite H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118203&idOrigine=170287&LCID=2057&offerReference=2026-118203",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -121,7 +121,7 @@
 "ft": "asset manager",
 "title": "2026-118192 - Stage - Developpeur plateforme selfservice H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118192&idOrigine=170287&LCID=2057&offerReference=2026-118192",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -144,7 +144,7 @@
 "ft": "asset manager",
 "title": "2026-118189 - Stage - Data Analyst and Project Management Internship H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118189&idOrigine=170287&LCID=2057&offerReference=2026-118189",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -167,7 +167,7 @@
 "ft": "asset manager",
 "title": "2026-118168 - Praktikum im Bereich Risk Management / Performance m/w/d",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118168&idOrigine=170287&LCID=2057&offerReference=2026-118168",
-"loc": "Austria",
+"loc": "Vienna",
 "countries": [
 "Austria"
 ],
@@ -190,7 +190,7 @@
 "ft": "asset manager",
 "title": "2026-118176 - Stage - Chargé(e) de contrôle de données en private equity H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118176&idOrigine=170287&LCID=2057&offerReference=2026-118176",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -213,7 +213,7 @@
 "ft": "asset manager",
 "title": "2026-118059 - Stage - Business Coordination & RFP, Actifs Privés et Alternatifs H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=118059&idOrigine=170287&LCID=2057&offerReference=2026-118059",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -259,7 +259,7 @@
 "ft": "asset manager",
 "title": "2026-117805 - Stage – Chargé(e) de communication - Spécialiste Design H/F",
 "url": "https://jobs.amundi.com/Pages/Offre/detailoffre.aspx?idOffre=117805&idOrigine=170287&LCID=2057&offerReference=2026-117805",
-"loc": "France",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -600,27 +600,26 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"6f050ce747bf": {
-"id": "6f050ce747bf",
-"firm": "Capula",
-"ft": "hedge fund",
-"title": "Quantitative Strategist (PhD)",
-"url": "https://apply.workable.com/j/9582487D5F",
-"loc": "London, United Kingdom",
+"28041c769004": {
+"id": "28041c769004",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61712",
+"loc": "Erfurt, Germany",
 "countries": [
-"United Kingdom"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Quant",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Quant",
-"Macro & research"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2024-02-19",
-"src": "Capula#0",
+"posted": "2026-12-11",
+"src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
@@ -717,29 +716,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"125f633b3677": {
-"id": "125f633b3677",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Test Manager (flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63384",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-11",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "5551c3fba994": {
 "id": "5551c3fba994",
 "firm": "Commerzbank",
@@ -809,29 +785,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"b7590436f16b": {
-"id": "b7590436f16b",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Business Management Specialist – Governance & Regulatory Coordination",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63365",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-10",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "f343f725e5f0": {
 "id": "f343f725e5f0",
 "firm": "Commerzbank",
@@ -878,29 +831,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"def933378391": {
-"id": "def933378391",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Technischer (Senior) Business Expert Gehaltsabrechnung – SAP HCM / EC Pay",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63369",
-"loc": "Frankfurt am Main, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-10",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "e4613835d70e": {
 "id": "e4613835d70e",
 "firm": "Commerzbank",
@@ -915,29 +845,6 @@
 "fn": "Other",
 "tags": [
 "Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-09",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"444f8a1ac4a2": {
-"id": "444f8a1ac4a2",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Risk Manager",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63360",
-"loc": "Luxemburg, Luxembourg",
-"countries": [
-"Luxembourg"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
 ],
 "start": "",
 "ty": "",
@@ -1016,25 +923,25 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"7e4d885cab76": {
-"id": "7e4d885cab76",
+"7f17e0423c3d": {
+"id": "7f17e0423c3d",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Senior Network Engineer - Cloud Connectivity",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63329",
-"loc": "Sofia, Bulgaria",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61862",
+"loc": "Karlsruhe, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-12-07",
+"posted": "2026-12-08",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -1108,23 +1015,23 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"857f8c6cb4b8": {
-"id": "857f8c6cb4b8",
+"ef1c9a5f8041": {
+"id": "ef1c9a5f8041",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Application Operations Specialist – Ivalua (Junior to Medior)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63337",
-"loc": "Praha, Czech Republic",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61931",
+"loc": "Hannover, Germany",
 "countries": [
-"Czechia"
+"Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-12-07",
 "src": "Commerzbank#0",
@@ -1211,9 +1118,9 @@
 "Germany"
 ],
 "type": "graduate",
-"fn": "Macro & research",
+"fn": "Other",
 "tags": [
-"Macro & research"
+"Other"
 ],
 "start": "",
 "ty": "",
@@ -1408,35 +1315,35 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"8f0091c8fe7c": {
-"id": "8f0091c8fe7c",
+"a7a59696596a": {
+"id": "a7a59696596a",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "IT Solution Architect for Crypto Applications, PQC",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63289",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61791",
+"loc": "Hamburg, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-12-02",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"ed3c4ee2d488": {
-"id": "ed3c4ee2d488",
+"8f0091c8fe7c": {
+"id": "8f0091c8fe7c",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Senior Technical Business Analyst (Cards, New payments & Transactions)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63292",
+"title": "IT Solution Architect for Crypto Applications, PQC",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63289",
 "loc": "Sofia, Bulgaria",
 "countries": [
 "Bulgaria"
@@ -1501,29 +1408,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"8a9930704396": {
-"id": "8a9930704396",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Unternehmerkundenbetreuer*in für Heilberufe",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63253",
-"loc": "Göttingen, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "800716005d40": {
 "id": "800716005d40",
 "firm": "Commerzbank",
@@ -1535,52 +1419,6 @@
 "Germany"
 ],
 "type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"4c7ab3c23f2e": {
-"id": "4c7ab3c23f2e",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Java Full stack developer COPS Cluster (Medior / Senior)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63277",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"590aeef68e42": {
-"id": "590aeef68e42",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Unternehmerkundenbetreuer*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63250",
-"loc": "Singen, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
 "fn": "Other",
 "tags": [
 "Other"
@@ -1588,7 +1426,7 @@
 "start": "",
 "ty": "",
 "deadline": "",
-"posted": "2026-11-30",
+"posted": "2026-12-01",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -1604,29 +1442,6 @@
 "Germany"
 ],
 "type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-30",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"7f71b59ebaac": {
-"id": "7f71b59ebaac",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Unternehmerkundenbetreuer*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63257",
-"loc": "Friedrichshafen, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
 "fn": "Other",
 "tags": [
 "Other"
@@ -1685,115 +1500,92 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"92931590e0d6": {
-"id": "92931590e0d6",
+"8d9cd879cfc9": {
+"id": "8d9cd879cfc9",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Senior Unternehmerkundenbetreuer*in für Heilberufe",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63244",
-"loc": "Braunschweig, Germany",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61897",
+"loc": "Regensburg, Germany",
 "countries": [
 "Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
 ],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-30",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"6ade3fe6138c": {
-"id": "6ade3fe6138c",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior DevOps Engineer (MFT)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63265",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-30",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"8d680625e9d6": {
-"id": "8d680625e9d6",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Spezialist*in Sales Management",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63242",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-11-27",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"158159f852cb": {
-"id": "158159f852cb",
+"2e6d4db4805b": {
+"id": "2e6d4db4805b",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "(Junior) Business Process & Digitalization Manager",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63172",
-"loc": "Wiesbaden, Germany",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61981",
+"loc": "Bochum, Germany",
 "countries": [
 "Germany"
 ],
-"type": "graduate",
-"fn": "Macro & research",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Macro & research"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-11-27",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"62400e6ffb21": {
-"id": "62400e6ffb21",
+"667ba390de40": {
+"id": "667ba390de40",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Senior Governance, Compliance & AFC Officer",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63246",
-"loc": "Frankfurt am Main, Germany",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61708",
+"loc": "Dresden, Germany",
 "countries": [
 "Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"78f7f64528e3": {
+"id": "78f7f64528e3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62623",
+"loc": "Essen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-11-27",
 "src": "Commerzbank#0",
@@ -1869,29 +1661,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"575ed1401eee": {
-"id": "575ed1401eee",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Executive Private Bankingberater*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63222",
-"loc": "Koblenz, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-25",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "b21df7616295": {
 "id": "b21df7616295",
 "firm": "Commerzbank",
@@ -1938,29 +1707,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"47360d2301fc": {
-"id": "47360d2301fc",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Markets Compliance Officer Commerzbank AG Benelux branch in Amsterdam",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63230",
-"loc": "Amsterdam, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "graduate",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-25",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "be7c5fa7855e": {
 "id": "be7c5fa7855e",
 "firm": "Commerzbank",
@@ -1968,29 +1714,6 @@
 "title": "Privatkundenberater*in",
 "url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63206",
 "loc": "Mannheim, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-24",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"c34f300c2bc6": {
-"id": "c34f300c2bc6",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Unternehmerkundenbetreuer*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63210",
-"loc": "Reutlingen, Germany",
 "countries": [
 "Germany"
 ],
@@ -2122,25 +1845,25 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"6f9c8dd7c746": {
-"id": "6f9c8dd7c746",
+"d2c5ea9ad4a0": {
+"id": "d2c5ea9ad4a0",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Technical Business Expert – ServiceNow HRSD / Employee Solutions",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63173",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61818",
+"loc": "Hanau, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-11-19",
+"posted": "2026-11-20",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -2214,25 +1937,71 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"74a7946a3025": {
-"id": "74a7946a3025",
+"4a12a724ad43": {
+"id": "4a12a724ad43",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Audit Specialist Finance, Accounting & Tax",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63128",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung zum*r Kaufmann*frau für Büromanagement",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63021",
+"loc": "Halle, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
 "start": "",
 "ty": "",
 "deadline": "",
-"posted": "2026-11-13",
+"posted": "2026-11-15",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"738c11103f8a": {
+"id": "738c11103f8a",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung zum*r Kaufmann*frau für Dialogmarketing",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63013",
+"loc": "Erfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-15",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"7160da2a3b02": {
+"id": "7160da2a3b02",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung zum*r Kaufmann*frau für Büromanagement",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63014",
+"loc": "Magdeburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-15",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -2274,29 +2043,6 @@
 "fn": "Other",
 "tags": [
 "Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-12",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"677071d02b45": {
-"id": "677071d02b45",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior ServiceNow Event Management Specialist / Administrator",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63111",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
 ],
 "start": "",
 "ty": "",
@@ -2398,52 +2144,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"89df0d128b6d": {
-"id": "89df0d128b6d",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Mid/ Senior ServiceNow Administrator",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63096",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-12",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"0341b4086e83": {
-"id": "0341b4086e83",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Database Administrator / Sybase ASE-IQ",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63108",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-12",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "d1fddff0814e": {
 "id": "d1fddff0814e",
 "firm": "Commerzbank",
@@ -2490,6 +2190,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"7345868f284a": {
+"id": "7345868f284a",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63081",
+"loc": "Cottbus, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-11",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "4ba5d72655d4": {
 "id": "4ba5d72655d4",
 "firm": "Commerzbank",
@@ -2509,29 +2232,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-11-11",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"0391b1bbfab9": {
-"id": "0391b1bbfab9",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Junior) Sales Manager*in – Vertriebsmanagement & Marketingmaßnahmen",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63018",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-11-10",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -2559,6 +2259,52 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"34b9806f824e": {
+"id": "34b9806f824e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Duales Studium Informatik (B.Sc.) mit studienintegrierter Ausbildung Fachinformatiker / Fachinformatikerin 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63055",
+"loc": "Hamburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-09",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c201339229c4": {
+"id": "c201339229c4",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Fachinformatiker / Fachinformatikerin Systemintegration 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63049",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-09",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "7a6a79ba244b": {
 "id": "7a6a79ba244b",
 "firm": "Commerzbank",
@@ -2582,6 +2328,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"34717f96fae2": {
+"id": "34717f96fae2",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63054",
+"loc": "Friedberg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-06",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "951bdddfa370": {
 "id": "951bdddfa370",
 "firm": "Commerzbank",
@@ -2601,6 +2370,29 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-11-05",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e42c1ff3f1e4": {
+"id": "e42c1ff3f1e4",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62105",
+"loc": "Koblenz, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-04",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -2766,30 +2558,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"a63a2d0c9b96": {
-"id": "a63a2d0c9b96",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Business Analyst – Liquidity Risk Infrastructure",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62985",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Trading",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-30",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "508da4812adb": {
 "id": "508da4812adb",
 "firm": "Commerzbank",
@@ -2813,52 +2581,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"e4342e1a6884": {
-"id": "e4342e1a6884",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Network Automation Engineer",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62983",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-30",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"582b26bfc386": {
-"id": "582b26bfc386",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Spezialist*in Accounting and Reporting",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62901",
-"loc": "Düsseldorf, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-29",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "63c0e2e7577c": {
 "id": "63c0e2e7577c",
 "firm": "Commerzbank",
@@ -2873,29 +2595,6 @@
 "fn": "Other",
 "tags": [
 "Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-29",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"6a59bf8beb1f": {
-"id": "6a59bf8beb1f",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Spezialist*in Accounting and Reporting",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62899",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
 ],
 "start": "",
 "ty": "",
@@ -2951,117 +2650,48 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"22ce8b576fc8": {
-"id": "22ce8b576fc8",
+"1f16c7742619": {
+"id": "1f16c7742619",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "(Senior) Portfolio Manager*in Real Estate - hausInvest",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59968",
-"loc": "Wiesbaden, Germany",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62933",
+"loc": "Rosenheim, Germany",
 "countries": [
 "Germany"
 ],
-"type": "graduate",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-22",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"570313e9199b": {
-"id": "570313e9199b",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Business Support Specialist – Local Reporting team",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62912",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-22",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"0943036db514": {
-"id": "0943036db514",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Fondsmanager*in Renewables & Infrastruktur",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62845",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-21",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"246bf59da075": {
-"id": "246bf59da075",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Business Expert for Dynamics CRM into Provider",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62894",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-21",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"af3d2220a17a": {
-"id": "af3d2220a17a",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Project Manager*in Board Management",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62893",
-"loc": "Frankfurt am Main, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-10-21",
+"posted": "2026-10-26",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e9633559c69e": {
+"id": "e9633559c69e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62883",
+"loc": "Cham, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-10-20",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -3089,58 +2719,12 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"cae601ade177": {
-"id": "cae601ade177",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior MS-SQL Database Administrator",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62874",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-20",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "a1bb04ba0365": {
 "id": "a1bb04ba0365",
 "firm": "Commerzbank",
 "ft": "bank",
 "title": "Oracle Database Administrator",
 "url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62866",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-19",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"418f2d48c264": {
-"id": "418f2d48c264",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Oracle Database Administrator",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62868",
 "loc": "Sofia, Bulgaria",
 "countries": [
 "Bulgaria"
@@ -3182,23 +2766,23 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"b6acb78a21d1": {
-"id": "b6acb78a21d1",
+"25d876f6c803": {
+"id": "25d876f6c803",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "(Senior) Fondsmanager*in Renewables & Infrastruktur",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62848",
-"loc": "Luxemburg, Luxembourg",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62834",
+"loc": "Schwabach, Germany",
 "countries": [
-"Luxembourg"
+"Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-10-15",
 "src": "Commerzbank#0",
@@ -3224,52 +2808,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-10-13",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"cfa9c8876efb": {
-"id": "cfa9c8876efb",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) SAP HCM / EC Pay Developer für Gehaltsabrechnung",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62354",
-"loc": "Frankfurt am Main, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-08",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"59e5a9446fc2": {
-"id": "59e5a9446fc2",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Specialist ICT Resilience & Continuity Management",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62775",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-08",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -3320,77 +2858,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"d229c295779f": {
-"id": "d229c295779f",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) ICT Strategy Specialist – Threat Intelligence & Landscape",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62740",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-07",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"8ef1dfe753dc": {
-"id": "8ef1dfe753dc",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) ICT Strategy– ICT Portfolio & Capabilities",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62738",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-07",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"93533660d1bb": {
-"id": "93533660d1bb",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) AI ICT Risk, Threat Modelling and Technology Research Specialist",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62745",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Quant",
-"Macro & research",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-07",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "566000ebe151": {
 "id": "566000ebe151",
 "firm": "Commerzbank",
@@ -3437,59 +2904,12 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"5e9592edf90b": {
-"id": "5e9592edf90b",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Quantum Computing & Post-Quantum Cryptography Specialist",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62748",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-07",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "ea4a4b96f81c": {
 "id": "ea4a4b96f81c",
 "firm": "Commerzbank",
 "ft": "bank",
 "title": "Cryptographic Inventory Analyst",
 "url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62713",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-10-05",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"0e98650ce79a": {
-"id": "0e98650ce79a",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Technical Product Manager (Cryptographic Inventory)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62717",
 "loc": "Sofia, Bulgaria",
 "countries": [
 "Bulgaria"
@@ -3625,95 +3045,117 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"d8e39e6d96f0": {
-"id": "d8e39e6d96f0",
+"eccbc3b9edc0": {
+"id": "eccbc3b9edc0",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Senior Java Developer with Cloud experience (Digital Channels)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62583",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62605",
+"loc": "Hilden, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-09-24",
+"posted": "2026-09-25",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"fb85c4cab73c": {
-"id": "fb85c4cab73c",
+"807bc137f1f8": {
+"id": "807bc137f1f8",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Mid/Senior AI/ML Platform Engineer (Digital Channels)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62594",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62606",
+"loc": "Minden, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Quant",
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-09-24",
+"posted": "2026-09-25",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"ce6cf1ac70fc": {
-"id": "ce6cf1ac70fc",
+"54f3265a177f": {
+"id": "54f3265a177f",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Mid/Senior Azure Platform Engineer (Digital Channels)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62597",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62602",
+"loc": "Siegburg, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-09-24",
+"posted": "2026-09-25",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"3a8bf9bd6c21": {
-"id": "3a8bf9bd6c21",
+"d1d26f352669": {
+"id": "d1d26f352669",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Mid/Senior GCP Platform Engineer (Digital Channels)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62587",
-"loc": "Sofia, Bulgaria",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62600",
+"loc": "Dachau, Germany",
 "countries": [
-"Bulgaria"
+"Germany"
 ],
-"type": "graduate",
-"fn": "Tech",
+"type": "apprenticeship",
+"fn": "Other",
 "tags": [
-"Tech"
+"Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-09-24",
+"posted": "2026-09-25",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4f60a69b82ec": {
+"id": "4f60a69b82ec",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62604",
+"loc": "Wesel, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-25",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -3787,186 +3229,48 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"5daf7f351a27": {
-"id": "5daf7f351a27",
+"665ea4294b9c": {
+"id": "665ea4294b9c",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "Chapter Lead (Tech Base & Services)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62542",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-18",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"9f172ff4b555": {
-"id": "9f172ff4b555",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Bank Account Manager*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62467",
-"loc": "Wiesbaden, Germany",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62379",
+"loc": "Remscheid, Germany",
 "countries": [
 "Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-09-08",
+"posted": "2026-09-01",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"c32f23ff241b": {
-"id": "c32f23ff241b",
+"1dbc226b357f": {
+"id": "1dbc226b357f",
 "firm": "Commerzbank",
 "ft": "bank",
-"title": "(Senior) Projektleiter*in Redevelopment und Immobilien-Projektentwicklung",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62461",
-"loc": "Wiesbaden, Germany",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62358",
+"loc": "Lüdenscheid, Germany",
 "countries": [
 "Germany"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
 ],
-"start": "",
-"ty": "",
+"start": "2027",
+"ty": "2027",
 "deadline": "",
-"posted": "2026-09-07",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"ced44cfe174e": {
-"id": "ced44cfe174e",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Business Expert Sourcing Systems",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62447",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-04",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"df73af5ddad6": {
-"id": "df73af5ddad6",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Tax Manager*in – Real Estate & Energy Transition",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=55306",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-08-31",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"fcffbbc32e3a": {
-"id": "fcffbbc32e3a",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Information Risk and Security Manager*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62357",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-08-27",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"57a4f3f08be4": {
-"id": "57a4f3f08be4",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Information Risk and Security Manager*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62356",
-"loc": "Düsseldorf, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-08-27",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"82856795b9d9": {
-"id": "82856795b9d9",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Junior/Senior) Beteiligungsmanager*in",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62323",
-"loc": "Luxemburg, Luxembourg",
-"countries": [
-"Luxembourg"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-08-25",
+"posted": "2026-08-28",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -3985,29 +3289,6 @@
 "fn": "Tech",
 "tags": [
 "Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-08-25",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"7f7a7d863864": {
-"id": "7f7a7d863864",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "AI Model Governance and Validation Specialist",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62328",
-"loc": "Lodz, Poland",
-"countries": [
-"Poland"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
 ],
 "start": "",
 "ty": "",
@@ -4059,6 +3340,604 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-08-13",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"062517c5b625": {
+"id": "062517c5b625",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61703",
+"loc": "Reutlingen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c62fb980b49f": {
+"id": "c62fb980b49f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61674",
+"loc": "Karlsruhe, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"bd3d3c91db0f": {
+"id": "bd3d3c91db0f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61670",
+"loc": "Baden-Baden, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"741cabfd1e7e": {
+"id": "741cabfd1e7e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61724",
+"loc": "Ulm, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"7fcf80effa88": {
+"id": "7fcf80effa88",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61729",
+"loc": "Augsburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"d7dc2e5e0d4e": {
+"id": "d7dc2e5e0d4e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61732",
+"loc": "Kempten, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"1361b2617bdf": {
+"id": "1361b2617bdf",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61935",
+"loc": "Solingen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"fcc8704e40ca": {
+"id": "fcc8704e40ca",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61938",
+"loc": "Wuppertal, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c2495bb4a808": {
+"id": "c2495bb4a808",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61830",
+"loc": "Mönchengladbach, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c311c9f5dbf7": {
+"id": "c311c9f5dbf7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61831",
+"loc": "Neuss, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"151708e585a9": {
+"id": "151708e585a9",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61675",
+"loc": "Düren, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"9131000d096f": {
+"id": "9131000d096f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61710",
+"loc": "Brühl, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"78ecde623812": {
+"id": "78ecde623812",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61845",
+"loc": "Duisburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"009029cf9b61": {
+"id": "009029cf9b61",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61695",
+"loc": "Bonn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c2232f70859e": {
+"id": "c2232f70859e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61835",
+"loc": "Gummersbach, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"7a19de05f258": {
+"id": "7a19de05f258",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61750",
+"loc": "Berlin, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"fc363232717f": {
+"id": "fc363232717f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61717",
+"loc": "Gera, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"30e6c3b30e30": {
+"id": "30e6c3b30e30",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61702",
+"loc": "Chemnitz, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a8d4bdda4d94": {
+"id": "a8d4bdda4d94",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61746",
+"loc": "Berlin, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b86937b64d49": {
+"id": "b86937b64d49",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61658",
+"loc": "Aachen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"dfb088b31d77": {
+"id": "dfb088b31d77",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61778",
+"loc": "Ottobrunn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8ce7e974edfe": {
+"id": "8ce7e974edfe",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61693",
+"loc": "Berlin, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"075e40525139": {
+"id": "075e40525139",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61809",
+"loc": "Ingolstadt, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3103d57646f8": {
+"id": "3103d57646f8",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61918",
+"loc": "Iserlohn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"458c1272f5e1": {
+"id": "458c1272f5e1",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61923",
+"loc": "Osnabrück, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"49477afdf046": {
+"id": "49477afdf046",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61920",
+"loc": "Münster, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -5742,6 +5621,144 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"45358abeb728": {
+"id": "45358abeb728",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Bereich Group Operations 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62100",
+"loc": "München, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"753dab86e6f3": {
+"id": "753dab86e6f3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Bereich Group Operations 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62103",
+"loc": "Stuttgart, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"704490e8bc2a": {
+"id": "704490e8bc2a",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Bereich Group Operations 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62101",
+"loc": "Nürnberg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"aaada6b6bff1": {
+"id": "aaada6b6bff1",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61745",
+"loc": "München, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"42f6f3eb7188": {
+"id": "42f6f3eb7188",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61722",
+"loc": "Villingen-Schwenningen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"01bcdc55d871": {
+"id": "01bcdc55d871",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61812",
+"loc": "Düsseldorf, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "9facb6056d1c": {
 "id": "9facb6056d1c",
 "firm": "Commerzbank",
@@ -5759,6 +5776,29 @@
 ],
 "start": "",
 "ty": "",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"0b2fe891663f": {
+"id": "0b2fe891663f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61718",
+"loc": "Jena, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-08-01",
 "src": "Commerzbank#0",
@@ -5857,6 +5897,52 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"d89a7accbed4": {
+"id": "d89a7accbed4",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61649",
+"loc": "Aalen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4afa39f98e13": {
+"id": "4afa39f98e13",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61843",
+"loc": "Dortmund, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "d1506b3a1613": {
 "id": "d1506b3a1613",
 "firm": "Commerzbank",
@@ -5874,6 +5960,52 @@
 ],
 "start": "",
 "ty": "",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c402fcf0254d": {
+"id": "c402fcf0254d",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61698",
+"loc": "Stendal, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a197b6e433a6": {
+"id": "a197b6e433a6",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61933",
+"loc": "Oldenburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-08-01",
 "src": "Commerzbank#0",
@@ -6018,6 +6150,52 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"d874ab51a838": {
+"id": "d874ab51a838",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61699",
+"loc": "Brandenburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c3f8d430cc82": {
+"id": "c3f8d430cc82",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61633",
+"loc": "Freiburg im Breisgau, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "96907a88e013": {
 "id": "96907a88e013",
 "firm": "Commerzbank",
@@ -6035,6 +6213,75 @@
 ],
 "start": "",
 "ty": "",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"82ecf7a8c272": {
+"id": "82ecf7a8c272",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62106",
+"loc": "Limburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"f47c7320d66f": {
+"id": "f47c7320d66f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61821",
+"loc": "Mainz, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"9bb6ff20fca9": {
+"id": "9bb6ff20fca9",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61650",
+"loc": "Bad Soden, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-08-01",
 "src": "Commerzbank#0",
@@ -6179,6 +6426,167 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"43fa3d6d2fc7": {
+"id": "43fa3d6d2fc7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61694",
+"loc": "Berlin, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ecffa0abdb4c": {
+"id": "ecffa0abdb4c",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62038",
+"loc": "Mannheim, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"46c13e687cde": {
+"id": "46c13e687cde",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62073",
+"loc": "Neustadt, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"adb88e269aea": {
+"id": "adb88e269aea",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Bereich Group Operations 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62092",
+"loc": "Eschborn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"0e5464126986": {
+"id": "0e5464126986",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61655",
+"loc": "Darmstadt, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"73d69c7e4f35": {
+"id": "73d69c7e4f35",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61663",
+"loc": "Offenbach, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"72f6b649bace": {
+"id": "72f6b649bace",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61668",
+"loc": "Bad Hersfeld, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "d049cc06f394": {
 "id": "d049cc06f394",
 "firm": "Commerzbank",
@@ -6196,6 +6604,420 @@
 ],
 "start": "",
 "ty": "",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6cf5f7d3491f": {
+"id": "6cf5f7d3491f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Kundenmanagement der comdirect 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61952",
+"loc": "Quickborn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"632ae66eae2f": {
+"id": "632ae66eae2f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Bereich Group Operations 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62093",
+"loc": "Hamburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"cd9ae673901f": {
+"id": "cd9ae673901f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61656",
+"loc": "Bremerhaven, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3367a848eb1f": {
+"id": "3367a848eb1f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61760",
+"loc": "Elmshorn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"773e578508ed": {
+"id": "773e578508ed",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61805",
+"loc": "Hamburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"449bbee8eed8": {
+"id": "449bbee8eed8",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61797",
+"loc": "Quickborn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"1892121f2473": {
+"id": "1892121f2473",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61667",
+"loc": "Verden, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"eccf4d64f1d7": {
+"id": "eccf4d64f1d7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61677",
+"loc": "Göttingen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6f9f0552d52b": {
+"id": "6f9f0552d52b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62007",
+"loc": "Heidelberg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6d387a0eeca7": {
+"id": "6d387a0eeca7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61680",
+"loc": "Hildesheim, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e79a0ea459e7": {
+"id": "e79a0ea459e7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62075",
+"loc": "Saarbrücken, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6e2d9a1bbc38": {
+"id": "6e2d9a1bbc38",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61768",
+"loc": "Norderstedt, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"95ca305b5686": {
+"id": "95ca305b5686",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62072",
+"loc": "Ludwigshafen, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"cb6f873d9a03": {
+"id": "cb6f873d9a03",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61690",
+"loc": "Wunstorf, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6a0801dcadaf": {
+"id": "6a0801dcadaf",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61753",
+"loc": "Neumünster, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"26fccd93a2af": {
+"id": "26fccd93a2af",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61774",
+"loc": "Oldenburg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"802bcebf800f": {
+"id": "802bcebf800f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61776",
+"loc": "Celle, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"2d316b08b92d": {
+"id": "2d316b08b92d",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61751",
+"loc": "Kiel, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
 "deadline": "",
 "posted": "2026-08-01",
 "src": "Commerzbank#0",
@@ -6340,6 +7162,121 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"806023a7ab14": {
+"id": "806023a7ab14",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61714",
+"loc": "Ilmenau, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"136875573e71": {
+"id": "136875573e71",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61713",
+"loc": "Gotha, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"cabfc7aeefa8": {
+"id": "cabfc7aeefa8",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61800",
+"loc": "Nürnberg, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"40c902683c61": {
+"id": "40c902683c61",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61747",
+"loc": "Berlin, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4217b68585ca": {
+"id": "4217b68585ca",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61925",
+"loc": "Braunschweig, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "6d6daf1a15b5": {
 "id": "6d6daf1a15b5",
 "firm": "Commerzbank",
@@ -6409,6 +7346,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"09bc3b1edc58": {
+"id": "09bc3b1edc58",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Bereich Group Operations 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62088",
+"loc": "Berlin, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "ca82d7081d8d": {
 "id": "ca82d7081d8d",
 "firm": "Commerzbank",
@@ -6428,121 +7388,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-07-21",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"2f9b7e39d3d9": {
-"id": "2f9b7e39d3d9",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "SAP Business Expert – SAP Project Systems",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62039",
-"loc": "Praha, Czech Republic",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-20",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"b8a1a1f1e942": {
-"id": "b8a1a1f1e942",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Application Operations Engineer (comdirect Platform) with German",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62045",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-20",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"b6a9fe855fda": {
-"id": "b6a9fe855fda",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Application Operations Engineer with German (Data & Analytics)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62048",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-20",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"ccacb1ca884b": {
-"id": "ccacb1ca884b",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Business Expert (PPA Team)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61743",
-"loc": "Lodz, Poland",
-"countries": [
-"Poland"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-14",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"8b14ea9b64b3": {
-"id": "8b14ea9b64b3",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Security Automation & Integration Engineer",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61596",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-09",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -6640,29 +7485,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"60ff00dce196": {
-"id": "60ff00dce196",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Fondsmanager*in Renewables & Infrastruktur",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61538",
-"loc": "Wiesbaden, Germany",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-06",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "982cf3109ff7": {
 "id": "982cf3109ff7",
 "firm": "Commerzbank",
@@ -6682,29 +7504,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-07-03",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"6d2396d44cd3": {
-"id": "6d2396d44cd3",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "IT Project Manager with German(flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59113",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-06-22",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -6755,98 +7554,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"82797e20f490": {
-"id": "82797e20f490",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Full-stack .Net Developer (flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61333",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-06-12",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"99fc9fe99548": {
-"id": "99fc9fe99548",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Audit Specialist Models & Market Risk",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59941",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-05-30",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"2d5e6ab504bd": {
-"id": "2d5e6ab504bd",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "IT Project Manager (flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=57254",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-05-22",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"b0e8878290f7": {
-"id": "b0e8878290f7",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Governance, Third-Party Risk & Vendor Manager with German",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61111",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-05-21",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "0042a695c9b7": {
 "id": "0042a695c9b7",
 "firm": "Commerzbank",
@@ -6893,30 +7600,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"873ecae3979e": {
-"id": "873ecae3979e",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Data Scientist (flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59730",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-05-19",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "d05fd9e84aa7": {
 "id": "d05fd9e84aa7",
 "firm": "Commerzbank",
@@ -6940,53 +7623,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"ca15e08758c3": {
-"id": "ca15e08758c3",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Senior Cloud Infrastructure Engineer (flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59179",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Trading",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-05-18",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"a9435fe09928": {
-"id": "a9435fe09928",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Specialist Audit-Action Tracking on Quantitative Models",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=60479",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Quant",
-"tags": [
-"Quant"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-05-13",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "5eb6f424db06": {
 "id": "5eb6f424db06",
 "firm": "Commerzbank",
@@ -6998,7 +7634,7 @@
 "Bulgaria"
 ],
 "type": "graduate",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech"
@@ -7007,98 +7643,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-05-06",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"e30406b97bb3": {
-"id": "e30406b97bb3",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "IT Governance, Risk & Compliance (GRC) Manager with German",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=60857",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-04-27",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"7de96495dfa3": {
-"id": "7de96495dfa3",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "(Senior) Java Developer (flexhub)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=60253",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-04-24",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"6bf455e7e5ee": {
-"id": "6bf455e7e5ee",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Mid/Senior Application Operations Engineer (Summit)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59490",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-04-18",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"c25dd21af914": {
-"id": "c25dd21af914",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Mid/Senior Application Operations Engineer (Murex)",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59485",
-"loc": "Sofia, Bulgaria",
-"countries": [
-"Bulgaria"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-04-18",
 "src": "Commerzbank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -7180,7 +7724,7 @@
 "ft": "bank",
 "title": "2026-118227 - 12 Month Internship - EIG Portfolio Management",
 "url": "https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=118227&idOrigine=1533&LCID=2057&offerReference=2026-118227",
-"loc": "United Kingdom",
+"loc": "London",
 "countries": [
 "United Kingdom"
 ],
@@ -7203,7 +7747,7 @@
 "ft": "bank",
 "title": "2026-118179 - Industrial Placement Programme 2027 - Legal Division",
 "url": "https://jobs.ca-cib.com/Pages/Offre/detailoffre.aspx?idOffre=118179&idOrigine=1533&LCID=2057&offerReference=2026-118179",
-"loc": "United Kingdom",
+"loc": "London",
 "countries": [
 "United Kingdom"
 ],
@@ -7418,7 +7962,7 @@
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Macro & research",
 "tags": [
 "Macro & research"
@@ -7441,7 +7985,7 @@
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
@@ -7464,7 +8008,7 @@
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Other"
@@ -7487,7 +8031,7 @@
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Other",
 "tags": [
 "Trading",
@@ -7511,7 +8055,7 @@
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -7534,7 +8078,7 @@
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -7558,9 +8102,9 @@
 "Germany"
 ],
 "type": "internship",
-"fn": "Macro & research",
+"fn": "Other",
 "tags": [
-"Macro & research"
+"Other"
 ],
 "start": "2027",
 "ty": "2027",
@@ -8164,9 +8708,9 @@
 "Germany"
 ],
 "type": "graduate",
-"fn": "Macro & research",
+"fn": "Other",
 "tags": [
-"Macro & research"
+"Other"
 ],
 "start": "2027",
 "ty": "2027",
@@ -8320,9 +8864,9 @@
 "ft": "central bank",
 "title": "Economist Graduate Programme 2027",
 "url": "https://talent.ecb.europa.eu/careers/JobDetail/Economist-Graduate-Programme-2027/15594",
-"loc": "Economist Graduate Programme 2027",
+"loc": "Frankfurt, Germany",
 "countries": [
-"Europe"
+"Germany"
 ],
 "type": "graduate",
 "fn": "Macro & research",
@@ -8331,6 +8875,167 @@
 ],
 "start": "2027",
 "ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e4e5baca50ec": {
+"id": "e4e5baca50ec",
+"firm": "ECB",
+"ft": "central bank",
+"title": "The ECB’s summer research graduate programme in honour of Ivan Jaccard",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/The-ECB-s-summer-research-graduate-programme-in-honour-of-Ivan-Jaccard/15676",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"434364cee793": {
+"id": "434364cee793",
+"firm": "ECB",
+"ft": "central bank",
+"title": "Trainee Czech Translator",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/Trainee-Czech-Translator/15465",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4df252a62747": {
+"id": "4df252a62747",
+"firm": "ECB",
+"ft": "central bank",
+"title": "Traineeship in the Prices and Costs Division",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeship-in-the-Prices-and-Costs-Division/15657",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b38e3f2bfbc1": {
+"id": "b38e3f2bfbc1",
+"firm": "ECB",
+"ft": "central bank",
+"title": "Traineeships in Banking Supervision - Data profile",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Data-profile/15694",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"78d65adc5097": {
+"id": "78d65adc5097",
+"firm": "ECB",
+"ft": "central bank",
+"title": "Traineeships in Banking Supervision - Generalist profile",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Generalist-profile/15693",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"52984054c73a": {
+"id": "52984054c73a",
+"firm": "ECB",
+"ft": "central bank",
+"title": "Traineeships in Banking Supervision - Legal profile",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Legal-profile/15696",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ECB#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6ff077d75c55": {
+"id": "6ff077d75c55",
+"firm": "ECB",
+"ft": "central bank",
+"title": "Traineeships in Banking Supervision - Systems profile",
+"url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Systems-profile/15695",
+"loc": "Frankfurt, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
 "deadline": "",
 "posted": "",
 "src": "ECB#0",
@@ -8954,7 +9659,7 @@
 "United Kingdom"
 ],
 "type": "insight",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech"
@@ -9024,7 +9729,7 @@
 "United Kingdom"
 ],
 "type": "insight",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech"
@@ -9048,7 +9753,7 @@
 "Europe",
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9072,7 +9777,7 @@
 "Europe",
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9885,7 +10590,7 @@
 "Europe",
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "apprenticeship",
 "fn": "Trading",
 "tags": [
 "Trading"
@@ -11207,7 +11912,7 @@
 "Ireland"
 ],
 "type": "graduate",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech"
@@ -11232,7 +11937,7 @@
 "Ireland"
 ],
 "type": "graduate",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech"
@@ -11251,13 +11956,13 @@
 "ft": "prop",
 "title": "Junior Trading Systems Engineer",
 "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8046074",
-"loc": "United Kingdom, Ireland",
+"loc": "London, United Kingdom, Dublin",
 "countries": [
 "United Kingdom",
 "Ireland"
 ],
 "type": "graduate",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech"
@@ -11281,7 +11986,7 @@
 "United Kingdom"
 ],
 "type": "graduate",
-"fn": "Tech",
+"fn": "Macro & research",
 "tags": [
 "Macro & research",
 "Tech"
@@ -11437,31 +12142,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"b6470aeb589e": {
-"id": "b6470aeb589e",
-"firm": "IMC Trading",
-"ft": "prop",
-"title": "Deep Learning Research Intern - 2027 - Sydney",
-"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4956547101",
-"loc": "Amsterdam; Amsterdam, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research",
-"Quant",
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-24",
-"src": "IMC Trading#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "9087a09b5801": {
 "id": "9087a09b5801",
 "firm": "IMC Trading",
@@ -11487,31 +12167,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"6d438993f056": {
-"id": "6d438993f056",
-"firm": "IMC Trading",
-"ft": "prop",
-"title": "Deep Learning Research Intern - Summer 2027 - New York",
-"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101",
-"loc": "Amsterdam; Amsterdam, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research",
-"Quant",
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-07-01",
-"src": "IMC Trading#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "72987595255f": {
 "id": "72987595255f",
 "firm": "IMC Trading",
@@ -11532,30 +12187,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-07-06",
-"src": "IMC Trading#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"09c16632236b": {
-"id": "09c16632236b",
-"firm": "IMC Trading",
-"ft": "prop",
-"title": "Graduate Deep Learning Researcher - New York",
-"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907416101",
-"loc": "London; London, United Kingdom",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Tech"
-],
-"start": "2027",
-"ty": "",
-"deadline": "",
-"posted": "2026-07-01",
 "src": "IMC Trading#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -12078,29 +12709,6 @@
 "Germany"
 ],
 "type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "ING#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"14fd75e30dfb": {
-"id": "14fd75e30dfb",
-"firm": "ING",
-"ft": "bank",
-"title": "Junior Specialist - Process Development w Paymento",
-"url": "https://careers.ing.com/en/job/tychy/junior-specialist-process-development-w-paymento/3121/47405278016",
-"loc": "Tychy, Poland",
-"countries": [
-"Poland"
-],
-"type": "graduate",
 "fn": "Other",
 "tags": [
 "Other"
@@ -12895,29 +13503,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"082cd6e5c169": {
-"id": "082cd6e5c169",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior Relationship Manager in Multinational clients office",
-"url": "https://jobs.intesasanpaolo.com/job/Praha-Junior-Relationship-Manager-in-Multinational-clients-office/1463730033/",
-"loc": "Praha, CZ",
-"countries": [
-"Czechia"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "5826162de5bc": {
 "id": "5826162de5bc",
 "firm": "Intesa Sanpaolo",
@@ -13283,30 +13868,6 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-12-04",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"780aefd2b206": {
-"id": "780aefd2b206",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "Wealth Management – International Private Bank Managed Investments Platform – Product Owner - Senior Associate/Junior VP",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813479",
-"loc": "EDINBURGH, MIDLOTHIAN, United Kingdom; GB",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Macro & research",
-"tags": [
-"Macro & research",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-12-02",
 "src": "J.P. Morgan#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -13846,9 +14407,9 @@
 "United Kingdom"
 ],
 "type": "internship",
-"fn": "Macro & research",
+"fn": "Other",
 "tags": [
-"Macro & research"
+"Other"
 ],
 "start": "2028",
 "ty": "",
@@ -13893,7 +14454,7 @@
 "United Kingdom"
 ],
 "type": "internship",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech",
@@ -13919,7 +14480,7 @@
 "United Kingdom"
 ],
 "type": "graduate",
-"fn": "Trading",
+"fn": "Tech",
 "tags": [
 "Trading",
 "Tech",
@@ -13968,7 +14529,7 @@
 "United Kingdom"
 ],
 "type": "graduate",
-"fn": "Tech",
+"fn": "Quant",
 "tags": [
 "Quant",
 "Tech"
@@ -13987,7 +14548,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship – Milan (Q1) February Start",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2010-2027-Investment-Banking-Off-Cycle-Internship-Milan-Q1-February-Start/en-GB",
-"loc": "ID: | 2010 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14010,7 +14571,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship Programme Paris - Generalist Team (January start)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1821-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Generalist-Team-January-start/en-GB",
-"loc": "ID: | 1821 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14033,7 +14594,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off Cycle Internship Programme Paris – Consumer Team (January start)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1822-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Consumer-Team-January-start/en-GB",
-"loc": "ID: | 1822 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14056,7 +14617,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship - Madrid, Country Coverage Team (February/August start)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1823-2027-Investment-Banking-Off-Cycle-Internship-Madrid-Country-Coverage-Team-February-August-start/en-GB",
-"loc": "ID: | 1823 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14079,7 +14640,7 @@
 "ft": "bank",
 "title": "2027 Private Credit Investment Analyst Programme - London",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1949-2027-Private-Credit-Investment-Analyst-Programme-London/en-GB",
-"loc": "ID: | 1949 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14102,7 +14663,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off Cycle Internship Programme Paris – Consumer Team (July start)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2019-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Consumer-Team-July-start/en-GB",
-"loc": "ID: | 2019 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14125,7 +14686,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off Cycle Internship Programme - VARIOUS Groups London (Feb Start Date)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1799-2027-Investment-Banking-Off-Cycle-Internship-Programme-VARIOUS-Groups-London-Feb-Start-Date/en-GB",
-"loc": "ID: | 1799 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14148,7 +14709,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off Cycle Internship Programme - London - Greek Country Coverage Team",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2023-2027-Investment-Banking-Off-Cycle-Internship-Programme-London-Greek-Country-Coverage-Team/en-GB",
-"loc": "ID: | 2023 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14171,7 +14732,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship – Zurich (Q1)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1952-2027-Investment-Banking-Off-Cycle-Internship-Zurich-Q1/en-GB",
-"loc": "ID: | 1952 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14194,7 +14755,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off Cycle Internship Programme London - Energy (March start)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2055-2027-Investment-Banking-Off-Cycle-Internship-Programme-London-Energy-March-start/en-GB",
-"loc": "ID: | 2055 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14217,7 +14778,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship – Zurich (Q4)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2017-2027-Investment-Banking-Off-Cycle-Internship-Zurich-Q4/en-GB",
-"loc": "ID: | 2017 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14240,7 +14801,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship Programme Paris - Generalist Team (July start)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2020-2027-Investment-Banking-Off-Cycle-Internship-Programme-Paris-Generalist-Team-July-start/en-GB",
-"loc": "ID: | 2020 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14263,7 +14824,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship – Zurich (Q2)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2015-2027-Investment-Banking-Off-Cycle-Internship-Zurich-Q2/en-GB",
-"loc": "ID: | 2015 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14286,7 +14847,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship – Zurich (Q3)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2016-2027-Investment-Banking-Off-Cycle-Internship-Zurich-Q3/en-GB",
-"loc": "ID: | 2016 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14309,7 +14870,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off Cycle Internship Programme - Saudi Arabia, MENA (January - June)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2013-2027-Investment-Banking-Off-Cycle-Internship-Programme-Saudi-Arabia-MENA-January-June/en-GB",
-"loc": "ID: | 2013 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14332,7 +14893,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship - Global Agriculture Team, Amsterdam (January - April)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1958-2027-Investment-Banking-Off-Cycle-Internship-Global-Agriculture-Team-Amsterdam-January-April/en-GB",
-"loc": "ID: | 1958 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14355,7 +14916,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Off-Cycle Internship - Stockholm (Q1)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1769-2027-Investment-Banking-Off-Cycle-Internship-Stockholm-Q1/en-GB",
-"loc": "ID: | 1769 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14378,7 +14939,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Internship – Frankfurt, M&A (Q4)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q4/en-GB",
-"loc": "ID: | 1832 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14401,7 +14962,7 @@
 "ft": "bank",
 "title": "2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB",
-"loc": "ID: | 1833 | ",
+"loc": "Europe",
 "countries": [
 "Europe"
 ],
@@ -14684,6 +15245,98 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"eadac823478a": {
+"id": "eadac823478a",
+"firm": "Man Group",
+"ft": "hedge fund",
+"title": "Junior Analyst, Front Office Operations",
+"url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5012824101",
+"loc": "Sofia",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Quant"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-22",
+"src": "Man Group#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"65f0d771c30e": {
+"id": "65f0d771c30e",
+"firm": "Man Group",
+"ft": "hedge fund",
+"title": "Technology Graduate Programme – Software Engineer (C#/.Net)",
+"url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978867101",
+"loc": "Sofia",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-05",
+"src": "Man Group#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3618de37d9fe": {
+"id": "3618de37d9fe",
+"firm": "Man Group",
+"ft": "hedge fund",
+"title": "Technology Graduate Programme – Software Engineer (Python)",
+"url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978868101",
+"loc": "Sofia",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-05",
+"src": "Man Group#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4acd198956e8": {
+"id": "4acd198956e8",
+"firm": "Man Group",
+"ft": "hedge fund",
+"title": "Technology Summer Internship",
+"url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978895101",
+"loc": "Sofia",
+"countries": [
+"Bulgaria"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-23",
+"src": "Man Group#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
 "eff54149ee1b": {
 "id": "eff54149ee1b",
 "firm": "Maven Securities",
@@ -14759,7 +15412,7 @@
 "ft": "bank",
 "title": "2027 - Portfolio Risk and Risk Governance Internship - 6 Months -Paris",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1581-2027-Portfolio-Risk-and-Risk-Governance-Internship-6-Months-Paris/en-GB",
-"loc": " | Paris | 24 Dec 2026",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -14782,7 +15435,7 @@
 "ft": "bank",
 "title": "2027 - Global Markets - NAIM FSOPS - 6 Month Off Cycle Internship – Paris",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1580-2027-Global-Markets-NAIM-FSOPS-6-Month-Off-Cycle-Internship-Paris/en-GB",
-"loc": " | Paris | 24 Dec 2026",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -14805,7 +15458,7 @@
 "ft": "bank",
 "title": "2027 - Discover Nomura Programme - Insight Programme",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB",
-"loc": " | London | 10 Jan 2027",
+"loc": "London",
 "countries": [
 "United Kingdom"
 ],
@@ -14828,7 +15481,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Paris (January start)",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1429-2027-Investment-Banking-Off-Cycle-Internship-Paris-January-start/en-GB",
-"loc": " | Paris | 22 Jan 2027",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -14851,7 +15504,7 @@
 "ft": "bank",
 "title": "2027 - Working Student Internal Audit - Frankfurt",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1583-2027-Working-Student-Internal-Audit-Frankfurt/en-GB",
-"loc": " | Frankfurt | 29 Jan 2027",
+"loc": "Frankfurt",
 "countries": [
 "Germany"
 ],
@@ -14874,7 +15527,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Frankfurt (January Q1 or April Q2 start)",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1432-2027-Investment-Banking-Off-Cycle-Internship-Frankfurt-January-Q1-or-April-Q2-start/en-GB",
-"loc": " | Frankfurt | 6 Feb 2027",
+"loc": "Frankfurt",
 "countries": [
 "Germany"
 ],
@@ -14897,7 +15550,7 @@
 "ft": "bank",
 "title": "2027 - Nomura Greentech - Investment Banking Off-Cycle Internship - Zurich",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1431-2027-Nomura-Greentech-Investment-Banking-Off-Cycle-Internship-Zurich/en-GB",
-"loc": " | Zurich | 28 Feb 2027",
+"loc": "Zurich",
 "countries": [
 "Switzerland"
 ],
@@ -14920,7 +15573,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Milan",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1428-2027-Investment-Banking-Off-Cycle-Internship-Milan/en-GB",
-"loc": " | Milan | 28 Feb 2027",
+"loc": "Milan",
 "countries": [
 "Italy"
 ],
@@ -14943,7 +15596,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Madrid (July start)",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1433-2027-Investment-Banking-Off-Cycle-Internship-Madrid-July-start/en-GB",
-"loc": " | Madrid | 28 Feb 2027",
+"loc": "Madrid",
 "countries": [
 "Spain"
 ],
@@ -14966,7 +15619,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Madrid FIG Team",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1435-2027-Investment-Banking-Off-Cycle-Internship-Madrid-FIG-Team/en-GB",
-"loc": " | Madrid | 28 Feb 2027",
+"loc": "Madrid",
 "countries": [
 "Spain"
 ],
@@ -14989,7 +15642,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Milan Technology",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1505-2027-Investment-Banking-Off-Cycle-Internship-Milan-Technology/en-GB",
-"loc": " | Milan | 1 Apr 2027",
+"loc": "Milan",
 "countries": [
 "Italy"
 ],
@@ -15013,7 +15666,7 @@
 "ft": "bank",
 "title": "2027 - Investment Banking Off Cycle Internship – Paris (July start)",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1430-2027-Investment-Banking-Off-Cycle-Internship-Paris-July-start/en-GB",
-"loc": " | Paris | 1 May 2027",
+"loc": "Paris",
 "countries": [
 "France"
 ],
@@ -15382,29 +16035,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"4acaeae223c5": {
-"id": "4acaeae223c5",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Project Manager (Junior) - S&T - Assistant Vice President",
-"url": "https://careersemea.smbcgroup.com/job/London-Project-Manager-%28Junior%29-S&T-Assistant-Vice-President-LND-EC2M-2AT/1456553733/",
-"loc": "London, LND, GB, EC2M 2AT",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "17dc399356bd": {
 "id": "17dc399356bd",
 "firm": "SMBC",
@@ -15671,29 +16301,6 @@
 "France"
 ],
 "type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"f29e5d2f42b3": {
-"id": "f29e5d2f42b3",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Junior Relationship Manager - Coverage Assistant Vice President",
-"url": "https://careersemea.smbcgroup.com/job/Frankfurt-Junior-Relationship-Manager-Coverage-Assistant-Vice-President-60311/1438985233/",
-"loc": "Frankfurt, DE, 60311",
-"countries": [
-"Germany"
-],
-"type": "graduate",
 "fn": "Other",
 "tags": [
 "Other"
@@ -16081,54 +16688,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"f5b45ff58ea4": {
-"id": "f5b45ff58ea4",
-"firm": "Squarepoint Capital",
-"ft": "prop",
-"title": "Intern Software Developer - Montreal - 2027",
-"url": "https://www.squarepoint-capital.com/open-opportunities?id=7905463&gh_jid=7905463",
-"loc": "London; London, United Kingdom; Warsaw",
-"countries": [
-"United Kingdom",
-"Poland"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-05-07",
-"src": "Squarepoint Capital#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"f9601b56b46d": {
-"id": "f9601b56b46d",
-"firm": "Squarepoint Capital",
-"ft": "prop",
-"title": "Intern Software Developer - Singapore - 2027",
-"url": "https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998",
-"loc": "London; London, United Kingdom; Warsaw",
-"countries": [
-"United Kingdom",
-"Poland"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2024-08-28",
-"src": "Squarepoint Capital#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "155608b195a4": {
 "id": "155608b195a4",
 "firm": "Squarepoint Capital",
@@ -16226,30 +16785,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
-"5f1aabb4b21c": {
-"id": "5f1aabb4b21c",
-"firm": "Squarepoint Capital",
-"ft": "prop",
-"title": "Junior Platform Specialist",
-"url": "https://www.squarepoint-capital.com/open-opportunities?id=6099903&gh_jid=6099903",
-"loc": "Montreal, London, Singapore, Warsaw, Houston; London; London, United Kingdom",
-"countries": [
-"United Kingdom",
-"Poland"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2024-08-08",
-"src": "Squarepoint Capital#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
 "71a3bf7e7fc9": {
 "id": "71a3bf7e7fc9",
 "firm": "Squarepoint Capital",
@@ -16322,30 +16857,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2024-07-11",
-"src": "Squarepoint Capital#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-12"
-},
-"ac4089e1fbdc": {
-"id": "ac4089e1fbdc",
-"firm": "Squarepoint Capital",
-"ft": "prop",
-"title": "Junior Risk Manager",
-"url": "https://www.squarepoint-capital.com/open-opportunities?id=7013910&gh_jid=7013910",
-"loc": "Paris, London; London; London, United Kingdom",
-"countries": [
-"United Kingdom",
-"France"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2025-06-30",
 "src": "Squarepoint Capital#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
@@ -16537,6 +17048,2136 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-12"
 },
+"6f050ce747bf": {
+"id": "6f050ce747bf",
+"firm": "Capula",
+"ft": "hedge fund",
+"title": "Quantitative Strategist (PhD)",
+"url": "https://apply.workable.com/j/9582487D5F",
+"loc": "London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2024-02-19",
+"src": "Capula#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"125f633b3677": {
+"id": "125f633b3677",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Test Manager (flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63384",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-11",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"b7590436f16b": {
+"id": "b7590436f16b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Business Management Specialist – Governance & Regulatory Coordination",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63365",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-10",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"def933378391": {
+"id": "def933378391",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Technischer (Senior) Business Expert Gehaltsabrechnung – SAP HCM / EC Pay",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63369",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-10",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"444f8a1ac4a2": {
+"id": "444f8a1ac4a2",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Risk Manager",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63360",
+"loc": "Luxemburg, Luxembourg",
+"countries": [
+"Luxembourg"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-09",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"7e4d885cab76": {
+"id": "7e4d885cab76",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Network Engineer - Cloud Connectivity",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63329",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"857f8c6cb4b8": {
+"id": "857f8c6cb4b8",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Application Operations Specialist – Ivalua (Junior to Medior)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63337",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"ed3c4ee2d488": {
+"id": "ed3c4ee2d488",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Technical Business Analyst (Cards, New payments & Transactions)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63292",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-02",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"8a9930704396": {
+"id": "8a9930704396",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Unternehmerkundenbetreuer*in für Heilberufe",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63253",
+"loc": "Göttingen, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"4c7ab3c23f2e": {
+"id": "4c7ab3c23f2e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Java Full stack developer COPS Cluster (Medior / Senior)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63277",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"590aeef68e42": {
+"id": "590aeef68e42",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Unternehmerkundenbetreuer*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63250",
+"loc": "Singen, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"7f71b59ebaac": {
+"id": "7f71b59ebaac",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Unternehmerkundenbetreuer*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63257",
+"loc": "Friedrichshafen, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"92931590e0d6": {
+"id": "92931590e0d6",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Unternehmerkundenbetreuer*in für Heilberufe",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63244",
+"loc": "Braunschweig, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"6ade3fe6138c": {
+"id": "6ade3fe6138c",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior DevOps Engineer (MFT)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63265",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"8d680625e9d6": {
+"id": "8d680625e9d6",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Spezialist*in Sales Management",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63242",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"158159f852cb": {
+"id": "158159f852cb",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Junior) Business Process & Digitalization Manager",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63172",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"62400e6ffb21": {
+"id": "62400e6ffb21",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Governance, Compliance & AFC Officer",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63246",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"575ed1401eee": {
+"id": "575ed1401eee",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Executive Private Bankingberater*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63222",
+"loc": "Koblenz, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-25",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"47360d2301fc": {
+"id": "47360d2301fc",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Markets Compliance Officer Commerzbank AG Benelux branch in Amsterdam",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63230",
+"loc": "Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-25",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"c34f300c2bc6": {
+"id": "c34f300c2bc6",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Unternehmerkundenbetreuer*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63210",
+"loc": "Reutlingen, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-24",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"6f9c8dd7c746": {
+"id": "6f9c8dd7c746",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Technical Business Expert – ServiceNow HRSD / Employee Solutions",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63173",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-19",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"74a7946a3025": {
+"id": "74a7946a3025",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Audit Specialist Finance, Accounting & Tax",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63128",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-13",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"677071d02b45": {
+"id": "677071d02b45",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior ServiceNow Event Management Specialist / Administrator",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63111",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-12",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"89df0d128b6d": {
+"id": "89df0d128b6d",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Mid/ Senior ServiceNow Administrator",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63096",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-12",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"0341b4086e83": {
+"id": "0341b4086e83",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Database Administrator / Sybase ASE-IQ",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63108",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-12",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"0391b1bbfab9": {
+"id": "0391b1bbfab9",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Junior) Sales Manager*in – Vertriebsmanagement & Marketingmaßnahmen",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63018",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-11-10",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"a63a2d0c9b96": {
+"id": "a63a2d0c9b96",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Business Analyst – Liquidity Risk Infrastructure",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62985",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"e4342e1a6884": {
+"id": "e4342e1a6884",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Network Automation Engineer",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62983",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"582b26bfc386": {
+"id": "582b26bfc386",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Spezialist*in Accounting and Reporting",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62901",
+"loc": "Düsseldorf, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-29",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"6a59bf8beb1f": {
+"id": "6a59bf8beb1f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Spezialist*in Accounting and Reporting",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62899",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-29",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"22ce8b576fc8": {
+"id": "22ce8b576fc8",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Portfolio Manager*in Real Estate - hausInvest",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59968",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-22",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"570313e9199b": {
+"id": "570313e9199b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Business Support Specialist – Local Reporting team",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62912",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-22",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"0943036db514": {
+"id": "0943036db514",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Fondsmanager*in Renewables & Infrastruktur",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62845",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-21",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"246bf59da075": {
+"id": "246bf59da075",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Business Expert for Dynamics CRM into Provider",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62894",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-21",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"af3d2220a17a": {
+"id": "af3d2220a17a",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Project Manager*in Board Management",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62893",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-21",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"cae601ade177": {
+"id": "cae601ade177",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior MS-SQL Database Administrator",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62874",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-20",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"418f2d48c264": {
+"id": "418f2d48c264",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Oracle Database Administrator",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62868",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-19",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"b6acb78a21d1": {
+"id": "b6acb78a21d1",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Fondsmanager*in Renewables & Infrastruktur",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62848",
+"loc": "Luxemburg, Luxembourg",
+"countries": [
+"Luxembourg"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-15",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"cfa9c8876efb": {
+"id": "cfa9c8876efb",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) SAP HCM / EC Pay Developer für Gehaltsabrechnung",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62354",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-08",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"59e5a9446fc2": {
+"id": "59e5a9446fc2",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Specialist ICT Resilience & Continuity Management",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62775",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-08",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"d229c295779f": {
+"id": "d229c295779f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) ICT Strategy Specialist – Threat Intelligence & Landscape",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62740",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"8ef1dfe753dc": {
+"id": "8ef1dfe753dc",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) ICT Strategy– ICT Portfolio & Capabilities",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62738",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"93533660d1bb": {
+"id": "93533660d1bb",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) AI ICT Risk, Threat Modelling and Technology Research Specialist",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62745",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"5e9592edf90b": {
+"id": "5e9592edf90b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Quantum Computing & Post-Quantum Cryptography Specialist",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62748",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"0e98650ce79a": {
+"id": "0e98650ce79a",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Technical Product Manager (Cryptographic Inventory)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62717",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-10-05",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"d8e39e6d96f0": {
+"id": "d8e39e6d96f0",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Java Developer with Cloud experience (Digital Channels)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62583",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-24",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"fb85c4cab73c": {
+"id": "fb85c4cab73c",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Mid/Senior AI/ML Platform Engineer (Digital Channels)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62594",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-24",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"ce6cf1ac70fc": {
+"id": "ce6cf1ac70fc",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Mid/Senior Azure Platform Engineer (Digital Channels)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62597",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-24",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"3a8bf9bd6c21": {
+"id": "3a8bf9bd6c21",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Mid/Senior GCP Platform Engineer (Digital Channels)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62587",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-24",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"5daf7f351a27": {
+"id": "5daf7f351a27",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Chapter Lead (Tech Base & Services)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62542",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-18",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"9f172ff4b555": {
+"id": "9f172ff4b555",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Bank Account Manager*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62467",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-08",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"c32f23ff241b": {
+"id": "c32f23ff241b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Projektleiter*in Redevelopment und Immobilien-Projektentwicklung",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62461",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-07",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"ced44cfe174e": {
+"id": "ced44cfe174e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Business Expert Sourcing Systems",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62447",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-04",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"df73af5ddad6": {
+"id": "df73af5ddad6",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Tax Manager*in – Real Estate & Energy Transition",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=55306",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-31",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"fcffbbc32e3a": {
+"id": "fcffbbc32e3a",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Information Risk and Security Manager*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62357",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"57a4f3f08be4": {
+"id": "57a4f3f08be4",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Information Risk and Security Manager*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62356",
+"loc": "Düsseldorf, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"82856795b9d9": {
+"id": "82856795b9d9",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Junior/Senior) Beteiligungsmanager*in",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62323",
+"loc": "Luxemburg, Luxembourg",
+"countries": [
+"Luxembourg"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-25",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"7f7a7d863864": {
+"id": "7f7a7d863864",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "AI Model Governance and Validation Specialist",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62328",
+"loc": "Lodz, Poland",
+"countries": [
+"Poland"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-25",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"2f9b7e39d3d9": {
+"id": "2f9b7e39d3d9",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "SAP Business Expert – SAP Project Systems",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62039",
+"loc": "Praha, Czech Republic",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-20",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"b8a1a1f1e942": {
+"id": "b8a1a1f1e942",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Application Operations Engineer (comdirect Platform) with German",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62045",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-20",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"b6a9fe855fda": {
+"id": "b6a9fe855fda",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Application Operations Engineer with German (Data & Analytics)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=62048",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-20",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"ccacb1ca884b": {
+"id": "ccacb1ca884b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Business Expert (PPA Team)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61743",
+"loc": "Lodz, Poland",
+"countries": [
+"Poland"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-14",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"8b14ea9b64b3": {
+"id": "8b14ea9b64b3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Security Automation & Integration Engineer",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61596",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-09",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"60ff00dce196": {
+"id": "60ff00dce196",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Fondsmanager*in Renewables & Infrastruktur",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61538",
+"loc": "Wiesbaden, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-06",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"6d2396d44cd3": {
+"id": "6d2396d44cd3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "IT Project Manager with German(flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59113",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-06-22",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"82797e20f490": {
+"id": "82797e20f490",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Full-stack .Net Developer (flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61333",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-06-12",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"99fc9fe99548": {
+"id": "99fc9fe99548",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Audit Specialist Models & Market Risk",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59941",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-05-30",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"2d5e6ab504bd": {
+"id": "2d5e6ab504bd",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "IT Project Manager (flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=57254",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-05-22",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"b0e8878290f7": {
+"id": "b0e8878290f7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Governance, Third-Party Risk & Vendor Manager with German",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61111",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-05-21",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"873ecae3979e": {
+"id": "873ecae3979e",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Data Scientist (flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59730",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-05-19",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"ca15e08758c3": {
+"id": "ca15e08758c3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Senior Cloud Infrastructure Engineer (flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59179",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-05-18",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"a9435fe09928": {
+"id": "a9435fe09928",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Specialist Audit-Action Tracking on Quantitative Models",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=60479",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-05-13",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"e30406b97bb3": {
+"id": "e30406b97bb3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "IT Governance, Risk & Compliance (GRC) Manager with German",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=60857",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-27",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"7de96495dfa3": {
+"id": "7de96495dfa3",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "(Senior) Java Developer (flexhub)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=60253",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-24",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"6bf455e7e5ee": {
+"id": "6bf455e7e5ee",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Mid/Senior Application Operations Engineer (Summit)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59490",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-18",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"c25dd21af914": {
+"id": "c25dd21af914",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Mid/Senior Application Operations Engineer (Murex)",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=59485",
+"loc": "Sofia, Bulgaria",
+"countries": [
+"Bulgaria"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-18",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"b6470aeb589e": {
+"id": "b6470aeb589e",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Deep Learning Research Intern - 2027 - Sydney",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4956547101",
+"loc": "Amsterdam; Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research",
+"Quant",
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-24",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"6d438993f056": {
+"id": "6d438993f056",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Deep Learning Research Intern - Summer 2027 - New York",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101",
+"loc": "Amsterdam; Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research",
+"Quant",
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-07-01",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"09c16632236b": {
+"id": "09c16632236b",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Graduate Deep Learning Researcher - New York",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907416101",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "2027",
+"ty": "",
+"deadline": "",
+"posted": "2026-07-01",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"14fd75e30dfb": {
+"id": "14fd75e30dfb",
+"firm": "ING",
+"ft": "bank",
+"title": "Junior Specialist - Process Development w Paymento",
+"url": "https://careers.ing.com/en/job/tychy/junior-specialist-process-development-w-paymento/3121/47405278016",
+"loc": "Tychy, Poland",
+"countries": [
+"Poland"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ING#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"082cd6e5c169": {
+"id": "082cd6e5c169",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Junior Relationship Manager in Multinational clients office",
+"url": "https://jobs.intesasanpaolo.com/job/Praha-Junior-Relationship-Manager-in-Multinational-clients-office/1463730033/",
+"loc": "Praha, CZ",
+"countries": [
+"Czechia"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"780aefd2b206": {
+"id": "780aefd2b206",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "Wealth Management – International Private Bank Managed Investments Platform – Product Owner - Senior Associate/Junior VP",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813479",
+"loc": "EDINBURGH, MIDLOTHIAN, United Kingdom; GB",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-02",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"4acaeae223c5": {
+"id": "4acaeae223c5",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Project Manager (Junior) - S&T - Assistant Vice President",
+"url": "https://careersemea.smbcgroup.com/job/London-Project-Manager-%28Junior%29-S&T-Assistant-Vice-President-LND-EC2M-2AT/1456553733/",
+"loc": "London, LND, GB, EC2M 2AT",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"f29e5d2f42b3": {
+"id": "f29e5d2f42b3",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Junior Relationship Manager - Coverage Assistant Vice President",
+"url": "https://careersemea.smbcgroup.com/job/Frankfurt-Junior-Relationship-Manager-Coverage-Assistant-Vice-President-60311/1438985233/",
+"loc": "Frankfurt, DE, 60311",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"f5b45ff58ea4": {
+"id": "f5b45ff58ea4",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Software Developer - Montreal - 2027",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7905463&gh_jid=7905463",
+"loc": "London; London, United Kingdom; Warsaw",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-05-07",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"f9601b56b46d": {
+"id": "f9601b56b46d",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Software Developer - Singapore - 2027",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998",
+"loc": "London; London, United Kingdom; Warsaw",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2024-08-28",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"5f1aabb4b21c": {
+"id": "5f1aabb4b21c",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Platform Specialist",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6099903&gh_jid=6099903",
+"loc": "Montreal, London, Singapore, Warsaw, Houston; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2024-08-08",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
+"ac4089e1fbdc": {
+"id": "ac4089e1fbdc",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Risk Manager",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7013910&gh_jid=7013910",
+"loc": "Paris, London; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2025-06-30",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12",
+"closed": "2026-12-12"
+},
 "2c1d1967084f": {
 "id": "2c1d1967084f",
 "firm": "Hudson River Trading",
@@ -16662,17 +19303,11 @@
 "changed": "2026-12-12",
 "status_since": "2026-12-12"
 },
-"https://www.winton.com/careers": {
-"hash": "458cf7f1c1c5",
+"https://www.algebris.com/careers/": {
+"hash": "8199d800f494",
 "status": "unknown",
 "changed": "2026-12-12",
 "status_since": "2026-12-12"
-},
-"https://www.algebris.com/careers/": {
-"hash": null,
-"status": null,
-"changed": null,
-"status_since": null
 },
 "https://www.lloydsbankinggrouptalent.com/our-opportunities/graduates/": {
 "hash": "f59339a7922e",
