@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graduate roles tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--band:#0b1f4b;--bg:light-dark(#eef1f7,#070f26);--panel:light-dark(#fff,#0e1a3a);--ink:light-dark(#0b1530,#e8ecf6);--mute:light-dark(#5a6684,#9aa6c4);--line:light-dark(#dde2ee,#1f2d55);--acc:#e0115f;--acc2:light-dark(#fde7f0,#3a0d24);--chip:light-dark(#eef1f8,#16244a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.band{background:var(--band);color:#fff;padding:34px 0 30px}
+.band .meta{color:#aebbe0;font-size:14px;margin-bottom:12px}
+.band h1{font-size:clamp(32px,5.4vw,52px);font-weight:800;max-width:15ch}
+.band p.lede{color:#d5dcf0;max-width:62ch;margin:14px 0 0;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.stat{background:rgba(255,255,255,.07);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:800 clamp(30px,4.4vw,44px)/1 "Red Hat Display",sans-serif}
+.stat span{color:#c4cde6;font-size:14px}
+.stat.hot b{color:#ff4f8f}
+</style>
+<header class="band">
+  <div class="wrap">
+    <div class="meta" id="meta">Loading the latest scrape…</div>
+    <h1>Graduate programmes in Europe, 2027 start</h1>
+    <p class="lede">Trading, quant and macro roles at prop shops, hedge funds, banks and asset managers, scraped from their own careers systems twice a day.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<style>
+.filters{background:var(--panel);border-bottom:1px solid var(--line);padding:14px 0;position:relative;z-index:5}
+@media(min-width:900px){.filters{position:sticky;top:0}}
+.frow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.frow+.frow{margin-top:10px}
+#q{flex:1 1 260px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{min-height:44px;padding:0 14px;border:0;background:transparent;cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--band);color:#fff}
+.chip{min-height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.chip.new[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);max-width:100%}
+.flabel{font-size:13px;color:var(--mute);margin-right:2px}
+</style>
+<section class="filters" aria-label="Filters">
+  <div class="wrap">
+    <div class="frow">
+      <input id="q" type="search" placeholder="Search firm, role, city…" aria-label="Search">
+      <div class="seg" role="group" aria-label="Programme type" id="type">
+        <button data-v="graduate" aria-pressed="true">Graduate</button>
+        <button data-v="internship" aria-pressed="false">Internship</button>
+        <button data-v="all" aria-pressed="false">All</button>
+      </div>
+    </div>
+    <div class="frow" id="fns"></div>
+    <div class="frow">
+      <select id="ft" aria-label="Firm type"><option value="">All firm types</option></select>
+      <select id="country" aria-label="Country"><option value="">All countries</option></select>
+      <select id="start" aria-label="Start year">
+        <option value="focus">2027 start or rolling</option>
+        <option value="2027">2027 only</option>
+        <option value="2028">2028</option>
+        <option value="">Any start</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="new">Newest first</option>
+        <option value="deadline">Deadline soonest</option>
+        <option value="firm">Firm A–Z</option>
+      </select>
+      <button class="chip new" id="newonly" aria-pressed="false">New this week</button>
+      <button class="chip" id="savedonly" aria-pressed="false">Saved</button>
+    </div>
+  </div>
+</section>
+
+<style>
+main{padding:22px 0 10px}
+.count{color:var(--mute);margin:0 0 12px;font-size:15px}
+.list{display:grid;gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}
+.card.isnew{border-left:4px solid var(--acc)}
+.firm{font-weight:600;font-size:14px;color:var(--mute)}
+.firm em{font-style:normal;font-weight:500}
+.title{font:700 18px/1.25 "Red Hat Display",sans-serif;text-decoration:none}
+.title:hover{text-decoration:underline}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;font-size:13px}
+.facts span{background:var(--chip);border-radius:6px;padding:2px 8px}
+.facts .dl{background:var(--acc2);color:var(--acc);font-weight:600}
+.side{grid-row:1/span 3;grid-column:2;display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}
+.badge{background:var(--acc);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}
+.seen{font-size:13px;color:var(--mute)}
+.save{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.save[data-s=saved]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.save[data-s=applied]{background:var(--band);color:#fff;border-color:var(--band)}
+.stale{color:var(--mute);font-size:12px}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:24px;color:var(--mute)}
+@media(max-width:560px){.card{grid-template-columns:minmax(0,1fr)}.side{grid-row:auto;grid-column:1;flex-direction:row;align-items:center;justify-content:space-between;text-align:left;margin-top:8px}}
+</style>
+<main class="wrap">
+  <p class="count" id="count"></p>
+  <div class="list" id="list"></div>
+</main>
+
+<style>
+.sec{padding:26px 0 8px}
+.sec h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+.sec p.sub{color:var(--mute);margin:0 0 14px;max-width:70ch}
+.watch{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.wcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.wcard h3{font-size:17px;margin:6px 0 4px}
+.st{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;text-transform:capitalize}
+.st.open{background:var(--acc);color:#fff}.st.closed{background:var(--chip);color:var(--mute)}
+.st.soon{background:#ffd34d;color:#3a2a00}.st.unknown{background:var(--chip)}
+.wcard q{display:block;color:var(--mute);font-size:14px;margin-top:6px;quotes:none}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:10px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td.bad{color:var(--acc);font-weight:600}
+footer{color:var(--mute);font-size:14px;padding:26px 0 40px}
+</style>
+<section class="sec wrap" id="watch-sec">
+  <h2>Programme pages to watch</h2>
+  <p class="sub">Schemes that don't post to a job feed until they open. Status is read from the page wording each run; "changed" is the last day the page text moved.</p>
+  <div class="watch" id="watch"></div>
+</section>
+
+<section class="sec wrap">
+  <details id="closed-box"><summary id="closed-sum">Recently closed</summary><div class="scroll" id="closed"></div></details>
+  <details><summary id="src-sum">Sources</summary><div class="scroll" id="sources"></div></details>
+  <details><summary>Firms covered</summary><div id="firms" style="margin-top:10px;font-size:14px;color:var(--mute)"></div></details>
+</section>
+
+<footer class="wrap">
+  Data: each firm's public careers backend (Greenhouse, Workday, Oracle, Eightfold, custom feeds…), filtered to Europe and early-careers roles.
+  "Saved" and "Applied" marks are stored only in this browser. <a href="roles.csv">Download CSV</a>.
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt = d => { if (!d) return ''; const [y,m,dd] = d.split('-').map(Number); return `${dd} ${MON[m-1]}${y !== new Date().getFullYear() ? ' ' + y : ''}`; };
+const FNS = ['Trading','Quant','Macro & research','Tech','Other'];
+const FT = {'prop':'Prop trading','hedge fund':'Hedge fund','bank':'Bank','asset manager':'Asset manager','central bank':'Central bank / IFI'};
+const st = {type:'graduate', fns:new Set(FNS.slice(0,3)), ft:'', country:'', start:'focus', sort:'new', q:'', newOnly:false, saved:false};
+let D = null, marks = {};
+try { marks = JSON.parse(localStorage.getItem('gt-marks') || '{}'); Object.assign(st, JSON.parse(localStorage.getItem('gt-filters') || '{}'), {fns:new Set(JSON.parse(localStorage.getItem('gt-fns') || 'null') || FNS.slice(0,3))}); } catch (e) {}
+const persist = () => { try { localStorage.setItem('gt-marks', JSON.stringify(marks)); const {fns, ...rest} = st; localStorage.setItem('gt-filters', JSON.stringify(rest)); localStorage.setItem('gt-fns', JSON.stringify([...fns])); } catch (e) {} };
+
+$('#fns').innerHTML = '<span class="flabel">Function</span>' + FNS.map(f => `<button class="chip" data-f="${esc(f)}" aria-pressed="false">${esc(f)}</button>`).join('');
+
+function weekAgo() { const g = D ? new Date(D.generated) : new Date(); g.setDate(g.getDate() - 7); return g.toISOString().slice(0,10); }
+
+function rows() {
+  const wk = weekAgo(), q = st.q.trim().toLowerCase();
+  let r = D.jobs.filter(j =>
+    (st.type === 'all' || j.type === st.type) &&
+    st.fns.has(j.fn) &&
+    (!st.ft || j.ft === st.ft) &&
+    (!st.country || (j.countries || []).includes(st.country)) &&
+    (st.start === '' || (st.start === 'focus' ? (j.start === '2027' || !j.start) : j.start === st.start)) &&
+    (!st.newOnly || j.first_seen >= wk) &&
+    (!st.saved || marks[j.id]) &&
+    (!q || `${j.firm} ${j.title} ${j.loc} ${(j.countries||[]).join(' ')}`.toLowerCase().includes(q)));
+  const dl = j => /^\d{4}/.test(j.deadline) ? j.deadline : '9999';
+  if (st.sort === 'firm') r.sort((a,b) => a.firm.localeCompare(b.firm) || a.title.localeCompare(b.title));
+  else if (st.sort === 'deadline') r.sort((a,b) => dl(a).localeCompare(dl(b)) || b.first_seen.localeCompare(a.first_seen));
+  else r.sort((a,b) => b.first_seen.localeCompare(a.first_seen) || a.firm.localeCompare(b.firm));
+  return r;
+}
+
+const LBL = {none:'Save', saved:'Saved', applied:'Applied'};
+function card(j, wk) {
+  const isNew = j.first_seen >= wk, m = marks[j.id] || 'none';
+  const facts = [j.loc, j.type === 'graduate' ? 'Graduate' : j.type === 'internship' ? 'Internship' : 'Insight', j.fn,
+                 j.start ? `${j.start} start` : 'Start not stated'].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('');
+  const dl = j.deadline ? (j.deadline === 'rolling' ? '<span class="dl">Rolling</span>' : `<span class="dl">Closes ${esc(fmt(j.deadline))}</span>`) : '';
+  return `<article class="card${isNew ? ' isnew' : ''}">
+    <div class="firm">${esc(j.firm)} · <em>${esc(FT[j.ft] || j.ft)}</em></div>
+    <div class="side">${isNew ? '<span class="badge">New</span>' : ''}<span class="seen">Seen ${esc(fmt(j.first_seen))}</span>
+      <button class="save" data-id="${esc(j.id)}" data-s="${m}">${LBL[m]}</button></div>
+    <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+    <div class="facts">${facts}${dl}${j.stale ? '<span class="stale">source down today, last seen ' + esc(fmt(j.last_seen)) + '</span>' : ''}</div>
+  </article>`;
+}
+
+function render() {
+  const r = rows(), wk = weekAgo();
+  $('#count').textContent = `${r.length} role${r.length === 1 ? '' : 's'} match`;
+  $('#list').innerHTML = r.length ? r.map(j => card(j, wk)).join('')
+    : '<div class="empty">Nothing matches these filters. Try "All" programme types or "Any start".</div>';
+  document.querySelectorAll('#type button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === st.type));
+  document.querySelectorAll('#fns .chip').forEach(b => b.setAttribute('aria-pressed', st.fns.has(b.dataset.f)));
+  $('#newonly').setAttribute('aria-pressed', st.newOnly); $('#savedonly').setAttribute('aria-pressed', st.saved);
+  ['ft','country','start','sort'].forEach(k => $('#' + k).value = st[k]);
+  if ($('#q').value !== st.q) $('#q').value = st.q;
+  persist();
+}
+
+function sideSections() {
+  const s = D.stats;
+  const gen = new Date(D.generated);
+  $('#meta').textContent = `Updated ${gen.toLocaleString('en-GB', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})} · ${s.firms} firms tracked`;
+  $('#stats').innerHTML = [[s.focus, 'graduate roles in focus'], [s.new7, 'new this week', 'hot'], [s.open, 'early-careers roles in total'], [`${s.sources_ok}/${s.sources}`, 'feeds live']]
+    .map(([v, l, c]) => `<div class="stat ${c || ''}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+  const fts = [...new Set(D.jobs.map(j => j.ft))].sort();
+  $('#ft').innerHTML = '<option value="">All firm types</option>' + fts.map(f => `<option value="${esc(f)}">${esc(FT[f] || f)}</option>`).join('');
+  const cs = [...new Set(D.jobs.flatMap(j => j.countries || []))].sort();
+  $('#country').innerHTML = '<option value="">All countries</option>' + cs.map(c => `<option>${esc(c)}</option>`).join('');
+  const order = {open:0, soon:1, unknown:2, closed:3};
+  const w = [...D.watch].sort((a,b) => (order[a.status] ?? 4) - (order[b.status] ?? 4) || a.firm.localeCompare(b.firm));
+  $('#watch').innerHTML = w.length ? w.map(x => `<div class="wcard"><span class="st ${esc(x.status || 'unknown')}">${esc(x.status || 'unknown')}</span>
+      <h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.firm)}: ${esc(x.label)}</a></h3>
+      <div class="seen">${x.ok === false ? 'Could not load today · ' : ''}Changed ${esc(fmt(x.changed) || '–')} · checked ${esc(fmt(x.checked))}</div>
+      ${x.snippet ? `<q>${esc(x.snippet)}</q>` : ''}</div>`).join('') : '<div class="empty">No programme pages configured.</div>';
+  const c = D.closed || [];
+  $('#closed-sum').textContent = `Recently closed (${c.length})`;
+  $('#closed').innerHTML = c.length ? `<table class="stack"><thead><tr><th>Closed</th><th>Firm</th><th>Role</th></tr></thead><tbody>${
+    c.slice(0, 150).map(j => `<tr><td>${esc(fmt(j.closed))}</td><td>${esc(j.firm)}</td><td>${esc(j.title)}</td></tr>`).join('')}</tbody></table>` : '<p class="seen">None yet.</p>';
+  const src = D.sources || [];
+  $('#src-sum').textContent = `Sources (${src.filter(x => x.ok).length} of ${src.length} working)`;
+  $('#sources').innerHTML = `<table class="stack"><thead><tr><th>Firm</th><th>Feed</th><th>Postings</th><th>Kept</th><th>Status</th></tr></thead><tbody>${
+    src.map(x => `<tr><td>${esc(x.firm)}</td><td>${esc(x.adapter)}</td><td>${esc(x.found)}</td><td>${esc(x.kept)}</td><td class="${x.ok ? '' : 'bad'}">${x.ok ? 'OK' : esc(x.error || 'error')}</td></tr>`).join('')}</tbody></table>`;
+  $('#firms').textContent = (D.firms || []).map(f => f.name).join(' · ');
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.parentElement && t.parentElement.id === 'type') { st.type = t.dataset.v; render(); }
+  else if (t.dataset.f) { st.fns.has(t.dataset.f) ? st.fns.delete(t.dataset.f) : st.fns.add(t.dataset.f); render(); }
+  else if (t.id === 'newonly') { st.newOnly = !st.newOnly; render(); }
+  else if (t.id === 'savedonly') { st.saved = !st.saved; render(); }
+  else if (t.classList.contains('save')) {
+    const next = {none:'saved', saved:'applied', applied:'none'}[marks[t.dataset.id] || 'none'];
+    if (next === 'none') delete marks[t.dataset.id]; else marks[t.dataset.id] = next;
+    t.dataset.s = next; t.textContent = LBL[next]; persist();
+  }
+});
+['ft','country','start','sort'].forEach(k => $('#' + k).addEventListener('change', e => { st[k] = e.target.value; render(); }));
+let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { st.q = e.target.value; render(); }, 120); });
+
+fetch('data.json', {cache: 'no-store'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  D = d; sideSections(); render();
+}).catch(() => {
+  $('#meta').textContent = 'No data yet';
+  $('#list').innerHTML = '<div class="empty">The first scrape hasn\'t finished. Refresh in a few minutes.</div>';
+});
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}}</style>
+</body>
+</html>

@@ -1,0 +1,316 @@
+# Firms tracked by the scraper.
+#
+#   type     prop | hedge fund | bank | asset manager | central bank
+#   careers  page used by tools/discover.py to fingerprint the ATS
+#   sources  list of {adapter: ..., ...}; adapters live in scraper/adapters.py and scraper/custom.py
+#            common options: region: europe (board only lists European roles), exclude: <regex on title>
+#   watch    programme pages to monitor for "applications open/closed" wording
+#
+# Adding a firm: put its careers URL here, run the "discover" workflow, then add the source it reports.
+
+firms:
+  # ------------------------------------------------------------------ prop trading / market makers
+  - name: Jane Street
+    type: prop
+    careers: https://www.janestreet.com/join-jane-street/open-roles/
+    sources:
+      - adapter: janestreet
+  - name: Hudson River Trading
+    type: prop
+    careers: https://www.hudsonrivertrading.com/careers/
+    sources:
+      - {adapter: greenhouse, token: wehrtyou}
+  - name: Jump Trading
+    type: prop
+    careers: https://www.jumptrading.com/careers/
+    sources:
+      - {adapter: greenhouse, token: jumptrading}
+  - name: DRW
+    type: prop
+    careers: https://drw.com/work-at-drw/listings
+    sources:
+      - {adapter: greenhouse, token: drweng}
+  - name: Tower Research Capital
+    type: prop
+    careers: https://www.tower-research.com/open-positions
+    sources:
+      - {adapter: greenhouse, token: towerresearchcapital}
+  - name: XTX Markets
+    type: prop
+    careers: https://www.xtxmarkets.com/careers/
+    sources:
+      - {adapter: greenhouse, token: xtxmarketstechnologies}
+  - name: Squarepoint Capital
+    type: prop
+    careers: https://www.squarepoint-capital.com/careers
+    sources:
+      - {adapter: greenhouse, token: squarepointcapital}
+  - name: Optiver
+    type: prop
+    careers: https://optiver.com/working-at-optiver/career-opportunities/
+    sources:
+      - {adapter: greenhouse, token: optiverus}
+  - name: IMC Trading
+    type: prop
+    careers: https://www.imc.com/eu/careers/jobs
+    sources:
+      - {adapter: greenhouse, token: imc}
+  - name: Five Rings
+    type: prop
+    careers: https://fiveringsllc.com/careers/
+    sources:
+      - {adapter: greenhouse, token: fiveringsllc}
+  - name: Citadel Securities
+    type: prop
+    careers: https://www.citadelsecurities.com/careers/open-opportunities/
+  - name: Susquehanna (SIG)
+    type: prop
+    careers: https://careers.sig.com/
+  - name: Flow Traders
+    type: prop
+    careers: https://www.flowtraders.com/careers/open-positions
+  - name: Da Vinci Trading
+    type: prop
+    careers: https://www.davincitrading.com/careers/
+  - name: Maven Securities
+    type: prop
+    careers: https://www.mavensecurities.com/careers/
+  - name: Mako Trading
+    type: prop
+    careers: https://www.mako.com/careers
+  - name: Virtu Financial
+    type: prop
+    careers: https://www.virtu.com/careers/
+  - name: G-Research
+    type: prop
+    careers: https://www.gresearch.com/join-us/
+  - name: Quadrature Capital
+    type: prop
+    careers: https://www.quadraturecapital.com/careers/
+  - name: Qube Research & Technologies
+    type: prop
+    careers: https://www.qube-rt.com/careers/
+  - name: Wintermute
+    type: prop
+    careers: https://www.wintermute.com/careers
+  - name: Tibra
+    type: prop
+    careers: https://tibra.com/careers/
+  - name: Marex
+    type: prop
+    careers: https://www.marex.com/careers/
+
+  # ------------------------------------------------------------------ hedge funds
+  - name: Citadel
+    type: hedge fund
+    careers: https://www.citadel.com/careers/open-opportunities/
+  - name: Millennium
+    type: hedge fund
+    careers: https://www.mlp.com/careers/
+  - name: Balyasny
+    type: hedge fund
+    careers: https://www.bamfunds.com/careers
+  - name: Point72
+    type: hedge fund
+    careers: https://careers.point72.com/
+    sources:
+      - {adapter: greenhouse, token: point72}
+  - name: ExodusPoint
+    type: hedge fund
+    careers: https://www.exoduspoint.com/careers/
+    sources:
+      - {adapter: greenhouse, token: exoduspoint}
+  - name: Schonfeld
+    type: hedge fund
+    careers: https://www.schonfeld.com/careers/
+    sources:
+      - {adapter: greenhouse, token: schonfeld}
+  - name: Brevan Howard
+    type: hedge fund
+    careers: https://www.brevanhoward.com/careers/
+  - name: Rokos Capital
+    type: hedge fund
+    careers: https://www.rokoscapital.com/careers/
+  - name: Capula
+    type: hedge fund
+    careers: https://www.capulaglobal.com/careers/
+  - name: Marshall Wace
+    type: hedge fund
+    careers: https://www.mwam.com/careers/
+  - name: Man Group
+    type: hedge fund
+    careers: https://www.man.com/careers
+  - name: Winton
+    type: hedge fund
+    careers: https://www.winton.com/careers
+  - name: AQR
+    type: hedge fund
+    careers: https://careers.aqr.com/
+  - name: Two Sigma
+    type: hedge fund
+    careers: https://careers.twosigma.com/careers/
+  - name: D. E. Shaw
+    type: hedge fund
+    careers: https://www.deshaw.com/careers/choose-your-path
+  - name: Graham Capital
+    type: hedge fund
+    careers: https://www.grahamcapital.com/careers/
+  - name: Caxton
+    type: hedge fund
+    careers: https://www.caxton.com/careers/
+  - name: Eisler Capital
+    type: hedge fund
+    careers: https://www.eislercapital.com/careers/
+  - name: GSA Capital
+    type: hedge fund
+    careers: https://www.gsacapital.com/careers/
+  - name: Systematica
+    type: hedge fund
+    careers: https://www.systematica.com/careers/
+  - name: Jain Global
+    type: hedge fund
+    careers: https://www.jainglobal.com/careers
+  - name: Algebris
+    type: hedge fund
+    careers: https://www.algebris.com/careers/
+
+  # ------------------------------------------------------------------ banks
+  - name: Goldman Sachs
+    type: bank
+    careers: https://higher.gs.com/campus
+  - name: J.P. Morgan
+    type: bank
+    careers: https://careers.jpmorgan.com/global/en/students/programs
+  - name: Morgan Stanley
+    type: bank
+    careers: https://www.morganstanley.com/careers/students-graduates/programs/emea
+  - name: Bank of America
+    type: bank
+    careers: https://campus.bankofamerica.com/
+  - name: Citi
+    type: bank
+    careers: https://jobs.citi.com/
+  - name: Barclays
+    type: bank
+    careers: https://search.jobs.barclays/
+  - name: Deutsche Bank
+    type: bank
+    careers: https://careers.db.com/students-graduates/
+  - name: BNP Paribas
+    type: bank
+    careers: https://group.bnpparibas/en/careers/all-job-offers
+  - name: Societe Generale
+    type: bank
+    careers: https://careers.societegenerale.com/en/job-offers
+  - name: UBS
+    type: bank
+    careers: https://www.ubs.com/global/en/careers/early-careers.html
+  - name: HSBC
+    type: bank
+    careers: https://www.hsbc.com/careers/students-and-graduates
+  - name: Nomura
+    type: bank
+    careers: https://www.nomura.com/europe/careers/
+  - name: Jefferies
+    type: bank
+    careers: https://www.jefferies.com/careers/
+  - name: MUFG
+    type: bank
+    careers: https://www.mufgemea.com/careers/
+  - name: RBC Capital Markets
+    type: bank
+    careers: https://jobs.rbc.com/ca/en/
+  - name: Santander CIB
+    type: bank
+    careers: https://www.santandercareers.com/
+  - name: ING
+    type: bank
+    careers: https://www.ing.jobs/
+  - name: Natixis CIB
+    type: bank
+    careers: https://recrutement.natixis.com/
+  - name: Credit Agricole CIB
+    type: bank
+    careers: https://jobs.ca-cib.com/
+  - name: UniCredit
+    type: bank
+    careers: https://www.unicreditgroup.eu/en/careers.html
+  - name: Intesa Sanpaolo
+    type: bank
+    careers: https://group.intesasanpaolo.com/en/careers
+  - name: Mediobanca
+    type: bank
+    careers: https://www.mediobanca.com/en/careers/
+  - name: Commerzbank
+    type: bank
+    careers: https://jobs.commerzbank.com/
+  - name: NatWest
+    type: bank
+    careers: https://jobs.natwestgroup.com/
+  - name: Lloyds Banking Group
+    type: bank
+    careers: https://www.lloydsbankinggrouptalent.com/
+  - name: Standard Chartered
+    type: bank
+    careers: https://www.sc.com/en/careers/
+  - name: Macquarie
+    type: bank
+    careers: https://www.macquarie.com/careers
+  - name: Wells Fargo
+    type: bank
+    careers: https://www.wellsfargojobs.com/
+  - name: Mizuho
+    type: bank
+    careers: https://www.mizuhogroup.com/emea/careers
+  - name: SMBC
+    type: bank
+    careers: https://www.smbcgroup.com/emea/careers
+
+  # ------------------------------------------------------------------ asset managers
+  - name: BlackRock
+    type: asset manager
+    careers: https://careers.blackrock.com/early-careers/
+  - name: PIMCO
+    type: asset manager
+    careers: https://www.pimco.com/gbl/en/careers
+  - name: Schroders
+    type: asset manager
+    careers: https://www.schroders.com/en/global/individual/careers/
+  - name: Fidelity International
+    type: asset manager
+    careers: https://careers.fidelityinternational.com/
+  - name: M&G
+    type: asset manager
+    careers: https://www.mandg.com/careers
+  - name: Legal & General
+    type: asset manager
+    careers: https://group.legalandgeneral.com/en/careers
+  - name: Amundi
+    type: asset manager
+    careers: https://jobs.amundi.com/
+  - name: Wellington Management
+    type: asset manager
+    careers: https://www.wellington.com/en/careers
+  - name: Vanguard
+    type: asset manager
+    careers: https://www.vanguardjobs.com/
+  - name: Invesco
+    type: asset manager
+    careers: https://careers.invesco.com/
+
+  # ------------------------------------------------------------------ central banks / IFIs
+  - name: ECB
+    type: central bank
+    careers: https://www.ecb.europa.eu/careers/what-we-offer/graduate-programme/html/index.en.html
+  - name: Bank of England
+    type: central bank
+    careers: https://www.bankofengland.co.uk/careers/early-careers
+  - name: BIS
+    type: central bank
+    careers: https://www.bis.org/careers/graduate_programme.htm
+  - name: EIB
+    type: central bank
+    careers: https://www.eib.org/en/about/careers/index.htm
+  - name: EBRD
+    type: central bank
+    careers: https://www.ebrd.com/careers.html
