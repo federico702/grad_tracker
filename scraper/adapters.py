@@ -112,6 +112,7 @@ def _wd_parts(src):
 
 
 _WD_LOCK = threading.Lock()             # one Workday request at a time, across all tenants
+_WD_REFUSALS = [0]                      # circuit breaker: once Workday refuses this network, stop asking today
 
 
 class WorkdayRefused(Exception):
@@ -119,13 +120,23 @@ class WorkdayRefused(Exception):
 
 
 def _wd_call(s, method, url, body=None):
-    for attempt in range(3):
+    if _WD_REFUSALS[0] >= 2:
+        raise WorkdayRefused("skipped: Workday refused automated access from this network earlier in the run")
+    try:
+        return _wd_try(s, method, url, body)
+    except WorkdayRefused:
+        _WD_REFUSALS[0] += 1
+        raise
+
+
+def _wd_try(s, method, url, body=None):
+    for attempt in range(2):
         with _WD_LOCK:
             time.sleep(2.0)
             r = s.post(url, json=body, headers={"Content-Type": "application/json", "Accept": "application/json"},
                        timeout=45) if method == "POST" else s.get(url, headers={"Accept": "application/json"}, timeout=45)
         if r.status_code == 429:
-            time.sleep(min(60, float(r.headers.get("Retry-After") or 0) or 15 * (attempt + 1)))
+            time.sleep(min(30, float(r.headers.get("Retry-After") or 0) or 20))
             continue
         r.raise_for_status()
         if "json" not in r.headers.get("content-type", ""):

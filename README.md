@@ -21,6 +21,15 @@ GitHub Pages (`docs/`). New graduate roles in focus open a GitHub issue, so GitH
 
 A source that fails on a given run never wipes its roles: they stay listed (flagged) for up to 14 days.
 
+## Good-citizen rules
+
+- The scraper identifies itself (`grad-tracker/1.0` user agent with a link to this repo) and does not disguise automation.
+- HTML pages are only fetched when the site's `robots.txt` allows it; public job-board APIs (Greenhouse, Lever, Workday, ...) are read at a gentle pace.
+- If a site refuses automated access (bot protection, rate limits), the source is shown as down. It is not worked around.
+  Today that applies to Workday-hosted boards when called from GitHub's servers (Citi, Barclays, PIMCO, Fidelity,
+  M&G, Invesco, Wellington, Jain Global) and to a few banks whose sites block automated visitors (BofA, BNP Paribas,
+  Societe Generale, UBS, MUFG). Use the programme-watch list or the firms' own alerts for those.
+
 ## Adding a firm
 
 1. Add it to `firms.yaml` with its `careers` URL.

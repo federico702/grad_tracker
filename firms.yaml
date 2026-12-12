@@ -225,8 +225,6 @@ firms:
   - name: Algebris
     type: hedge fund
     careers: https://www.algebris.com/careers/
-    watch:
-      - {url: "https://www.algebris.com/careers/", label: Careers page, render: true}
   - name: D. E. Shaw
     type: hedge fund
     careers: https://www.deshaw.com/careers/choose-your-path
@@ -327,8 +325,6 @@ firms:
   - name: Morgan Stanley
     type: bank
     careers: https://morganstanley.eightfold.ai/careers?query=2027&location=London
-    sources:
-      - {adapter: eightfold, host: morganstanley.eightfold.ai, domain: morganstanley.com, search: ["2027", analyst, graduate, intern]}
   - name: Bank of America
     type: bank
     careers: https://careers.bankofamerica.com/en-us/students/job-search?ref=search&rows=10&search=getAllJobs
