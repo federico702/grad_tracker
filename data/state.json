@@ -1,0 +1,2419 @@
+{
+"jobs": {
+"7c6acf557b50": {
+"id": "7c6acf557b50",
+"firm": "DRW",
+"ft": "prop",
+"title": "Leadership Rotation Network Analyst",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957747",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"0f8b038aaf71": {
+"id": "0f8b038aaf71",
+"firm": "DRW",
+"ft": "prop",
+"title": "Quantitative Research Intern",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"e8fc6a6a4bd3": {
+"id": "e8fc6a6a4bd3",
+"firm": "DRW",
+"ft": "prop",
+"title": "Quantitative Trading Analyst",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957241",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "2026",
+"deadline": "",
+"posted": "2026-08-07",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"7a88e79d120c": {
+"id": "7a88e79d120c",
+"firm": "DRW",
+"ft": "prop",
+"title": "Quantitative Trading Analyst Intern",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a52673b3c4a2": {
+"id": "a52673b3c4a2",
+"firm": "DRW",
+"ft": "prop",
+"title": "Software Developer",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/8007851",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2026",
+"deadline": "",
+"posted": "2026-08-19",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6f605807f5ae": {
+"id": "6f605807f5ae",
+"firm": "DRW",
+"ft": "prop",
+"title": "Software Developer Intern",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"285379fa6ba1": {
+"id": "285379fa6ba1",
+"firm": "DRW",
+"ft": "prop",
+"title": "Software Developer Intern",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
+"loc": "Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"749522115980": {
+"id": "749522115980",
+"firm": "DRW",
+"ft": "prop",
+"title": "Software Engineer (Commodities Data Team)",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/8124601",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "2026",
+"deadline": "",
+"posted": "2026-08-14",
+"src": "DRW#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"146173818f67": {
+"id": "146173818f67",
+"firm": "Five Rings",
+"ft": "prop",
+"title": "Campus Full Time 2027 - Quantitative Trader - Amsterdam",
+"url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5344213008",
+"loc": "Amsterdam; Amsterdam, North Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-14",
+"src": "Five Rings#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"702bb05b03ed": {
+"id": "702bb05b03ed",
+"firm": "Five Rings",
+"ft": "prop",
+"title": "Campus Full Time 2027 - Quantitative Trader - London",
+"url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008",
+"loc": "London; City of London, England, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-14",
+"src": "Five Rings#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"fd6324cd17da": {
+"id": "fd6324cd17da",
+"firm": "Five Rings",
+"ft": "prop",
+"title": "Campus Full Time 2027 - Software Developer - London",
+"url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349905008",
+"loc": "London; City of London, England, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-14",
+"src": "Five Rings#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"efbdd9afeef5": {
+"id": "efbdd9afeef5",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Algorithm Developer (Quant Research & Trading) – 2027 Grads",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"d575cb8db6b1": {
+"id": "d575cb8db6b1",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Algorithm Developer (Quant Research & Trading) – 2027 PhDs",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"27aecea1db64": {
+"id": "27aecea1db64",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Algorithm Development (Quant Research & Trading) Internship – Summer 2027",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062",
+"loc": "London, United Kingdom; Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3e4ddd31b089": {
+"id": "3e4ddd31b089",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"2c1d1967084f": {
+"id": "2c1d1967084f",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Campus Recruiter",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8179032",
+"loc": "London, United Kingdom; London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-09-09",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c40b9eb8246c": {
+"id": "c40b9eb8246c",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Data Scientist Intern - 2027",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
+"loc": "London, United Kingdom; New York, NY, United States; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-10-05",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8c9dc502ada4": {
+"id": "8c9dc502ada4",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Electronic Trading Operations Engineer - 2026/2027 Grads",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8159996",
+"loc": "Dublin, Ireland; Dublin",
+"countries": [
+"Ireland"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-28",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b1d7a3831273": {
+"id": "b1d7a3831273",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Junior Electronic Trading Support Engineer",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7900186",
+"loc": "Dublin; Dublin, Ireland; London",
+"countries": [
+"United Kingdom",
+"Ireland"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-09-01",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"64b2fb185f81": {
+"id": "64b2fb185f81",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Junior Trading Systems Engineer",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8046074",
+"loc": "United Kingdom, Ireland",
+"countries": [
+"United Kingdom",
+"Ireland"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-06",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4e1d9931b733": {
+"id": "4e1d9931b733",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Research Engineer",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7583922",
+"loc": "London, United Kingdom; New York, NY, United States; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-02-02",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c396a727d213": {
+"id": "c396a727d213",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Software Engineer (C++ or Python) – 2027 Grads",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"9d5872ece766": {
+"id": "9d5872ece766",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Software Engineering Internship (C++ or Python) – Summer 2027",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c9c789413182": {
+"id": "c9c789413182",
+"firm": "Hudson River Trading",
+"ft": "prop",
+"title": "Software Engineer - Python",
+"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7398013",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-02-02",
+"src": "Hudson River Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"f56c79622ed6": {
+"id": "f56c79622ed6",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "2027 EU Campus Programme Talent Community",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4940448101",
+"loc": "Europe",
+"countries": [
+"Europe"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-29",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a95b7a97a858": {
+"id": "a95b7a97a858",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "2027 IMC PhD Fellowship",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101",
+"loc": "Europe",
+"countries": [
+"United Kingdom",
+"Netherlands",
+"Europe"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "2027",
+"deadline": "2027-03-15",
+"posted": "2026-11-30",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c2e755c60fa7": {
+"id": "c2e755c60fa7",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "C++ Software Engineer, Early Careers",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4945420101",
+"loc": "Amsterdam, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-08-05",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b6470aeb589e": {
+"id": "b6470aeb589e",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Deep Learning Research Intern - 2027 - Sydney",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4956547101",
+"loc": "Amsterdam; Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-24",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"9087a09b5801": {
+"id": "9087a09b5801",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Deep Learning Research Intern - Summer 2027 - Amsterdam",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4912874101",
+"loc": "Amsterdam, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-06",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6d438993f056": {
+"id": "6d438993f056",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Deep Learning Research Intern - Summer 2027 - New York",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101",
+"loc": "Amsterdam; Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-01",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"72987595255f": {
+"id": "72987595255f",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Graduate Deep Learning Researcher - London",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4914883101",
+"loc": "London, United Kingdom; London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-06",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"09c16632236b": {
+"id": "09c16632236b",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Graduate Deep Learning Researcher - New York",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907416101",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-01",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"29c0ab5808ec": {
+"id": "29c0ab5808ec",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Graduate Risk Analyst",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/5035003101",
+"loc": "Amsterdam, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-11-12",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"58d1a6ed2128": {
+"id": "58d1a6ed2128",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Graduate Software Engineer (2027)",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4667814101",
+"loc": "Amsterdam; Amsterdam, Netherlands",
+"countries": [
+"Netherlands",
+"Denmark"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-07-31",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"445cc91d86cf": {
+"id": "445cc91d86cf",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Senior Campus Recruiter",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4997096101",
+"loc": "Amsterdam, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-10-19",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"548f0f70a3e6": {
+"id": "548f0f70a3e6",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Trader Assistant (Working Student)",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4753890101",
+"loc": "Amsterdam, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-01-21",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8aae75651331": {
+"id": "8aae75651331",
+"firm": "IMC Trading",
+"ft": "prop",
+"title": "Working Student - Tech",
+"url": "https://job-boards.eu.greenhouse.io/imc/jobs/4685421101",
+"loc": "Aarhus, Central Denmark Region, Denmark; Aarhus",
+"countries": [
+"Denmark"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"deadline": "",
+"posted": "2025-11-05",
+"src": "IMC Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3febdc97f7d8": {
+"id": "3febdc97f7d8",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Campus Recruiter, Technology",
+"url": "https://www.janestreet.com/join-jane-street/position/8970376002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"75d64a0b4ae1": {
+"id": "75d64a0b4ae1",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Cybersecurity Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8842136002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b4229d4354bf": {
+"id": "b4229d4354bf",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Formal Methods Research and Development",
+"url": "https://www.janestreet.com/join-jane-street/position/8927052002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8a18ddcc2dab": {
+"id": "8a18ddcc2dab",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Hardware Engineer (FPGA/ASIC)",
+"url": "https://www.janestreet.com/join-jane-street/position/8651405002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"147cb58d9acd": {
+"id": "147cb58d9acd",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Hardware Engineer (FPGA/ASIC)",
+"url": "https://www.janestreet.com/join-jane-street/position/8651323002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"d21841b6cc6c": {
+"id": "d21841b6cc6c",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "IT Operations Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8651274002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c35cb8291d19": {
+"id": "c35cb8291d19",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Linux Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8626146002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3ebbbe210ba4": {
+"id": "3ebbbe210ba4",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Linux Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8651286002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"38dfd710096c": {
+"id": "38dfd710096c",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Machine Learning Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8648474002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ef102b2e39d3": {
+"id": "ef102b2e39d3",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Machine Learning Researcher",
+"url": "https://www.janestreet.com/join-jane-street/position/8576931002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8411a89cf36f": {
+"id": "8411a89cf36f",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Machine Learning Researcher",
+"url": "https://www.janestreet.com/join-jane-street/position/8594416002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ed56d4929171": {
+"id": "ed56d4929171",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Quantitative Researcher",
+"url": "https://www.janestreet.com/join-jane-street/position/8474416002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"1c7b03affa1c": {
+"id": "1c7b03affa1c",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Quantitative Researcher",
+"url": "https://www.janestreet.com/join-jane-street/position/8600948002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b6fdc743e4d2": {
+"id": "b6fdc743e4d2",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Quantitative Trader",
+"url": "https://www.janestreet.com/join-jane-street/position/8474407002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b5e50ea24318": {
+"id": "b5e50ea24318",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Quantitative Trader",
+"url": "https://www.janestreet.com/join-jane-street/position/8576270002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"06e402d2b623": {
+"id": "06e402d2b623",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Sales and Trading",
+"url": "https://www.janestreet.com/join-jane-street/position/8537797002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8bc8c146806a": {
+"id": "8bc8c146806a",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Software Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8589868002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a371ec9cd3f8": {
+"id": "a371ec9cd3f8",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Software Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8647260002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a31f45530ddf": {
+"id": "a31f45530ddf",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Strategy and Product",
+"url": "https://www.janestreet.com/join-jane-street/position/8518854002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2028",
+"deadline": "rolling",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4a0736f57b08": {
+"id": "4a0736f57b08",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Tools & Compilers Research and Development",
+"url": "https://www.janestreet.com/join-jane-street/position/5866838002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5489be1f21f5": {
+"id": "5489be1f21f5",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Trading Desk Operations Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8700980002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5c24e555b0b5": {
+"id": "5c24e555b0b5",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Trading Desk Operations Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8782247002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant",
+"Macro & research",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ff29246beb7a": {
+"id": "ff29246beb7a",
+"firm": "Jane Street",
+"ft": "prop",
+"title": "Windows Engineer",
+"url": "https://www.janestreet.com/join-jane-street/position/8755768002/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "",
+"src": "Jane Street#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"13676e543183": {
+"id": "13676e543183",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Crypto Researcher (Full-Time)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=7217856",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2025-10-29",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"04fb37f8f4b7": {
+"id": "04fb37f8f4b7",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Crypto Researcher (Intern)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=7362318",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2025-10-29",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"12b81b20ce91": {
+"id": "12b81b20ce91",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Quantitative Researcher (Full-Time)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8050796",
+"loc": "London; Amsterdam; Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4ec379730ce8": {
+"id": "4ec379730ce8",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Quantitative Researcher (Intern)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8010307",
+"loc": "London; Amsterdam; Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"f18ce61d55f5": {
+"id": "f18ce61d55f5",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Quantitative Researcher (M1/M2 Intern)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8059384",
+"loc": "London; Paris; Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"France",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ac60b8bafdcc": {
+"id": "ac60b8bafdcc",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Quantitative Trader (Full-Time)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8050801",
+"loc": "London; Amsterdam; Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"90c24e4828b4": {
+"id": "90c24e4828b4",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Quantitative Trader (Intern)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8050772",
+"loc": "London; Amsterdam; Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5e4fd2e2a7c5": {
+"id": "5e4fd2e2a7c5",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Systems Engineer (Full-Time)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=7215943",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2025-09-26",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"1a3553a9e03a": {
+"id": "1a3553a9e03a",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Systems Engineer (Full-Time)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8008306",
+"loc": "Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"a303785844d7": {
+"id": "a303785844d7",
+"firm": "Jump Trading",
+"ft": "prop",
+"title": "Campus Systems Engineer (Intern)",
+"url": "https://www.jumptrading.com/hr/job?gh_jid=8000323",
+"loc": "London; Amsterdam; Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-13",
+"src": "Jump Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"54ecfd3f00e0": {
+"id": "54ecfd3f00e0",
+"firm": "Optiver",
+"ft": "prop",
+"title": "FPGA Internship (2027 Start)",
+"url": "https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002",
+"loc": "Amsterdam, North Holland, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-17",
+"src": "Optiver#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b323870d9fd2": {
+"id": "b323870d9fd2",
+"firm": "Optiver",
+"ft": "prop",
+"title": "Graduate FPGA Engineer (2027 Start)",
+"url": "https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002",
+"loc": "Amsterdam, North Holland, Netherlands; Amsterdam",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-17",
+"src": "Optiver#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"0f8e82fab41e": {
+"id": "0f8e82fab41e",
+"firm": "Optiver",
+"ft": "prop",
+"title": "Graduate Quantitative Researcher (2027 Start)",
+"url": "https://www.optiver.com/join-us/jobs/8585609002/?gh_jid=8585609002",
+"loc": "Amsterdam; Amsterdam, North Holland, Netherlands; London",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-17",
+"src": "Optiver#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"f0a87d7fd222": {
+"id": "f0a87d7fd222",
+"firm": "Optiver",
+"ft": "prop",
+"title": "Software Engineer Internship (2027 Start)",
+"url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+"loc": "Amsterdam, North Holland, Netherlands; Amsterdam; London",
+"countries": [
+"Netherlands",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-17",
+"src": "Optiver#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"57cfcba5476d": {
+"id": "57cfcba5476d",
+"firm": "Optiver",
+"ft": "prop",
+"title": "Software Engineer Internship (2027 Start)",
+"url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
+"loc": "London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-08-17",
+"src": "Optiver#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"0010571146a5": {
+"id": "0010571146a5",
+"firm": "Point72",
+"ft": "hedge fund",
+"title": "Cubist Quantitative Researcher",
+"url": "https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002",
+"loc": "Dubai, London, Paris, Hong Kong, Sydney, Toronto, Tokyo; France; Paris, Paris, France",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-08-15",
+"src": "Point72#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"012658962394": {
+"id": "012658962394",
+"firm": "Point72",
+"ft": "hedge fund",
+"title": "Point72 Academy Coffee Chats — Class of 2029 (EMEA)",
+"url": "https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002",
+"loc": "United Kingdom; Europe",
+"countries": [
+"United Kingdom",
+"Europe"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2029",
+"deadline": "",
+"posted": "2026-12-09",
+"src": "Point72#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4a46d5ecc3d2": {
+"id": "4a46d5ecc3d2",
+"firm": "Point72",
+"ft": "hedge fund",
+"title": "Quantitative Researcher",
+"url": "https://boards.greenhouse.io/point72/jobs/7752293002?gh_jid=7752293002",
+"loc": "London; UK; England, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-12-02",
+"src": "Point72#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"2f7a90020edb": {
+"id": "2f7a90020edb",
+"firm": "Point72",
+"ft": "hedge fund",
+"title": "Quantitative Researcher - Intern",
+"url": "https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002",
+"loc": "London, Paris, Hong Kong, Tokyo; France; Paris, Paris, France",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-08-15",
+"src": "Point72#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"269bc142e6ba": {
+"id": "269bc142e6ba",
+"firm": "Schonfeld",
+"ft": "hedge fund",
+"title": "2027 PhD Quantitative Research Intern",
+"url": "https://job-boards.greenhouse.io/schonfeld/jobs/8400915",
+"loc": "London, England, United Kingdom; London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-11-19",
+"src": "Schonfeld#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"071c5edbbdab": {
+"id": "071c5edbbdab",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Campus Recruitment Specialist",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=8203583&gh_jid=8203583",
+"loc": "London, Paris, New York; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-09-29",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b614742b9254": {
+"id": "b614742b9254",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Graduate Quant Developer",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610",
+"loc": "London, Montreal, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-05-12",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"984c4c0408be": {
+"id": "984c4c0408be",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Graduate Software Developer",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910",
+"loc": "London, Montreal, Singapore, Warsaw; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-06-14",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"d6c4f16aca61": {
+"id": "d6c4f16aca61",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Graduate Trading Applications Specialist",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081",
+"loc": "London, Montreal, New York, Houston, Hong Kong; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-08-08",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"10157d7a6c80": {
+"id": "10157d7a6c80",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Quant Researcher",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
+"loc": "London, Paris, New York, Singapore, Hong Kong; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2023-07-06",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"faf9341a1dc4": {
+"id": "faf9341a1dc4",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Software Developer - London - 2027",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7231006&gh_jid=7231006",
+"loc": "London; London, United Kingdom; Warsaw",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2025-09-05",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"f5b45ff58ea4": {
+"id": "f5b45ff58ea4",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Software Developer - Montreal - 2027",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7905463&gh_jid=7905463",
+"loc": "London; London, United Kingdom; Warsaw",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-05-07",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"f9601b56b46d": {
+"id": "f9601b56b46d",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Software Developer - Singapore - 2027",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998",
+"loc": "London; London, United Kingdom; Warsaw",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2024-08-28",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"155608b195a4": {
+"id": "155608b195a4",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Software Developer - Warsaw 2027",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=8045124&gh_jid=8045124",
+"loc": "Warsaw; London; London, United Kingdom",
+"countries": [
+"Poland",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-10-06",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"b70ba94f54ce": {
+"id": "b70ba94f54ce",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Commodities Fundamental Analyst",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=5929246&gh_jid=5929246",
+"loc": "Geneva, London, Paris, Singapore; Geneva; Geneva, Switzerland",
+"countries": [
+"United Kingdom",
+"France",
+"Switzerland"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-05-07",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"68a0fef519b6": {
+"id": "68a0fef519b6",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Desktop Support Analyst",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=8067324&gh_jid=8067324",
+"loc": "London and Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-20",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"55bb03fcf84e": {
+"id": "55bb03fcf84e",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Discretionary Trader",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=3851879&gh_jid=3851879",
+"loc": "London, Houston, New York, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2022-02-04",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5f1aabb4b21c": {
+"id": "5f1aabb4b21c",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Platform Specialist",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6099903&gh_jid=6099903",
+"loc": "Montreal, London, Singapore, Warsaw, Houston; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"Poland"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-08-08",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"71a3bf7e7fc9": {
+"id": "71a3bf7e7fc9",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Quant Developer",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466",
+"loc": "London, Montreal, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-06-14",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"8f09af8f978f": {
+"id": "8f09af8f978f",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Quant Researcher",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=239376&gh_jid=239376",
+"loc": "Geneva; Geneva, Switzerland; London",
+"countries": [
+"United Kingdom",
+"France",
+"Switzerland"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2019-04-03",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"1556bdafa297": {
+"id": "1556bdafa297",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Quant Researcher - ML Alpha Research",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464",
+"loc": "Geneva; Geneva, Switzerland; London",
+"countries": [
+"United Kingdom",
+"France",
+"Switzerland"
+],
+"type": "graduate",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-07-11",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"ac4089e1fbdc": {
+"id": "ac4089e1fbdc",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Risk Manager",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7013910&gh_jid=7013910",
+"loc": "Paris, London; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"deadline": "",
+"posted": "2025-06-30",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"5b722966bb79": {
+"id": "5b722966bb79",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Software Developer (C++)",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6040731&gh_jid=6040731",
+"loc": "London, Montreal, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-06-21",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"6b03aa5f984a": {
+"id": "6b03aa5f984a",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Software Developer - Front-end",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6034447&gh_jid=6034447",
+"loc": "London, Montreal, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-06-21",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"c1b2291398ef": {
+"id": "c1b2291398ef",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Software Developer (KDB+/Q)",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6040773&gh_jid=6040773",
+"loc": "London, Montreal, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-06-21",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"0b89f4f8fad3": {
+"id": "0b89f4f8fad3",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior Software Developer (Python)",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6033550&gh_jid=6033550",
+"loc": "London, Montreal, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2024-06-14",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3cc713208a4a": {
+"id": "3cc713208a4a",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Junior SRE",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=6380892&gh_jid=6380892",
+"loc": "New York, London, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-07-23",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"4440a5791d80": {
+"id": "4440a5791d80",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Trading Infrastructure Specialist – Graduate Program",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021",
+"loc": "London, Montreal, Hong Kong, New York, Singapore; London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2026-05-05",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"3f4fb43f205f": {
+"id": "3f4fb43f205f",
+"firm": "Tower Research Capital",
+"ft": "prop",
+"title": "Quantitative Developer Intern",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=7011493",
+"loc": "Paris; Paris, Paris, France",
+"countries": [
+"France"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"deadline": "",
+"posted": "2025-06-25",
+"src": "Tower Research Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+},
+"594964c3dd84": {
+"id": "594964c3dd84",
+"firm": "Tower Research Capital",
+"ft": "prop",
+"title": "Quantitative Trader/Researcher Graduate Programme 2027",
+"url": "https://www.tower-research.com/open-positions/?gh_jid=8037824",
+"loc": "London; London, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "2027",
+"deadline": "",
+"posted": "2026-09-01",
+"src": "Tower Research Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-12"
+}
+},
+"watch": {}
+}
