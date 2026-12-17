@@ -1,4 +1,5 @@
 first_seen,firm,firm_type,title,type,function,start,location,deadline,url
+2026-12-17,ING,bank,"INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management",internship,Tech,,"Luxembourg, Luxembourg",,https://careers.ing.com/en/job/luxembourg/internship-it-infrastructure-cybersecurity-and-project-management/3121/47829349312
 2026-12-16,RBC Capital Markets,bank,2027 Summer - Client Advisor Student Intern,internship,Other,2027,"Peterborough, New Hampshire, United States of America; PETERBOROUGH, Ontario, Canada",,https://jobs.rbc.com/ca/en/job/R-0000195036/2027-Summer-Client-Advisor-Student-Intern
 2026-12-16,Jefferies,bank,2026 Equity Sales Trading Intern - Brazil,internship,Trading,2026,Europe,,https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1781-2026-Equity-Sales-Trading-Intern-Brazil/en-GB
 2026-12-16,J.P. Morgan,bank,2027 Global Corporate Banking Program - Large Cap - Off-Cycle Internship (Sept-Dec) - Zurich,internship,Other,2027,"Zurich, ZH, Switzerland",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779707
@@ -132,8 +133,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Point72,hedge fund,Quantitative Researcher - Intern,internship,Quant,,"London, Paris, Hong Kong, Tokyo; France; Paris, Paris, France",,https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002
 2026-12-12,Optiver,prop,FPGA Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam",,https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002
 2026-12-12,Optiver,prop,Graduate FPGA Engineer (2027 Start),graduate,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam",,https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002
-2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam; London",,https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002
 2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",,https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002
+2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam; London",,https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002
 2026-12-12,Nomura,bank,2027 - Discover Nomura Programme - Insight Programme,insight,Other,2027,London,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB
 2026-12-12,Nomura,bank,2027 - Investment Banking Off Cycle Internship – Paris (January start),internship,Other,2027,Paris,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1429-2027-Investment-Banking-Off-Cycle-Internship-Paris-January-start/en-GB
 2026-12-12,Nomura,bank,2027 - Working Student Internal Audit - Frankfurt,internship,Other,2027,Frankfurt,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1583-2027-Working-Student-Internal-Audit-Frankfurt/en-GB
@@ -378,8 +379,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,GSA Capital,hedge fund,Quantitative Researcher - Intern,internship,Quant,,"London, New York; London; London, Greater London, England, United Kingdom",,https://job-boards.greenhouse.io/gsacapital/jobs/8570661002
 2026-12-12,GSA Capital,hedge fund,Software Developer - Intern,internship,Tech,,"London; London, Greater London, England, United Kingdom",,https://job-boards.greenhouse.io/gsacapital/jobs/8570668002
 2026-12-12,GSA Capital,hedge fund,Women in Trading & Technology Insight Programme - 2027,insight,Tech,2027,"London; London, Greater London, England, United Kingdom",rolling,https://job-boards.greenhouse.io/gsacapital/jobs/8518528002
-2026-12-12,G-Research,prop,Infrastructure Software Engineering Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship-2/
 2026-12-12,G-Research,prop,Infrastructure Software Engineering Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/
+2026-12-12,G-Research,prop,Infrastructure Software Engineering Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship-2/
 2026-12-12,G-Research,prop,Natural Language Processing Internship,internship,Other,,London,,https://www.gresearch.com/vacancies/natural-language-processing-internship/
 2026-12-12,G-Research,prop,Quant Research Internship,internship,Quant,,London,,https://www.gresearch.com/vacancies/quant-research-internship/
 2026-12-12,G-Research,prop,Data Science Internship,internship,Quant,,London,,https://www.gresearch.com/vacancies/data-science-internship/
@@ -387,8 +388,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,G-Research,prop,Graduate Machine Learning Engineer,graduate,Tech,,London,,https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/
 2026-12-12,G-Research,prop,Machine Learning Engineer Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/machine-learning-engineer-intern/
 2026-12-12,G-Research,prop,Software Engineering Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/software-engineering-intern/
-2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8278361
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7862011
+2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8278361
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7770955
 2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8213037
 2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8156203
@@ -480,7 +481,6 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Commerzbank,bank,Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027,apprenticeship,Other,2027,"Dresden, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=61708
 2026-12-12,Commerzbank,bank,Duales Studium BWL Bank im Privat- und Unternehmerkundengeschäft 2027,apprenticeship,Other,2027,"Essen, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=62623
 2026-12-12,Commerzbank,bank,Werkstudent*in Fondsmanagement Professional Clients,internship,Other,,"Düsseldorf, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63234
-2026-12-12,Commerzbank,bank,"Praktikant*in im Bereich Research & Insights, Schwerpunkt Marktforschung Commerzbank und comdirect",internship,Macro & research,,"Frankfurt am Main, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63207
 2026-12-12,Commerzbank,bank,Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027,apprenticeship,Other,2027,"Hanau, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=61818
 2026-12-12,Commerzbank,bank,Praktikant*in im Chief Investment Office,internship,Macro & research,,"Frankfurt am Main, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=62178
 2026-12-12,Commerzbank,bank,Ausbildung zum*r Kaufmann*frau für Dialogmarketing,apprenticeship,Other,,"Erfurt, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63013
