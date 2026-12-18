@@ -579,6 +579,53 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
+"155280b2b834": {
+"id": "155280b2b834",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Praktikant*in in Group Corporate M&A and Investments",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63437",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-18",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18"
+},
+"6f6a106b1be8": {
+"id": "6f6a106b1be8",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Trainee im Bereich Institutional Clients & Transaction Banking Sales – Developed Market & Public Sector",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63258",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-18",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18"
+},
 "d907c453e45c": {
 "id": "d907c453e45c",
 "firm": "Commerzbank",
@@ -2177,52 +2224,6 @@
 "title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
 "url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61750",
 "loc": "Berlin, Germany",
-"countries": [
-"Germany"
-],
-"type": "apprenticeship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
-"fc363232717f": {
-"id": "fc363232717f",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61717",
-"loc": "Gera, Germany",
-"countries": [
-"Germany"
-],
-"type": "apprenticeship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
-"30e6c3b30e30": {
-"id": "30e6c3b30e30",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61702",
-"loc": "Chemnitz, Germany",
 "countries": [
 "Germany"
 ],
@@ -5091,29 +5092,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"3367a848eb1f": {
-"id": "3367a848eb1f",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61760",
-"loc": "Elmshorn, Germany",
-"countries": [
-"Germany"
-],
-"type": "apprenticeship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
 "773e578508ed": {
 "id": "773e578508ed",
 "firm": "Commerzbank",
@@ -5275,29 +5253,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"6e2d9a1bbc38": {
-"id": "6e2d9a1bbc38",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61768",
-"loc": "Norderstedt, Germany",
-"countries": [
-"Germany"
-],
-"type": "apprenticeship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
 "cb6f873d9a03": {
 "id": "cb6f873d9a03",
 "firm": "Commerzbank",
@@ -5407,29 +5362,6 @@
 ],
 "start": "2027",
 "ty": "2027",
-"deadline": "",
-"posted": "2026-08-01",
-"src": "Commerzbank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
-"8f99358df225": {
-"id": "8f99358df225",
-"firm": "Commerzbank",
-"ft": "bank",
-"title": "Schülerpraktikant / Schülerpraktikantin in der Filiale",
-"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61764",
-"loc": "Langenhagen, Germany",
-"countries": [
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
 "deadline": "",
 "posted": "2026-08-01",
 "src": "Commerzbank#0",
@@ -7499,30 +7431,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"300a57f387fc": {
-"id": "300a57f387fc",
-"firm": "Flow Traders",
-"ft": "prop",
-"title": "PhD Graduate Quantitative Researcher",
-"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8156203",
-"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "phd",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Trading"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-08-25",
-"src": "Flow Traders#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
 "4d859ade53e5": {
 "id": "4d859ade53e5",
 "firm": "Flow Traders",
@@ -7543,6 +7451,30 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-09-18",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18"
+},
+"300a57f387fc": {
+"id": "300a57f387fc",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "PhD Graduate Quantitative Researcher",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8156203",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "phd",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-25",
 "src": "Flow Traders#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
@@ -9555,13 +9487,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"36d3bd79406a": {
-"id": "36d3bd79406a",
+"96923c70fe0d": {
+"id": "96923c70fe0d",
 "firm": "Intesa Sanpaolo",
 "ft": "bank",
-"title": "Rendicontazione ALM - Stage extra curricolare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/",
-"loc": "Milano, IT",
+"title": "Anti Financial Crime - Stage extracurricolare",
+"url": "https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/",
+"loc": "Torino/Milano, IT",
 "countries": [
 "Italy"
 ],
@@ -9578,13 +9510,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"96923c70fe0d": {
-"id": "96923c70fe0d",
+"36d3bd79406a": {
+"id": "36d3bd79406a",
 "firm": "Intesa Sanpaolo",
 "ft": "bank",
-"title": "Anti Financial Crime - Stage extracurricolare",
-"url": "https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/",
-"loc": "Torino/Milano, IT",
+"title": "Rendicontazione ALM - Stage extra curricolare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/",
+"loc": "Milano, IT",
 "countries": [
 "Italy"
 ],
@@ -9740,17 +9672,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"147cb58d9acd": {
-"id": "147cb58d9acd",
+"8a18ddcc2dab": {
+"id": "8a18ddcc2dab",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Hardware Engineer (FPGA/ASIC)",
-"url": "https://www.janestreet.com/join-jane-street/position/8651323002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8651405002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9763,17 +9695,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"8a18ddcc2dab": {
-"id": "8a18ddcc2dab",
+"147cb58d9acd": {
+"id": "147cb58d9acd",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Hardware Engineer (FPGA/ASIC)",
-"url": "https://www.janestreet.com/join-jane-street/position/8651405002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8651323002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9931,17 +9863,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"ed56d4929171": {
-"id": "ed56d4929171",
+"1c7b03affa1c": {
+"id": "1c7b03affa1c",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Quantitative Researcher",
-"url": "https://www.janestreet.com/join-jane-street/position/8474416002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8600948002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Quant",
 "tags": [
 "Quant",
@@ -9956,17 +9888,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"1c7b03affa1c": {
-"id": "1c7b03affa1c",
+"ed56d4929171": {
+"id": "ed56d4929171",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Quantitative Researcher",
-"url": "https://www.janestreet.com/join-jane-street/position/8600948002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8474416002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Quant",
 "tags": [
 "Quant",
@@ -10054,17 +9986,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"8bc8c146806a": {
-"id": "8bc8c146806a",
+"a371ec9cd3f8": {
+"id": "a371ec9cd3f8",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Software Engineer",
-"url": "https://www.janestreet.com/join-jane-street/position/8589868002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8647260002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -10077,17 +10009,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"a371ec9cd3f8": {
-"id": "a371ec9cd3f8",
+"8bc8c146806a": {
+"id": "8bc8c146806a",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Software Engineer",
-"url": "https://www.janestreet.com/join-jane-street/position/8647260002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8589868002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -11475,6 +11407,30 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
+"79ced4c695ce": {
+"id": "79ced4c695ce",
+"firm": "Optiver",
+"ft": "prop",
+"title": "Graduate ASIC Physical Design Engineer",
+"url": "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002",
+"loc": "Amsterdam; Amsterdam, North Holland, Netherlands; London",
+"countries": [
+"United Kingdom",
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-18",
+"src": "Optiver#0",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-18"
+},
 "b323870d9fd2": {
 "id": "b323870d9fd2",
 "firm": "Optiver",
@@ -12373,29 +12329,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
 },
-"5a0e8de7d13d": {
-"id": "5a0e8de7d13d",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Front Office credit analyst - Internship",
-"url": "https://careersemea.smbcgroup.com/job/Paris-Front-Office-credit-analyst-Internship-75008/1440687133/",
-"loc": "Paris, FR, 75008;   Paris, FR, 75008 Paris, FR, 75008",
-"countries": [
-"France"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
 "4e0485bc1109": {
 "id": "4e0485bc1109",
 "firm": "SMBC",
@@ -12410,6 +12343,29 @@
 "fn": "Other",
 "tags": [
 "Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18"
+},
+"5a0e8de7d13d": {
+"id": "5a0e8de7d13d",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Front Office credit analyst - Internship",
+"url": "https://careersemea.smbcgroup.com/job/Paris-Front-Office-credit-analyst-Internship-75008/1440687133/",
+"loc": "Paris, FR, 75008;   Paris, FR, 75008 Paris, FR, 75008",
+"countries": [
+"France"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
 ],
 "start": "",
 "ty": "",
@@ -12717,31 +12673,6 @@
 "ty": "",
 "deadline": "",
 "posted": "2024-08-08",
-"src": "Squarepoint Capital#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
-"10157d7a6c80": {
-"id": "10157d7a6c80",
-"firm": "Squarepoint Capital",
-"ft": "prop",
-"title": "Intern Quant Researcher",
-"url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
-"loc": "London, Paris, New York, Singapore, Hong Kong; London; London, United Kingdom",
-"countries": [
-"United Kingdom",
-"France"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2023-07-06",
 "src": "Squarepoint Capital#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18"
@@ -13104,29 +13035,6 @@
 "posted": "2025-06-25",
 "src": "Tower Research Capital#0",
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-18"
-},
-"bff1ded30d4a": {
-"id": "bff1ded30d4a",
-"firm": "UniCredit",
-"ft": "bank",
-"title": "Curricular Internship - Area Corporate Roma Sud Ovest",
-"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Curricular-Internship-Area-Corporate-Roma-Sud-Ovest/124598",
-"loc": "Curricular Internship Area Corporate Roma Sud Ovest",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "UniCredit#0",
-"first_seen": "2026-12-17",
 "last_seen": "2026-12-18"
 },
 "55da2733947b": {
@@ -16360,6 +16268,176 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-16",
 "stale": true
+},
+"fc363232717f": {
+"id": "fc363232717f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61717",
+"loc": "Gera, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
+},
+"30e6c3b30e30": {
+"id": "30e6c3b30e30",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61702",
+"loc": "Chemnitz, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
+},
+"3367a848eb1f": {
+"id": "3367a848eb1f",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61760",
+"loc": "Elmshorn, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
+},
+"6e2d9a1bbc38": {
+"id": "6e2d9a1bbc38",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61768",
+"loc": "Norderstedt, Germany",
+"countries": [
+"Germany"
+],
+"type": "apprenticeship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
+},
+"8f99358df225": {
+"id": "8f99358df225",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Schülerpraktikant / Schülerpraktikantin in der Filiale",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=61764",
+"loc": "Langenhagen, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-08-01",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
+},
+"10157d7a6c80": {
+"id": "10157d7a6c80",
+"firm": "Squarepoint Capital",
+"ft": "prop",
+"title": "Intern Quant Researcher",
+"url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
+"loc": "London, Paris, New York, Singapore, Hong Kong; London; London, United Kingdom",
+"countries": [
+"United Kingdom",
+"France"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2023-07-06",
+"src": "Squarepoint Capital#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
+},
+"bff1ded30d4a": {
+"id": "bff1ded30d4a",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Curricular Internship - Area Corporate Roma Sud Ovest",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Curricular-Internship-Area-Corporate-Roma-Sud-Ovest/124598",
+"loc": "Curricular Internship Area Corporate Roma Sud Ovest",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-18",
+"closed": "2026-12-18"
 },
 "f68f47a93ae6": {
 "id": "f68f47a93ae6",
