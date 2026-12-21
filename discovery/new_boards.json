@@ -3,7 +3,7 @@
   "firm": "Belvedere Trading",
   "adapter": "lever",
   "token": "belvederetrading",
-  "jobs": 10,
+  "jobs": 8,
   "url": "https://api.lever.co/v0/postings/belvederetrading?mode=json"
  },
  {
@@ -31,7 +31,7 @@
   "firm": "Fulcrum",
   "adapter": "ashby",
   "token": "fulcrum",
-  "jobs": 11,
+  "jobs": 8,
   "url": "https://api.ashbyhq.com/posting-api/job-board/fulcrum"
  },
  {
@@ -45,14 +45,14 @@
   "firm": "Jane Street",
   "adapter": "greenhouse",
   "token": "janestreet",
-  "jobs": 218,
+  "jobs": 214,
   "url": "https://boards-api.greenhouse.io/v1/boards/janestreet/jobs"
  },
  {
   "firm": "Graviton",
   "adapter": "greenhouse",
   "token": "gravitonresearchcapital",
-  "jobs": 22,
+  "jobs": 19,
   "url": "https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs"
  }
 ]

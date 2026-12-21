@@ -24,14 +24,14 @@
   "firm": "Belvedere Trading",
   "adapter": "lever",
   "token": "belvederetrading",
-  "jobs": 10,
+  "jobs": 8,
   "url": "https://api.lever.co/v0/postings/belvederetrading?mode=json"
  },
  {
   "firm": "Geneva Trading",
   "adapter": "greenhouse",
   "token": "genevatrading",
-  "jobs": 10,
+  "jobs": 8,
   "url": "https://boards-api.greenhouse.io/v1/boards/genevatrading/jobs"
  },
  {
@@ -66,7 +66,7 @@
   "firm": "Fulcrum",
   "adapter": "ashby",
   "token": "fulcrum",
-  "jobs": 11,
+  "jobs": 8,
   "url": "https://api.ashbyhq.com/posting-api/job-board/fulcrum"
  },
  {
@@ -87,7 +87,7 @@
   "firm": "Hudson River Trading",
   "adapter": "greenhouse",
   "token": "wehrtyou",
-  "jobs": 82,
+  "jobs": 81,
   "url": "https://boards-api.greenhouse.io/v1/boards/wehrtyou/jobs"
  },
  {
@@ -101,14 +101,14 @@
   "firm": "Qube RT",
   "adapter": "greenhouse",
   "token": "quberesearchandtechnologies",
-  "jobs": 210,
+  "jobs": 208,
   "url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"
  },
  {
   "firm": "Jane Street",
   "adapter": "greenhouse",
   "token": "janestreet",
-  "jobs": 218,
+  "jobs": 214,
   "url": "https://boards-api.greenhouse.io/v1/boards/janestreet/jobs"
  },
  {
@@ -136,28 +136,28 @@
   "firm": "Graviton",
   "adapter": "greenhouse",
   "token": "gravitonresearchcapital",
-  "jobs": 22,
+  "jobs": 19,
   "url": "https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs"
  },
  {
   "firm": "Jump Trading",
   "adapter": "greenhouse",
   "token": "jumptrading",
-  "jobs": 67,
+  "jobs": 57,
   "url": "https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs"
  },
  {
   "firm": "Maven",
   "adapter": "greenhouse",
   "token": "mavensecuritiesholdingltd",
-  "jobs": 34,
+  "jobs": 35,
   "url": "https://boards-api.greenhouse.io/v1/boards/mavensecuritiesholdingltd/jobs"
  },
  {
   "firm": "Mako",
   "adapter": "greenhouse",
   "token": "mako",
-  "jobs": 3,
+  "jobs": 2,
   "url": "https://boards-api.greenhouse.io/v1/boards/mako/jobs"
  },
  {
@@ -178,28 +178,28 @@
   "firm": "Keyrock",
   "adapter": "ashby",
   "token": "keyrock",
-  "jobs": 14,
+  "jobs": 12,
   "url": "https://api.ashbyhq.com/posting-api/job-board/keyrock"
  },
  {
   "firm": "B2C2",
   "adapter": "greenhouse",
   "token": "b2c2",
-  "jobs": 3,
+  "jobs": 4,
   "url": "https://boards-api.greenhouse.io/v1/boards/b2c2/jobs"
  },
  {
   "firm": "Flow Traders",
   "adapter": "greenhouse",
   "token": "flowtraders",
-  "jobs": 42,
+  "jobs": 41,
   "url": "https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs"
  },
  {
   "firm": "Virtu",
   "adapter": "greenhouse",
   "token": "virtu",
-  "jobs": 38,
+  "jobs": 40,
   "url": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs"
  }
 ]
