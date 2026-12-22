@@ -10,7 +10,6 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-21,Man Group,hedge fund,Technology Graduate Programme – Software Engineer (Python),graduate,Tech,,Sofia,,https://job-boards.eu.greenhouse.io/mangroup/jobs/4978868101
 2026-12-21,J.P. Morgan,bank,2027 Applied Research Internship - Associate Program,internship,Macro & research,2027,"LONDON, United Kingdom; GB",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824
 2026-12-21,ING,bank,Internship - Mechanical Engineering - AI-Ready Data Centre Cooling,internship,Tech,,"Rotterdam, Netherlands",,https://careers.ing.com/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528
-2026-12-21,ING,bank,Internship – Project Management - Sustainability & Circularity | CREFS NL,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-project-management-sustainability-and-circularity-crefs-nl/3121/47967441728
 2026-12-21,ING,bank,Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-robust-and-stable-evidence-retrieval-in-retrieval-augmented-generation/3121/47967441536
 2026-12-21,ING,bank,Internship - Generative AI Product Testing,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-generative-ai-product-testing/3121/47967440576
 2026-12-21,ING,bank,Internship – Financial Risk Capital and Analysis,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-financial-risk-capital-and-analysis/3121/47967440320
@@ -156,8 +155,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Point72,hedge fund,Quantitative Researcher,graduate,Quant,,"London; UK; England, United Kingdom",,https://boards.greenhouse.io/point72/jobs/7752293002?gh_jid=7752293002
 2026-12-12,Point72,hedge fund,Quantitative Researcher - Intern,internship,Quant,,"London, Paris, Hong Kong, Tokyo; France; Paris, Paris, France",,https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002
 2026-12-12,Optiver,prop,FPGA Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam",,https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002
-2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam; London",,https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002
 2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",,https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002
+2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam; London",,https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002
 2026-12-12,Nomura,bank,2027 - Discover Nomura Programme - Insight Programme,insight,Other,2027,London,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB
 2026-12-12,Nomura,bank,2027 - Investment Banking Off Cycle Internship – Paris (January start),internship,Other,2027,Paris,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1429-2027-Investment-Banking-Off-Cycle-Internship-Paris-January-start/en-GB
 2026-12-12,Nomura,bank,2027 - Working Student Internal Audit - Frankfurt,internship,Other,2027,Frankfurt,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1583-2027-Working-Student-Internal-Audit-Frankfurt/en-GB
@@ -383,15 +382,15 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,GSA Capital,hedge fund,Software Developer - Intern,internship,Tech,,"London; London, Greater London, England, United Kingdom",,https://job-boards.greenhouse.io/gsacapital/jobs/8570668002
 2026-12-12,GSA Capital,hedge fund,Women in Trading & Technology Insight Programme - 2027,insight,Tech,2027,"London; London, Greater London, England, United Kingdom",rolling,https://job-boards.greenhouse.io/gsacapital/jobs/8518528002
 2026-12-12,G-Research,prop,Infrastructure Software Engineering Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/
+2026-12-12,G-Research,prop,Data Science Internship,internship,Quant,,London,,https://www.gresearch.com/vacancies/data-science-internship/
 2026-12-12,G-Research,prop,Machine Learning Research Internship,internship,Quant,,London,,https://www.gresearch.com/vacancies/machine-learning-research-internship/
 2026-12-12,G-Research,prop,Natural Language Processing Internship,internship,Other,,London,,https://www.gresearch.com/vacancies/natural-language-processing-internship/
 2026-12-12,G-Research,prop,Quant Research Internship,internship,Quant,,London,,https://www.gresearch.com/vacancies/quant-research-internship/
-2026-12-12,G-Research,prop,Data Science Internship,internship,Quant,,London,,https://www.gresearch.com/vacancies/data-science-internship/
 2026-12-12,G-Research,prop,Machine Learning Engineer Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/machine-learning-engineer-intern/
 2026-12-12,G-Research,prop,Graduate Machine Learning Engineer,graduate,Tech,,London,,https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/
 2026-12-12,G-Research,prop,Software Engineering Internship,internship,Tech,,London,,https://www.gresearch.com/vacancies/software-engineering-intern/
-2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8278361
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7862011
+2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8278361
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7770955
 2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8213037
 2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8156203
@@ -447,8 +446,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,DRW,prop,Quantitative Research Intern,internship,Quant,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7957756
 2026-12-12,DRW,prop,Quantitative Trading Analyst Intern,internship,Trading,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7957243
 2026-12-12,DRW,prop,Software Developer,graduate,Tech,2026,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/8007851
-2026-12-12,DRW,prop,Software Developer Intern,internship,Tech,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7942281
 2026-12-12,DRW,prop,Software Developer Intern,internship,Tech,,"Amsterdam; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/drweng/jobs/8020364
+2026-12-12,DRW,prop,Software Developer Intern,internship,Tech,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7942281
 2026-12-12,DRW,prop,Software Engineer (Commodities Data Team),graduate,Tech,2026,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/8124601
 2026-12-12,Commerzbank,bank,Ausbildung Bankkauffrau / Bankkaufmann im Privat- und Unternehmerkundengeschäft 2027,apprenticeship,Other,2027,"Erfurt, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=61712
 2026-12-12,Commerzbank,bank,Trainee im Bereich Firmenkunden Lending - Financial Engineering,graduate,Tech,,"Berlin, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63349
@@ -664,9 +663,9 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Capula,hedge fund,Quantitative Strategist (PhD),phd,Quant,,"London, United Kingdom",,https://apply.workable.com/j/9582487D5F
 2026-12-12,Capstone Investment Advisors,hedge fund,Summer 2027 - Tech Enterprise Internship,internship,Other,2027,"London; London, England, United Kingdom",,https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8888090002
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program – QIS, London",internship,Other,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101633/2027-Summer-Internship-Program-QIS-London
+2026-12-12,Brevan Howard,hedge fund,3 – 6 Month Off Cycle Internship,internship,Other,,"Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program - AI & Quantitative Analyst, London",internship,Quant,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101605/2027-Summer-Internship-Program-AI-Quantitative-Analyst-London
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program – Trading, London",internship,Trading,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101584/2027-Summer-Internship-Program-Trading-London
-2026-12-12,Brevan Howard,hedge fund,3 – 6 Month Off Cycle Internship,internship,Other,,"Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship
 2026-12-12,BlackRock,asset manager,2027 Full-Time Analyst Program - EMEA,graduate,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-full-time-analyst-program-emea/45831/97150826656
 2026-12-12,BlackRock,asset manager,2027 Summer Internship Program - EMEA,internship,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672
 2026-12-12,BlackRock,asset manager,2027 Placement Program - EMEA,internship,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-placement-program-emea/45831/97150826704
