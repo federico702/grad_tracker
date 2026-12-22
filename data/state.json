@@ -162,30 +162,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
-"63cdfc766def": {
-"id": "63cdfc766def",
-"firm": "Brevan Howard",
-"ft": "hedge fund",
-"title": "3 – 6 Month Off Cycle Internship",
-"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
-"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
-"countries": [
-"Switzerland",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-15",
-"src": "Brevan Howard#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
 "1e265117b6cb": {
 "id": "1e265117b6cb",
 "firm": "Brevan Howard",
@@ -228,6 +204,30 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-09-07",
+"src": "Brevan Howard#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22"
+},
+"63cdfc766def": {
+"id": "63cdfc766def",
+"firm": "Brevan Howard",
+"ft": "hedge fund",
+"title": "3 – 6 Month Off Cycle Internship",
+"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
+"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
+"countries": [
+"Switzerland",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-15",
 "src": "Brevan Howard#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
@@ -5602,15 +5602,15 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
-"285379fa6ba1": {
-"id": "285379fa6ba1",
+"6f605807f5ae": {
+"id": "6f605807f5ae",
 "firm": "DRW",
 "ft": "prop",
 "title": "Software Developer Intern",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
-"loc": "Amsterdam; Amsterdam, Noord-Holland, Netherlands",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+"loc": "London; London, United Kingdom",
 "countries": [
-"Netherlands"
+"United Kingdom"
 ],
 "type": "internship",
 "fn": "Tech",
@@ -5625,15 +5625,15 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
-"6f605807f5ae": {
-"id": "6f605807f5ae",
+"285379fa6ba1": {
+"id": "285379fa6ba1",
 "firm": "DRW",
 "ft": "prop",
 "title": "Software Developer Intern",
-"url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
-"loc": "London; London, United Kingdom",
+"url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
+"loc": "Amsterdam; Amsterdam, Noord-Holland, Netherlands",
 "countries": [
-"United Kingdom"
+"Netherlands"
 ],
 "type": "internship",
 "fn": "Tech",
@@ -6948,29 +6948,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
-"cc39d0028bbe": {
-"id": "cc39d0028bbe",
-"firm": "Flow Traders",
-"ft": "prop",
-"title": "Digital Assets Trader",
-"url": "https://job-boards.greenhouse.io/flowtraders/jobs/7862011",
-"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "graduate",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-04-28",
-"src": "Flow Traders#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
 "47ff22763e6f": {
 "id": "47ff22763e6f",
 "firm": "Flow Traders",
@@ -6990,6 +6967,29 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-10-13",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22"
+},
+"cc39d0028bbe": {
+"id": "cc39d0028bbe",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "Digital Assets Trader",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/7862011",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "graduate",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-04-28",
 "src": "Flow Traders#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
@@ -7898,29 +7898,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
-"ba25b8adeadd": {
-"id": "ba25b8adeadd",
-"firm": "ING",
-"ft": "bank",
-"title": "Internship - Financial Controller",
-"url": "https://careers.ing.com/en/job/luxembourg/internship-financial-controller/3121/45697254464",
-"loc": "Luxembourg, Luxembourg",
-"countries": [
-"Luxembourg"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "ING#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
 "9e2bdafdef32": {
 "id": "9e2bdafdef32",
 "firm": "ING",
@@ -8073,30 +8050,6 @@
 "fn": "Other",
 "tags": [
 "Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "ING#0",
-"first_seen": "2026-12-19",
-"last_seen": "2026-12-22"
-},
-"d04dc985205f": {
-"id": "d04dc985205f",
-"firm": "ING",
-"ft": "bank",
-"title": "MSc Internship Financial Markets | Quantitative Analytics",
-"url": "https://careers.ing.com/en/job/amsterdam/msc-internship-financial-markets-quantitative-analytics/3121/47885142272",
-"loc": "Amsterdam, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading",
-"Quant"
 ],
 "start": "",
 "ty": "",
@@ -8277,29 +8230,6 @@
 "loc": "Frankfurt am Main, Germany",
 "countries": [
 "Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "ING#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"33a79c876b90": {
-"id": "33a79c876b90",
-"firm": "ING",
-"ft": "bank",
-"title": "Creative Videographer Internship",
-"url": "https://careers.ing.com/en/job/amsterdam/creative-videographer-internship/3121/47261425280",
-"loc": "Amsterdam, Netherlands",
-"countries": [
-"Netherlands"
 ],
 "type": "internship",
 "fn": "Other",
@@ -8636,29 +8566,6 @@
 "first_seen": "2026-12-21",
 "last_seen": "2026-12-22"
 },
-"f134c353c5ee": {
-"id": "f134c353c5ee",
-"firm": "ING",
-"ft": "bank",
-"title": "WB Client Services – Account Manager Intern – Wholesale Banking Operations (COO)",
-"url": "https://careers.ing.com/en/job/luxembourg/wb-client-services-account-manager-intern-wholesale-banking-operations-coo/3121/43096068608",
-"loc": "Luxembourg, Luxembourg",
-"countries": [
-"Luxembourg"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "ING#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
 "68d9c7345622": {
 "id": "68d9c7345622",
 "firm": "ING",
@@ -8863,375 +8770,6 @@
 "deadline": "",
 "posted": "",
 "src": "ING#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"014661dfd055": {
-"id": "014661dfd055",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Industry Business Analyst - Stage extracurriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Industry-Business-Analyst-Stage-extracurriculare/1457577333/",
-"loc": "Milano, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"75b29843bc02": {
-"id": "75b29843bc02",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior System Engineer - Progettazione e Governance Soluzioni Contact Center",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Bologna-Junior-System-Engineer-Progettazione-e-Governance-Soluzioni-Contact-Center/1459638933/",
-"loc": "Milano - Bologna, IT",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-22",
-"last_seen": "2026-12-22"
-},
-"2f9ac4f4eabe": {
-"id": "2f9ac4f4eabe",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
-"loc": "Milano/Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Trading",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a87749d498dc": {
-"id": "a87749d498dc",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Accounting & Operations Internship",
-"url": "https://jobs.intesasanpaolo.com/job/Frankfurt-Accounting-&-Operations-Internship/1458044833/",
-"loc": "Frankfurt, DE; Frankfurt Accounting & Operations Internship 1458044833 ",
-"countries": [
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"006d550bf726": {
-"id": "006d550bf726",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Audit AI, Digital Innovation & Training - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/MilanoTorinoBresciaBologna-Audit-AI%2C-Digital-Innovation-&-Training-Stage-extra-curriculare/1434986533/",
-"loc": "Milano/Torino/Brescia/Bologna, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"cded857fab19": {
-"id": "cded857fab19",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Financial Sanctions - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano%2C-Torino-Financial-Sanctions-Stage-extra-curriculare/1460564733/",
-"loc": "Milano, Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"655bc06ba38f": {
-"id": "655bc06ba38f",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Affari-Legali-Contenzioso-e-Contrattualistica-Stage-Extracurriculare/1449952033/",
-"loc": "Milano, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e2af537198b8": {
-"id": "e2af537198b8",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior AI & Automation Engineer",
-"url": "https://jobs.intesasanpaolo.com/job/Torino-Junior-AI-&-Automation-Engineer/1467715033/",
-"loc": "Torino, IT; Torino Junior AI & Automation Engineer 1467715033 ",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-18",
-"last_seen": "2026-12-22"
-},
-"e2495742ebb7": {
-"id": "e2495742ebb7",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "AI & Data Junior",
-"url": "https://jobs.intesasanpaolo.com/job/Torino%2C-Brescia%2C-Bergamo-AI-&-Data-Junior/1464593833/",
-"loc": "Torino, Brescia, Bergamo, IT; Torino%2C Brescia%2C Bergamo AI & Data Junior 1464593833 ",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"36d3bd79406a": {
-"id": "36d3bd79406a",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Rendicontazione ALM - Stage extra curricolare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/",
-"loc": "Milano, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"96923c70fe0d": {
-"id": "96923c70fe0d",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Anti Financial Crime - Stage extracurricolare",
-"url": "https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/",
-"loc": "Torino/Milano, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"489c4fa5c92c": {
-"id": "489c4fa5c92c",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "AI-Augmented Developer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
-"loc": "Milano - Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"179e638402c2": {
-"id": "179e638402c2",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "AI Prompt Engineer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
-"loc": "Milano - Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0756f55c667c": {
-"id": "0756f55c667c",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior Business Analyst - Finance & Esg",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Junior-Business-Analyst-Finance-&-Esg/1467829633/",
-"loc": "Milano - Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-18",
-"last_seen": "2026-12-22"
-},
-"abd2558ed757": {
-"id": "abd2558ed757",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior Business Analyst",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Junior-Business-Analyst/1466222733/",
-"loc": "Milano - Torino, IT; Milano Torino Junior Business Analyst 1466222733 ",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-15",
-"last_seen": "2026-12-22"
-},
-"fa976ac6c5d2": {
-"id": "fa976ac6c5d2",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior Data Analyst",
-"url": "https://jobs.intesasanpaolo.com/job/Torino-Milano-Junior-Data-Analyst/1465435533/",
-"loc": "Torino - Milano, IT; Torino Milano Junior Data Analyst 1465435533 ",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
@@ -10574,7 +10112,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10600,7 +10138,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10626,7 +10164,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10652,7 +10190,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10678,7 +10216,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10705,7 +10243,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10731,7 +10269,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-06",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -10757,7 +10295,7 @@
 ],
 "start": "",
 "ty": "",
-"deadline": "2026-12-18",
+"deadline": "2026-12-30",
 "posted": "2026-12-08",
 "src": "Keyrock#0",
 "first_seen": "2026-12-12",
@@ -12032,121 +11570,6 @@
 "first_seen": "2026-12-18",
 "last_seen": "2026-12-22"
 },
-"38e1e7288e81": {
-"id": "38e1e7288e81",
-"firm": "SMBC",
-"ft": "bank",
-"title": "SMBC EMEA: Internship or Working Student (m/f/d)",
-"url": "https://careersemea.smbcgroup.com/job/Milan-SMBC-EMEA-Internship-or-Working-Student-%28mfd%29-20121/1367411333/",
-"loc": "Milan, IT, 20121;   Milan, IT, 20121 Milan, IT, 20121",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"17dc399356bd": {
-"id": "17dc399356bd",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Student Intern | Corporate and Investment Banking (1 year tenure) (m/w/d)",
-"url": "https://careersemea.smbcgroup.com/job/Prague-Student-Intern-Corporate-and-Investment-Banking-%281-year-tenure%29-%28mwd%29-108-186-00/1456116633/",
-"loc": "Prague, 108, CZ, 186 00;   Prague, 108, CZ, 186 00 Prague, 108, CZ, 186 00",
-"countries": [
-"Czechia"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"616e69a6b4f2": {
-"id": "616e69a6b4f2",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Structured Finance Intern (m/f/d)",
-"url": "https://careersemea.smbcgroup.com/job/Madrid-Structured-Finance-Intern-%28mfd%29-28020/1454324833/",
-"loc": "Madrid, ES, 28020;   Madrid, ES, 28020 Madrid, ES, 28020; Madrid Structured Finance Intern %28mfd%29 28020 1454324833 ",
-"countries": [
-"Spain"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Trading"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"25e502fdf04e": {
-"id": "25e502fdf04e",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Internship - Corporate and Investment Banking (m/w/d)",
-"url": "https://careersemea.smbcgroup.com/job/Frankfurt-Internship-Corporate-and-Investment-Banking-%28mwd%29-HE-60311/1453713033/",
-"loc": "Frankfurt, HE, DE, 60311;   Frankfurt, HE, DE, 60311 Frankfurt, HE, DE, 60311",
-"countries": [
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a7e232e90dcd": {
-"id": "a7e232e90dcd",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Global Financial Institutions Group - Internship",
-"url": "https://careersemea.smbcgroup.com/job/Paris-Global-Financial-Institutions-Group-Internship-J-75008/1443114233/",
-"loc": "Paris, J, FR, 75008;   Paris, J, FR, 75008 Paris, J, FR, 75008",
-"countries": [
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
 "f169f62eb0c1": {
 "id": "f169f62eb0c1",
 "firm": "Schroders",
@@ -12271,29 +11694,6 @@
 "loc": "Paris, Ile-de-France, France",
 "countries": [
 "France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-09-18",
-"src": "Schroders#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"dc196cb70187": {
-"id": "dc196cb70187",
-"firm": "Schroders",
-"ft": "asset manager",
-"title": "Internship: Marketing - 12 months (January - December 2027)",
-"url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2011",
-"loc": "Zurich, Switzerland",
-"countries": [
-"Switzerland"
 ],
 "type": "internship",
 "fn": "Other",
@@ -12901,6 +12301,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
 },
+"e519eb085c51": {
+"id": "e519eb085c51",
+"firm": "UniCredit",
+"ft": "bank",
+"title": "Internship - Client Solutions - Group Advisory & Financing Solutions - Milan",
+"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Internship-Client-Solutions-Group-Advisory-Financing-Solutions-Milan/114524",
+"loc": "Milan",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "UniCredit#0",
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "5d69f7914e47": {
 "id": "5d69f7914e47",
 "firm": "UniCredit",
@@ -13108,6 +12531,511 @@
 "src": "Winton#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-22"
+},
+"014661dfd055": {
+"id": "014661dfd055",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Industry Business Analyst - Stage extracurriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Industry-Business-Analyst-Stage-extracurriculare/1457577333/",
+"loc": "Milano, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"75b29843bc02": {
+"id": "75b29843bc02",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Junior System Engineer - Progettazione e Governance Soluzioni Contact Center",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Bologna-Junior-System-Engineer-Progettazione-e-Governance-Soluzioni-Contact-Center/1459638933/",
+"loc": "Milano - Bologna, IT",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-22",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"2f9ac4f4eabe": {
+"id": "2f9ac4f4eabe",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
+"loc": "Milano/Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"a87749d498dc": {
+"id": "a87749d498dc",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Accounting & Operations Internship",
+"url": "https://jobs.intesasanpaolo.com/job/Frankfurt-Accounting-&-Operations-Internship/1458044833/",
+"loc": "Frankfurt, DE; Frankfurt Accounting & Operations Internship 1458044833 ",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"006d550bf726": {
+"id": "006d550bf726",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Audit AI, Digital Innovation & Training - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/MilanoTorinoBresciaBologna-Audit-AI%2C-Digital-Innovation-&-Training-Stage-extra-curriculare/1434986533/",
+"loc": "Milano/Torino/Brescia/Bologna, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"cded857fab19": {
+"id": "cded857fab19",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Financial Sanctions - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano%2C-Torino-Financial-Sanctions-Stage-extra-curriculare/1460564733/",
+"loc": "Milano, Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"655bc06ba38f": {
+"id": "655bc06ba38f",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Affari-Legali-Contenzioso-e-Contrattualistica-Stage-Extracurriculare/1449952033/",
+"loc": "Milano, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"e2af537198b8": {
+"id": "e2af537198b8",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Junior AI & Automation Engineer",
+"url": "https://jobs.intesasanpaolo.com/job/Torino-Junior-AI-&-Automation-Engineer/1467715033/",
+"loc": "Torino, IT; Torino Junior AI & Automation Engineer 1467715033 ",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"e2495742ebb7": {
+"id": "e2495742ebb7",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "AI & Data Junior",
+"url": "https://jobs.intesasanpaolo.com/job/Torino%2C-Brescia%2C-Bergamo-AI-&-Data-Junior/1464593833/",
+"loc": "Torino, Brescia, Bergamo, IT; Torino%2C Brescia%2C Bergamo AI & Data Junior 1464593833 ",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"36d3bd79406a": {
+"id": "36d3bd79406a",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Rendicontazione ALM - Stage extra curricolare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/",
+"loc": "Milano, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"96923c70fe0d": {
+"id": "96923c70fe0d",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Anti Financial Crime - Stage extracurricolare",
+"url": "https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/",
+"loc": "Torino/Milano, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"489c4fa5c92c": {
+"id": "489c4fa5c92c",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "AI-Augmented Developer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
+"loc": "Milano - Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"179e638402c2": {
+"id": "179e638402c2",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "AI Prompt Engineer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
+"loc": "Milano - Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"0756f55c667c": {
+"id": "0756f55c667c",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Junior Business Analyst - Finance & Esg",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Junior-Business-Analyst-Finance-&-Esg/1467829633/",
+"loc": "Milano - Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"abd2558ed757": {
+"id": "abd2558ed757",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Junior Business Analyst",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Junior-Business-Analyst/1466222733/",
+"loc": "Milano - Torino, IT; Milano Torino Junior Business Analyst 1466222733 ",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-15",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"fa976ac6c5d2": {
+"id": "fa976ac6c5d2",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "Junior Data Analyst",
+"url": "https://jobs.intesasanpaolo.com/job/Torino-Milano-Junior-Data-Analyst/1465435533/",
+"loc": "Torino - Milano, IT; Torino Milano Junior Data Analyst 1465435533 ",
+"countries": [
+"Italy"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"38e1e7288e81": {
+"id": "38e1e7288e81",
+"firm": "SMBC",
+"ft": "bank",
+"title": "SMBC EMEA: Internship or Working Student (m/f/d)",
+"url": "https://careersemea.smbcgroup.com/job/Milan-SMBC-EMEA-Internship-or-Working-Student-%28mfd%29-20121/1367411333/",
+"loc": "Milan, IT, 20121;   Milan, IT, 20121 Milan, IT, 20121",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"17dc399356bd": {
+"id": "17dc399356bd",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Student Intern | Corporate and Investment Banking (1 year tenure) (m/w/d)",
+"url": "https://careersemea.smbcgroup.com/job/Prague-Student-Intern-Corporate-and-Investment-Banking-%281-year-tenure%29-%28mwd%29-108-186-00/1456116633/",
+"loc": "Prague, 108, CZ, 186 00;   Prague, 108, CZ, 186 00 Prague, 108, CZ, 186 00",
+"countries": [
+"Czechia"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"616e69a6b4f2": {
+"id": "616e69a6b4f2",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Structured Finance Intern (m/f/d)",
+"url": "https://careersemea.smbcgroup.com/job/Madrid-Structured-Finance-Intern-%28mfd%29-28020/1454324833/",
+"loc": "Madrid, ES, 28020;   Madrid, ES, 28020 Madrid, ES, 28020; Madrid Structured Finance Intern %28mfd%29 28020 1454324833 ",
+"countries": [
+"Spain"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"25e502fdf04e": {
+"id": "25e502fdf04e",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Internship - Corporate and Investment Banking (m/w/d)",
+"url": "https://careersemea.smbcgroup.com/job/Frankfurt-Internship-Corporate-and-Investment-Banking-%28mwd%29-HE-60311/1453713033/",
+"loc": "Frankfurt, HE, DE, 60311;   Frankfurt, HE, DE, 60311 Frankfurt, HE, DE, 60311",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
+},
+"a7e232e90dcd": {
+"id": "a7e232e90dcd",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Global Financial Institutions Group - Internship",
+"url": "https://careersemea.smbcgroup.com/job/Paris-Global-Financial-Institutions-Group-Internship-J-75008/1443114233/",
+"loc": "Paris, J, FR, 75008;   Paris, J, FR, 75008 Paris, J, FR, 75008",
+"countries": [
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"stale": true
 },
 "880036aa6708": {
 "id": "880036aa6708",
@@ -15826,6 +15754,127 @@
 "last_seen": "2026-12-17",
 "stale": true
 },
+"ba25b8adeadd": {
+"id": "ba25b8adeadd",
+"firm": "ING",
+"ft": "bank",
+"title": "Internship - Financial Controller",
+"url": "https://careers.ing.com/en/job/luxembourg/internship-financial-controller/3121/45697254464",
+"loc": "Luxembourg, Luxembourg",
+"countries": [
+"Luxembourg"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ING#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"closed": "2026-12-22"
+},
+"d04dc985205f": {
+"id": "d04dc985205f",
+"firm": "ING",
+"ft": "bank",
+"title": "MSc Internship Financial Markets | Quantitative Analytics",
+"url": "https://careers.ing.com/en/job/amsterdam/msc-internship-financial-markets-quantitative-analytics/3121/47885142272",
+"loc": "Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ING#0",
+"first_seen": "2026-12-19",
+"last_seen": "2026-12-22",
+"closed": "2026-12-22"
+},
+"33a79c876b90": {
+"id": "33a79c876b90",
+"firm": "ING",
+"ft": "bank",
+"title": "Creative Videographer Internship",
+"url": "https://careers.ing.com/en/job/amsterdam/creative-videographer-internship/3121/47261425280",
+"loc": "Amsterdam, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ING#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"closed": "2026-12-22"
+},
+"f134c353c5ee": {
+"id": "f134c353c5ee",
+"firm": "ING",
+"ft": "bank",
+"title": "WB Client Services – Account Manager Intern – Wholesale Banking Operations (COO)",
+"url": "https://careers.ing.com/en/job/luxembourg/wb-client-services-account-manager-intern-wholesale-banking-operations-coo/3121/43096068608",
+"loc": "Luxembourg, Luxembourg",
+"countries": [
+"Luxembourg"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "ING#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"closed": "2026-12-22"
+},
+"dc196cb70187": {
+"id": "dc196cb70187",
+"firm": "Schroders",
+"ft": "asset manager",
+"title": "Internship: Marketing - 12 months (January - December 2027)",
+"url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2011",
+"loc": "Zurich, Switzerland",
+"countries": [
+"Switzerland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-18",
+"src": "Schroders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-22",
+"closed": "2026-12-22"
+},
 "73593340cd28": {
 "id": "73593340cd28",
 "firm": "AQR",
@@ -16929,30 +16978,6 @@
 "deadline": "",
 "posted": "2026-08-17",
 "src": "Optiver#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-18",
-"closed": "2026-12-18"
-},
-"e519eb085c51": {
-"id": "e519eb085c51",
-"firm": "UniCredit",
-"ft": "bank",
-"title": "Internship - Client Solutions - Group Advisory & Financing Solutions - Milan",
-"url": "https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Internship-Client-Solutions-Group-Advisory-Financing-Solutions-Milan/114524",
-"loc": "Milan",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "UniCredit#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-18",
 "closed": "2026-12-18"
