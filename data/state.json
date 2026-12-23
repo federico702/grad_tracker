@@ -162,6 +162,30 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
+"63cdfc766def": {
+"id": "63cdfc766def",
+"firm": "Brevan Howard",
+"ft": "hedge fund",
+"title": "3 – 6 Month Off Cycle Internship",
+"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
+"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
+"countries": [
+"Switzerland",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-15",
+"src": "Brevan Howard#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
 "1e265117b6cb": {
 "id": "1e265117b6cb",
 "firm": "Brevan Howard",
@@ -204,30 +228,6 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-09-07",
-"src": "Brevan Howard#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-23"
-},
-"63cdfc766def": {
-"id": "63cdfc766def",
-"firm": "Brevan Howard",
-"ft": "hedge fund",
-"title": "3 – 6 Month Off Cycle Internship",
-"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
-"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
-"countries": [
-"Switzerland",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-15",
 "src": "Brevan Howard#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
@@ -370,6 +370,52 @@
 "posted": "2024-02-19",
 "src": "Capula#0",
 "first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"da03ae21b6e7": {
+"id": "da03ae21b6e7",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Praktikant*in Financial Reporting - Schwerpunkt Finance Transactions",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63473",
+"loc": "Frankfurt am Main, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-23",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23"
+},
+"8f4713f70b8b": {
+"id": "8f4713f70b8b",
+"firm": "Commerzbank",
+"ft": "bank",
+"title": "Praktikant*in im Bereich Unternehmerkunden Premium",
+"url": "https://jobs.commerzbank.com/index.php?ac=jobad&id=63478",
+"loc": "Stralsund, Germany",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-12-23",
+"src": "Commerzbank#0",
+"first_seen": "2026-12-23",
 "last_seen": "2026-12-23"
 },
 "57d7b83b1f2f": {
@@ -6231,13 +6277,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"bd62818f61e2": {
-"id": "bd62818f61e2",
+"4dfb1867b81e": {
+"id": "4dfb1867b81e",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
-"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
-"loc": "Mehrere Standorte, Deutschland",
+"title": "Das Deutsche Bank Praktikum (d/m/w) im Bereich Government & Public Affairs 2027",
+"url": "https://db.recsolu.com/external/requisitions/OOddtNWUwKpmWbs2tmjgFw",
+"loc": "Frankfurt am Main, Deutschland",
 "countries": [
 "Germany"
 ],
@@ -6254,13 +6300,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"4dfb1867b81e": {
-"id": "4dfb1867b81e",
+"bd62818f61e2": {
+"id": "bd62818f61e2",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) im Bereich Government & Public Affairs 2027",
-"url": "https://db.recsolu.com/external/requisitions/OOddtNWUwKpmWbs2tmjgFw",
-"loc": "Frankfurt am Main, Deutschland",
+"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
+"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
+"loc": "Mehrere Standorte, Deutschland",
 "countries": [
 "Germany"
 ],
@@ -6319,30 +6365,6 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-09-01",
-"src": "Deutsche Bank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-23"
-},
-"4d6ca50d72b0": {
-"id": "4d6ca50d72b0",
-"firm": "Deutsche Bank",
-"ft": "bank",
-"title": "Deutsche Bank Entry-level Programme (f/m/x) Investment Bank: Corporate Finance (M&A/ECM) 2027",
-"url": "https://db.recsolu.com/external/requisitions/pdn-MYEkhYvWbP6OxjbUNQ",
-"loc": "Frankfurt am Main, Deutschland",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research",
-"Trading"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-31",
 "src": "Deutsche Bank#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
@@ -6440,20 +6462,21 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"e9b71191dec7": {
-"id": "e9b71191dec7",
+"4d6ca50d72b0": {
+"id": "4d6ca50d72b0",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Deutsche Bank Graduate Programme (f/m/x) Private Bank 2027",
-"url": "https://db.recsolu.com/external/requisitions/kXALhia5Ew686VIN1sLw8A",
-"loc": "deutschlandweit, Deutschland",
+"title": "Deutsche Bank Entry-level Programme (f/m/x) Investment Bank: Corporate Finance (M&A/ECM) 2027",
+"url": "https://db.recsolu.com/external/requisitions/pdn-MYEkhYvWbP6OxjbUNQ",
+"loc": "Frankfurt am Main, Deutschland",
 "countries": [
 "Germany"
 ],
 "type": "graduate",
 "fn": "Other",
 "tags": [
-"Other"
+"Macro & research",
+"Trading"
 ],
 "start": "2027",
 "ty": "2027",
@@ -6500,6 +6523,29 @@
 "fn": "Tech",
 "tags": [
 "Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-31",
+"src": "Deutsche Bank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e9b71191dec7": {
+"id": "e9b71191dec7",
+"firm": "Deutsche Bank",
+"ft": "bank",
+"title": "Deutsche Bank Graduate Programme (f/m/x) Private Bank 2027",
+"url": "https://db.recsolu.com/external/requisitions/kXALhia5Ew686VIN1sLw8A",
+"loc": "deutschlandweit, Deutschland",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
 ],
 "start": "2027",
 "ty": "2027",
@@ -7089,6 +7135,218 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
+"880036aa6708": {
+"id": "880036aa6708",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Infrastructure Software Engineering Internship",
+"url": "https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Trading",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"ae012deab9c5": {
+"id": "ae012deab9c5",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Data Science Internship",
+"url": "https://www.gresearch.com/vacancies/data-science-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0d89c535ff3d": {
+"id": "0d89c535ff3d",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Machine Learning Research Internship",
+"url": "https://www.gresearch.com/vacancies/machine-learning-research-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"9b647d96cc3f": {
+"id": "9b647d96cc3f",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Natural Language Processing Internship",
+"url": "https://www.gresearch.com/vacancies/natural-language-processing-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"4b3a32a0504e": {
+"id": "4b3a32a0504e",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Quant Research Internship",
+"url": "https://www.gresearch.com/vacancies/quant-research-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Macro & research"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e92d0acc6873": {
+"id": "e92d0acc6873",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Architecture and Innovation Software Engineering Internship",
+"url": "https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-17",
+"last_seen": "2026-12-23"
+},
+"588d66841445": {
+"id": "588d66841445",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Machine Learning Engineer Internship",
+"url": "https://www.gresearch.com/vacancies/machine-learning-engineer-intern/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"bb2accaf11ab": {
+"id": "bb2accaf11ab",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Graduate Machine Learning Engineer",
+"url": "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Quant",
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e3761d66a250": {
+"id": "e3761d66a250",
+"firm": "G-Research",
+"ft": "prop",
+"title": "Software Engineering Internship",
+"url": "https://www.gresearch.com/vacancies/software-engineering-intern/",
+"loc": "London",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "G-Research#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
 "4c36adc495a9": {
 "id": "4c36adc495a9",
 "firm": "GSA Capital",
@@ -7203,6 +7461,1921 @@
 "deadline": "",
 "posted": "2026-09-11",
 "src": "Geneva Trading#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"db583b658201": {
+"id": "db583b658201",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Stockholm | FICC & Equities (Sales & Trading) | Seasonal/OffCycle Internship (August / September) Sweden · Seasonal",
+"url": "https://higher.gs.com/roles/190416",
+"loc": "EMEA; Stockholm",
+"countries": [
+"Europe",
+"Sweden"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-18",
+"last_seen": "2026-12-23"
+},
+"7adf0ee8f8f4": {
+"id": "7adf0ee8f8f4",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Engineering | Apprentice Programme London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/174814",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "apprenticeship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"05f3023bbf80": {
+"id": "05f3023bbf80",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Birmingham | Engineering | Apprentice Programme Birmingham · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/174815",
+"loc": "EMEA; Birmingham",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "apprenticeship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"a3b9bdbef5c1": {
+"id": "a3b9bdbef5c1",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Internal Audit | One Year Work Placement Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/190832",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e2c8630c94e7": {
+"id": "e2c8630c94e7",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Stockholm | Engineering | New Analyst Sweden · Analyst",
+"url": "https://higher.gs.com/roles/170661",
+"loc": "EMEA; Stockholm",
+"countries": [
+"Europe",
+"Sweden"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"d1c3c7919107": {
+"id": "d1c3c7919107",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Geneva | Wealth Management, Private Wealth Management | WMP WMP One Year Work Placement Geneva · Switzerland · Seasonal",
+"url": "https://higher.gs.com/roles/170872",
+"loc": "EMEA; Geneva",
+"countries": [
+"Europe",
+"Switzerland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"a8254776ec7e": {
+"id": "a8254776ec7e",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Asset Management, Private Investing, Private Equity| Seasonal/Off-Cycle London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/174854",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"43adacea555e": {
+"id": "43adacea555e",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Asset Management | Private Credit | Seasonal/Off-Cycle London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/166820",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"bb2484d89b44": {
+"id": "bb2484d89b44",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship United Arab Emirates · Seasonal",
+"url": "https://higher.gs.com/roles/189835",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"c37e365865bf": {
+"id": "c37e365865bf",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | FICC & Equities (Structuring) | Seasonal/Off Cycle Internship London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/189736",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"cf06c371f8bf": {
+"id": "cf06c371f8bf",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Copenhagen | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship Copenhagen · Denmark · Seasonal",
+"url": "https://higher.gs.com/roles/189444",
+"loc": "EMEA; Copenhagen",
+"countries": [
+"Europe",
+"Denmark"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"875e6ef0b763": {
+"id": "875e6ef0b763",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Milan | Investment Banking, Classic | Seasonal/Off Cycle Internship Milan · Italy · Seasonal",
+"url": "https://higher.gs.com/roles/170835",
+"loc": "EMEA; Milan",
+"countries": [
+"Europe",
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"21f3fa15c599": {
+"id": "21f3fa15c599",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Controllers | One Year Work Placement Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/186076",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"bef537db1fd5": {
+"id": "bef537db1fd5",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Birmingham | Legal | New Analyst Birmingham · United Kingdom · Analyst",
+"url": "https://higher.gs.com/roles/172886",
+"loc": "EMEA; Birmingham",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"1052a38311e0": {
+"id": "1052a38311e0",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Global Investment Research | Macro Research, Economics | Seasonal/Off-cycle Internship London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/170880",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"c3023def1037": {
+"id": "c3023def1037",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Investment Banking, Classic | New Analyst Frankfurt · Germany · Analyst",
+"url": "https://higher.gs.com/roles/170907",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"a91fba817451": {
+"id": "a91fba817451",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Compliance | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/185742",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e8a96995105b": {
+"id": "e8a96995105b",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Internal Audit | Off Cycle Internship Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/181883",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e02252e3e6a7": {
+"id": "e02252e3e6a7",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Internal Audit | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/172887",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"697c2f3bb4e2": {
+"id": "697c2f3bb4e2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Corporate Treasury | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/170174",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e2d4eece7f00": {
+"id": "e2d4eece7f00",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Risk | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/170171",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"bd62780efa9e": {
+"id": "bd62780efa9e",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Operations | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170170",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e93311c385f3": {
+"id": "e93311c385f3",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Controllers | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170169",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"585e115b36b1": {
+"id": "585e115b36b1",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Operations | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/170168",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0eb4d5da9fb2": {
+"id": "0eb4d5da9fb2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | The Hague | Operations | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
+"url": "https://higher.gs.com/roles/170167",
+"loc": "EMEA; The Hague",
+"countries": [
+"Europe",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"219911600d9e": {
+"id": "219911600d9e",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | The Hague | Controllers | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
+"url": "https://higher.gs.com/roles/170166",
+"loc": "EMEA; The Hague",
+"countries": [
+"Europe",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0446f3086259": {
+"id": "0446f3086259",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Luxembourg | Operations | Seasonal/Off Cycle Internship Luxembourg · Seasonal",
+"url": "https://higher.gs.com/roles/170164",
+"loc": "EMEA; Luxembourg",
+"countries": [
+"Europe",
+"Luxembourg"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"a65bdecaa1d7": {
+"id": "a65bdecaa1d7",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Office of Regulatory Relations | Summer Analyst London · United Kingdom · Summer Analyst",
+"url": "https://higher.gs.com/roles/170160",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"fa0301ae654c": {
+"id": "fa0301ae654c",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Internal Audit | Seasonal/Off Cycle Internship Warsaw · Poland · Seasonal",
+"url": "https://higher.gs.com/roles/170138",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"2cf1b54fde36": {
+"id": "2cf1b54fde36",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Doha | Operations | Seasonal/Off Cycle Internship Qatar · Seasonal",
+"url": "https://higher.gs.com/roles/184392",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"2236e60f73fb": {
+"id": "2236e60f73fb",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Global Investment Research | Macro Research, Portfolio Strategy | Seasonal/Off-cycle Internship London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/170877",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"4defafc7dbf9": {
+"id": "4defafc7dbf9",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027| EMEA Frankfurt Investment Banking Capital Solutions Group| New Analyst Frankfurt · Germany · Analyst",
+"url": "https://higher.gs.com/roles/187032",
+"loc": "EMEA Frankfurt Investment Banking  Capital Solutions Group; New Analyst Frankfurt · Germany · Analyst",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"51797d72e925": {
+"id": "51797d72e925",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA Paris Investment Banking Capital Solutions Group| New Analyst Paris · France · Analyst",
+"url": "https://higher.gs.com/roles/187033",
+"loc": "EMEA Paris Investment Banking Capital Solutions Group; New Analyst Paris · France · Analyst",
+"countries": [
+"France"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"ccac25554fc5": {
+"id": "ccac25554fc5",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | FICC and Equities (Sales and Trading) Quantitative Strats | Internship London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/175424",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"a67b2f095bec": {
+"id": "a67b2f095bec",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Operations | Seasonal/Off Cycle Internship Warsaw · Poland · Seasonal",
+"url": "https://higher.gs.com/roles/177054",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"09fb52d7b1ff": {
+"id": "09fb52d7b1ff",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Operations | Seasonal/Off Cycle Internship Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/177053",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"f242aa7a41b3": {
+"id": "f242aa7a41b3",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Asset Management, Infrastructure Private Equity | Seasonal/Off-Cycle London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/183954",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Macro & research",
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"b8291543b50f": {
+"id": "b8291543b50f",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Dubai | Asset Management, Client Solutions Group - Third Party Wealth | Seasonal/Off-Cycle United Arab Emirates · Seasonal",
+"url": "https://higher.gs.com/roles/183943",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"1c54022620f3": {
+"id": "1c54022620f3",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA |Frankfurt |Asset Management, Client Solutions Group - Institutional Sales| Seasonal/Off-Cycle (German Speaker) Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/184028",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"3912744e588f": {
+"id": "3912744e588f",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA |Paris |Asset Management, Client Solutions Group - Third Party Wealth| Seasonal/Off-Cycle (French Speaker) Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/184029",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"bd6cbcb79c0e": {
+"id": "bd6cbcb79c0e",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Doha | Asset Management, Alternatives Capital Formation, Client Solutions Group | Seasonal/Off-Cycle Qatar · Analyst",
+"url": "https://higher.gs.com/roles/171030",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"7defa9c292d0": {
+"id": "7defa9c292d0",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2026 | EMEA | Paris | Investment Banking, Capital Solutions Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/150652",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2026",
+"ty": "2026",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"6b79c1a8ae4d": {
+"id": "6b79c1a8ae4d",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2026 | EMEA | Frankfurt | Asset Management, Client Solutions Group / Sales | New Analyst Frankfurt · Germany · Analyst",
+"url": "https://higher.gs.com/roles/150769",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2026",
+"ty": "2026",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"41dd2d042b3c": {
+"id": "41dd2d042b3c",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Amsterdam | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Amsterdam · Netherlands · Seasonal",
+"url": "https://higher.gs.com/roles/171245",
+"loc": "EMEA; Amsterdam",
+"countries": [
+"Europe",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"2228f0d38484": {
+"id": "2228f0d38484",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Asset Management | Real Estate - Alternatives Investing | Seasonal/Off Cycle London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/165357",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"06ff4956db15": {
+"id": "06ff4956db15",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2026 | EMEA | Paris | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship, July - December Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/150792",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2026",
+"ty": "2026",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"3c3dcade22b2": {
+"id": "3c3dcade22b2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Human Capital Management | One Year Work Placement Warsaw · Poland · Seasonal",
+"url": "https://higher.gs.com/roles/170151",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"03618e022a6b": {
+"id": "03618e022a6b",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/170887",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"f996d8132d6c": {
+"id": "f996d8132d6c",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | FICC and Equities (Sales and Trading) Quantitative Strats | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/175429",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Quant"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"d34482f488e4": {
+"id": "d34482f488e4",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Stockholm | Engineering | Summer Analyst Sweden · Summer Analyst",
+"url": "https://higher.gs.com/roles/175431",
+"loc": "EMEA; Stockholm",
+"countries": [
+"Europe",
+"Sweden"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0c5b0d267b79": {
+"id": "0c5b0d267b79",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Wealth Management, Private Wealth Management | WMP One Year Work Placement Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/170858",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"c8b94c69ddcd": {
+"id": "c8b94c69ddcd",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Global Investment Research | Macro Research, Commodities | Seasonal/Off-cycle Internship London · United Kingdom · Seasonal",
+"url": "https://higher.gs.com/roles/170874",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading",
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0805005ed9ed": {
+"id": "0805005ed9ed",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Johannesburg | Investment Banking, Classic | Seasonal/Off Cycle Internship Johannesburg · South Africa · Seasonal",
+"url": "https://higher.gs.com/roles/170839",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"e36cdd434365": {
+"id": "e36cdd434365",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Dubai | Investment Banking, Classic | Seasonal/Off Cycle Internship United Arab Emirates · Seasonal",
+"url": "https://higher.gs.com/roles/170837",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"d388fb6ebb57": {
+"id": "d388fb6ebb57",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | Engineering | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/170636",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"8c7f14a5ced2": {
+"id": "8c7f14a5ced2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Investment Banking, Classic, Consumer Retail Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170908",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"f409d2860cb2": {
+"id": "f409d2860cb2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Investment Banking, Capital Solutions Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170841",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"f94c971aa09b": {
+"id": "f94c971aa09b",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Dubai | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship United Arab Emirates · Seasonal",
+"url": "https://higher.gs.com/roles/170881",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"7d4b0100ef37": {
+"id": "7d4b0100ef37",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Warsaw | The Core Quantitative Strats | Summer Analyst Warsaw · Poland · Summer Analyst",
+"url": "https://higher.gs.com/roles/175433",
+"loc": "EMEA; Warsaw",
+"countries": [
+"Europe",
+"Poland"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"2aa2ccf5aae2": {
+"id": "2aa2ccf5aae2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | Engineering | Summer Analyst London · United Kingdom · Summer Analyst",
+"url": "https://higher.gs.com/roles/170644",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"459cf9bcaca6": {
+"id": "459cf9bcaca6",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | London | The Core Quantitative Strats | Summer Associate London · United Kingdom · Summer Associate",
+"url": "https://higher.gs.com/roles/175427",
+"loc": "EMEA; London",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"8e5e7672b2f6": {
+"id": "8e5e7672b2f6",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | The Hague | Asset and Wealth Management Quantitative Strats | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
+"url": "https://higher.gs.com/roles/170663",
+"loc": "EMEA; The Hague",
+"countries": [
+"Europe",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"1735de6a4643": {
+"id": "1735de6a4643",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/175430",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Quant",
+"tags": [
+"Quant"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"497d7f494ba3": {
+"id": "497d7f494ba3",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Stockholm | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Sweden · Seasonal",
+"url": "https://higher.gs.com/roles/171246",
+"loc": "EMEA; Stockholm",
+"countries": [
+"Europe",
+"Sweden"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"fb8819fe83ed": {
+"id": "fb8819fe83ed",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Milan | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Milan · Italy · Seasonal",
+"url": "https://higher.gs.com/roles/170882",
+"loc": "EMEA; Milan",
+"countries": [
+"Europe",
+"Italy"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"f74d85086be6": {
+"id": "f74d85086be6",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Madrid | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Madrid · Spain · Seasonal",
+"url": "https://higher.gs.com/roles/170885",
+"loc": "EMEA; Madrid",
+"countries": [
+"Europe",
+"Spain"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"2cd87ff8c5a7": {
+"id": "2cd87ff8c5a7",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Tel Aviv | Investment Banking, Classic | Seasonal/Off Cycle Internship Tel Aviv · Israel · Seasonal",
+"url": "https://higher.gs.com/roles/170836",
+"loc": "EMEA",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"bf8e77146f94": {
+"id": "bf8e77146f94",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027| EMEA | Stockholm | Investment Banking, Classic | Seasonal/Off Cycle Internship Sweden · Seasonal",
+"url": "https://higher.gs.com/roles/170838",
+"loc": "EMEA; Stockholm",
+"countries": [
+"Europe",
+"Sweden"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"4fa73031cf13": {
+"id": "4fa73031cf13",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Investment Banking, Classic | Seasonal/Off Cycle Internship, September - December Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170847",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"5a21c270e5fe": {
+"id": "5a21c270e5fe",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Munich| Investment Banking, Classic | Seasonal/Off Cycle Internship Munich · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/170857",
+"loc": "EMEA; Munich",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0eacb941fce9": {
+"id": "0eacb941fce9",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | The Hague | Engineering | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
+"url": "https://higher.gs.com/roles/175434",
+"loc": "EMEA; The Hague",
+"countries": [
+"Europe",
+"Netherlands"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"791ed0271085": {
+"id": "791ed0271085",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Madrid | Investment Banking, Classic | Seasonal/Off Cycle Internship Madrid · Spain · Seasonal",
+"url": "https://higher.gs.com/roles/170833",
+"loc": "EMEA; Madrid",
+"countries": [
+"Europe",
+"Spain"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"55b10d089d63": {
+"id": "55b10d089d63",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Investment Banking, Classic | Seasonal/Off Cycle Internship, July - September Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/170855",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"39e79138bd4f": {
+"id": "39e79138bd4f",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Investment Banking, Classic | Seasonal/Off Cycle Internship, July - August Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170845",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"95fa7d625115": {
+"id": "95fa7d625115",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Birmingham | Engineering | Summer Analyst Birmingham · United Kingdom · Summer Analyst",
+"url": "https://higher.gs.com/roles/170637",
+"loc": "EMEA; Birmingham",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"d5991334797e": {
+"id": "d5991334797e",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Investment Banking, Classic, Financial Institutions Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170905",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"66e5bb33e945": {
+"id": "66e5bb33e945",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Paris | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/170878",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"0f4a3cd809d2": {
+"id": "0f4a3cd809d2",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2027 | EMEA | Frankfurt | Investment Banking, Classic | Seasonal/Off Cycle Internship,October - December Frankfurt · Germany · Seasonal",
+"url": "https://higher.gs.com/roles/170856",
+"loc": "EMEA; Frankfurt",
+"countries": [
+"Europe",
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"276d22c4e7c1": {
+"id": "276d22c4e7c1",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2026 | EMEA | Paris | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship, January - June Paris · France · Seasonal",
+"url": "https://higher.gs.com/roles/150791",
+"loc": "EMEA; Paris",
+"countries": [
+"Europe",
+"France"
+],
+"type": "internship",
+"fn": "Trading",
+"tags": [
+"Trading"
+],
+"start": "2026",
+"ty": "2026",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
+"561f30cf2724": {
+"id": "561f30cf2724",
+"firm": "Goldman Sachs",
+"ft": "bank",
+"title": "2026 | EMEA | Birmingham | Asset Management, Controls Governance & Testing | New Analyst Birmingham · United Kingdom · Analyst",
+"url": "https://higher.gs.com/roles/154917",
+"loc": "EMEA; Birmingham",
+"countries": [
+"Europe",
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2026",
+"ty": "2026",
+"deadline": "",
+"posted": "",
+"src": "Goldman Sachs#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
@@ -8819,29 +10992,6 @@
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-23"
 },
-"7e6679176d7b": {
-"id": "7e6679176d7b",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "Junior Analyst IT Governance",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Junior-Analyst-IT-Governance/1468650133/",
-"loc": "Milano - Torino, IT; Milano Torino Junior Analyst IT Governance 1468650133 ",
-"countries": [
-"Italy"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-22",
-"last_seen": "2026-12-23"
-},
 "2f9ac4f4eabe": {
 "id": "2f9ac4f4eabe",
 "firm": "Intesa Sanpaolo",
@@ -9027,6 +11177,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
+"179e638402c2": {
+"id": "179e638402c2",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "AI Prompt Engineer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
+"loc": "Milano - Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-23"
+},
 "489c4fa5c92c": {
 "id": "489c4fa5c92c",
 "firm": "Intesa Sanpaolo",
@@ -9050,17 +11223,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"179e638402c2": {
-"id": "179e638402c2",
+"7e6679176d7b": {
+"id": "7e6679176d7b",
 "firm": "Intesa Sanpaolo",
 "ft": "bank",
-"title": "AI Prompt Engineer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
-"loc": "Milano - Torino, IT",
+"title": "Junior Analyst IT Governance",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-Junior-Analyst-IT-Governance/1468650133/",
+"loc": "Milano - Torino, IT; Milano Torino Junior Analyst IT Governance 1468650133 ",
 "countries": [
 "Italy"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9070,7 +11243,7 @@
 "deadline": "",
 "posted": "",
 "src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
+"first_seen": "2026-12-22",
 "last_seen": "2026-12-23"
 },
 "0756f55c667c": {
@@ -9419,17 +11592,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"147cb58d9acd": {
-"id": "147cb58d9acd",
+"8a18ddcc2dab": {
+"id": "8a18ddcc2dab",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Hardware Engineer (FPGA/ASIC)",
-"url": "https://www.janestreet.com/join-jane-street/position/8651323002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8651405002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9442,17 +11615,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"8a18ddcc2dab": {
-"id": "8a18ddcc2dab",
+"147cb58d9acd": {
+"id": "147cb58d9acd",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Hardware Engineer (FPGA/ASIC)",
-"url": "https://www.janestreet.com/join-jane-street/position/8651405002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8651323002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9488,17 +11661,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"3ebbbe210ba4": {
-"id": "3ebbbe210ba4",
+"c35cb8291d19": {
+"id": "c35cb8291d19",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Linux Engineer",
-"url": "https://www.janestreet.com/join-jane-street/position/8651286002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8626146002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9511,17 +11684,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"c35cb8291d19": {
-"id": "c35cb8291d19",
+"3ebbbe210ba4": {
+"id": "3ebbbe210ba4",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Linux Engineer",
-"url": "https://www.janestreet.com/join-jane-street/position/8626146002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8651286002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Tech",
 "tags": [
 "Tech"
@@ -9610,17 +11783,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"ed56d4929171": {
-"id": "ed56d4929171",
+"1c7b03affa1c": {
+"id": "1c7b03affa1c",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Quantitative Researcher",
-"url": "https://www.janestreet.com/join-jane-street/position/8474416002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8600948002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Quant",
 "tags": [
 "Quant",
@@ -9635,17 +11808,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"1c7b03affa1c": {
-"id": "1c7b03affa1c",
+"ed56d4929171": {
+"id": "ed56d4929171",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Quantitative Researcher",
-"url": "https://www.janestreet.com/join-jane-street/position/8600948002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8474416002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Quant",
 "tags": [
 "Quant",
@@ -9826,17 +11999,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"5c24e555b0b5": {
-"id": "5c24e555b0b5",
+"5489be1f21f5": {
+"id": "5489be1f21f5",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Trading Desk Operations Engineer",
-"url": "https://www.janestreet.com/join-jane-street/position/8782247002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8700980002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "graduate",
+"type": "internship",
 "fn": "Tech",
 "tags": [
 "Trading",
@@ -9852,17 +12025,17 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
 },
-"5489be1f21f5": {
-"id": "5489be1f21f5",
+"5c24e555b0b5": {
+"id": "5c24e555b0b5",
 "firm": "Jane Street",
 "ft": "prop",
 "title": "Trading Desk Operations Engineer",
-"url": "https://www.janestreet.com/join-jane-street/position/8700980002/",
+"url": "https://www.janestreet.com/join-jane-street/position/8782247002/",
 "loc": "London",
 "countries": [
 "United Kingdom"
 ],
-"type": "internship",
+"type": "graduate",
 "fn": "Tech",
 "tags": [
 "Trading",
@@ -13038,2133 +15211,6 @@
 "src": "Winton#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-23"
-},
-"880036aa6708": {
-"id": "880036aa6708",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Infrastructure Software Engineering Internship",
-"url": "https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Trading",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"ae012deab9c5": {
-"id": "ae012deab9c5",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Data Science Internship",
-"url": "https://www.gresearch.com/vacancies/data-science-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0d89c535ff3d": {
-"id": "0d89c535ff3d",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Machine Learning Research Internship",
-"url": "https://www.gresearch.com/vacancies/machine-learning-research-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"9b647d96cc3f": {
-"id": "9b647d96cc3f",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Natural Language Processing Internship",
-"url": "https://www.gresearch.com/vacancies/natural-language-processing-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"4b3a32a0504e": {
-"id": "4b3a32a0504e",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Quant Research Internship",
-"url": "https://www.gresearch.com/vacancies/quant-research-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e92d0acc6873": {
-"id": "e92d0acc6873",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Architecture and Innovation Software Engineering Internship",
-"url": "https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-17",
-"last_seen": "2026-12-22"
-},
-"588d66841445": {
-"id": "588d66841445",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Machine Learning Engineer Internship",
-"url": "https://www.gresearch.com/vacancies/machine-learning-engineer-intern/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Quant",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"bb2accaf11ab": {
-"id": "bb2accaf11ab",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Graduate Machine Learning Engineer",
-"url": "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Quant",
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e3761d66a250": {
-"id": "e3761d66a250",
-"firm": "G-Research",
-"ft": "prop",
-"title": "Software Engineering Internship",
-"url": "https://www.gresearch.com/vacancies/software-engineering-intern/",
-"loc": "London",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "G-Research#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"db583b658201": {
-"id": "db583b658201",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Stockholm | FICC & Equities (Sales & Trading) | Seasonal/OffCycle Internship (August / September) Sweden · Seasonal",
-"url": "https://higher.gs.com/roles/190416",
-"loc": "EMEA; Stockholm",
-"countries": [
-"Europe",
-"Sweden"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-18",
-"last_seen": "2026-12-22"
-},
-"7adf0ee8f8f4": {
-"id": "7adf0ee8f8f4",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Engineering | Apprentice Programme London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/174814",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "apprenticeship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"05f3023bbf80": {
-"id": "05f3023bbf80",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Birmingham | Engineering | Apprentice Programme Birmingham · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/174815",
-"loc": "EMEA; Birmingham",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "apprenticeship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a3b9bdbef5c1": {
-"id": "a3b9bdbef5c1",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Internal Audit | One Year Work Placement Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/190832",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e2c8630c94e7": {
-"id": "e2c8630c94e7",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Stockholm | Engineering | New Analyst Sweden · Analyst",
-"url": "https://higher.gs.com/roles/170661",
-"loc": "EMEA; Stockholm",
-"countries": [
-"Europe",
-"Sweden"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"d1c3c7919107": {
-"id": "d1c3c7919107",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Geneva | Wealth Management, Private Wealth Management | WMP WMP One Year Work Placement Geneva · Switzerland · Seasonal",
-"url": "https://higher.gs.com/roles/170872",
-"loc": "EMEA; Geneva",
-"countries": [
-"Europe",
-"Switzerland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a8254776ec7e": {
-"id": "a8254776ec7e",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Asset Management, Private Investing, Private Equity| Seasonal/Off-Cycle London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/174854",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"43adacea555e": {
-"id": "43adacea555e",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Asset Management | Private Credit | Seasonal/Off-Cycle London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/166820",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"bb2484d89b44": {
-"id": "bb2484d89b44",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship United Arab Emirates · Seasonal",
-"url": "https://higher.gs.com/roles/189835",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"c37e365865bf": {
-"id": "c37e365865bf",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | FICC & Equities (Structuring) | Seasonal/Off Cycle Internship London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/189736",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"cf06c371f8bf": {
-"id": "cf06c371f8bf",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Copenhagen | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship Copenhagen · Denmark · Seasonal",
-"url": "https://higher.gs.com/roles/189444",
-"loc": "EMEA; Copenhagen",
-"countries": [
-"Europe",
-"Denmark"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"875e6ef0b763": {
-"id": "875e6ef0b763",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Milan | Investment Banking, Classic | Seasonal/Off Cycle Internship Milan · Italy · Seasonal",
-"url": "https://higher.gs.com/roles/170835",
-"loc": "EMEA; Milan",
-"countries": [
-"Europe",
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"21f3fa15c599": {
-"id": "21f3fa15c599",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Controllers | One Year Work Placement Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/186076",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"bef537db1fd5": {
-"id": "bef537db1fd5",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Birmingham | Legal | New Analyst Birmingham · United Kingdom · Analyst",
-"url": "https://higher.gs.com/roles/172886",
-"loc": "EMEA; Birmingham",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"1052a38311e0": {
-"id": "1052a38311e0",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Global Investment Research | Macro Research, Economics | Seasonal/Off-cycle Internship London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/170880",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"c3023def1037": {
-"id": "c3023def1037",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Investment Banking, Classic | New Analyst Frankfurt · Germany · Analyst",
-"url": "https://higher.gs.com/roles/170907",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a91fba817451": {
-"id": "a91fba817451",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Compliance | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/185742",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e8a96995105b": {
-"id": "e8a96995105b",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Internal Audit | Off Cycle Internship Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/181883",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e02252e3e6a7": {
-"id": "e02252e3e6a7",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Internal Audit | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/172887",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"697c2f3bb4e2": {
-"id": "697c2f3bb4e2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Corporate Treasury | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/170174",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e2d4eece7f00": {
-"id": "e2d4eece7f00",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Risk | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/170171",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"bd62780efa9e": {
-"id": "bd62780efa9e",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Operations | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170170",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e93311c385f3": {
-"id": "e93311c385f3",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Controllers | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170169",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"585e115b36b1": {
-"id": "585e115b36b1",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Operations | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/170168",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0eb4d5da9fb2": {
-"id": "0eb4d5da9fb2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | The Hague | Operations | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
-"url": "https://higher.gs.com/roles/170167",
-"loc": "EMEA; The Hague",
-"countries": [
-"Europe",
-"Netherlands"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"219911600d9e": {
-"id": "219911600d9e",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | The Hague | Controllers | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
-"url": "https://higher.gs.com/roles/170166",
-"loc": "EMEA; The Hague",
-"countries": [
-"Europe",
-"Netherlands"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0446f3086259": {
-"id": "0446f3086259",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Luxembourg | Operations | Seasonal/Off Cycle Internship Luxembourg · Seasonal",
-"url": "https://higher.gs.com/roles/170164",
-"loc": "EMEA; Luxembourg",
-"countries": [
-"Europe",
-"Luxembourg"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a65bdecaa1d7": {
-"id": "a65bdecaa1d7",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Office of Regulatory Relations | Summer Analyst London · United Kingdom · Summer Analyst",
-"url": "https://higher.gs.com/roles/170160",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"fa0301ae654c": {
-"id": "fa0301ae654c",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Internal Audit | Seasonal/Off Cycle Internship Warsaw · Poland · Seasonal",
-"url": "https://higher.gs.com/roles/170138",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"2cf1b54fde36": {
-"id": "2cf1b54fde36",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Doha | Operations | Seasonal/Off Cycle Internship Qatar · Seasonal",
-"url": "https://higher.gs.com/roles/184392",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"2236e60f73fb": {
-"id": "2236e60f73fb",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Global Investment Research | Macro Research, Portfolio Strategy | Seasonal/Off-cycle Internship London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/170877",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"4defafc7dbf9": {
-"id": "4defafc7dbf9",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027| EMEA Frankfurt Investment Banking Capital Solutions Group| New Analyst Frankfurt · Germany · Analyst",
-"url": "https://higher.gs.com/roles/187032",
-"loc": "EMEA Frankfurt Investment Banking  Capital Solutions Group; New Analyst Frankfurt · Germany · Analyst",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"51797d72e925": {
-"id": "51797d72e925",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA Paris Investment Banking Capital Solutions Group| New Analyst Paris · France · Analyst",
-"url": "https://higher.gs.com/roles/187033",
-"loc": "EMEA Paris Investment Banking Capital Solutions Group; New Analyst Paris · France · Analyst",
-"countries": [
-"France"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"ccac25554fc5": {
-"id": "ccac25554fc5",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | FICC and Equities (Sales and Trading) Quantitative Strats | Internship London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/175424",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading",
-"Quant"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"a67b2f095bec": {
-"id": "a67b2f095bec",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Operations | Seasonal/Off Cycle Internship Warsaw · Poland · Seasonal",
-"url": "https://higher.gs.com/roles/177054",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"09fb52d7b1ff": {
-"id": "09fb52d7b1ff",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Operations | Seasonal/Off Cycle Internship Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/177053",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"f242aa7a41b3": {
-"id": "f242aa7a41b3",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Asset Management, Infrastructure Private Equity | Seasonal/Off-Cycle London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/183954",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading",
-"Macro & research",
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"b8291543b50f": {
-"id": "b8291543b50f",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Dubai | Asset Management, Client Solutions Group - Third Party Wealth | Seasonal/Off-Cycle United Arab Emirates · Seasonal",
-"url": "https://higher.gs.com/roles/183943",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"1c54022620f3": {
-"id": "1c54022620f3",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA |Frankfurt |Asset Management, Client Solutions Group - Institutional Sales| Seasonal/Off-Cycle (German Speaker) Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/184028",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"3912744e588f": {
-"id": "3912744e588f",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA |Paris |Asset Management, Client Solutions Group - Third Party Wealth| Seasonal/Off-Cycle (French Speaker) Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/184029",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"bd6cbcb79c0e": {
-"id": "bd6cbcb79c0e",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Doha | Asset Management, Alternatives Capital Formation, Client Solutions Group | Seasonal/Off-Cycle Qatar · Analyst",
-"url": "https://higher.gs.com/roles/171030",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"7defa9c292d0": {
-"id": "7defa9c292d0",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2026 | EMEA | Paris | Investment Banking, Capital Solutions Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/150652",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2026",
-"ty": "2026",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"6b79c1a8ae4d": {
-"id": "6b79c1a8ae4d",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2026 | EMEA | Frankfurt | Asset Management, Client Solutions Group / Sales | New Analyst Frankfurt · Germany · Analyst",
-"url": "https://higher.gs.com/roles/150769",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2026",
-"ty": "2026",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"41dd2d042b3c": {
-"id": "41dd2d042b3c",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Amsterdam | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Amsterdam · Netherlands · Seasonal",
-"url": "https://higher.gs.com/roles/171245",
-"loc": "EMEA; Amsterdam",
-"countries": [
-"Europe",
-"Netherlands"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"2228f0d38484": {
-"id": "2228f0d38484",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Asset Management | Real Estate - Alternatives Investing | Seasonal/Off Cycle London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/165357",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"06ff4956db15": {
-"id": "06ff4956db15",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2026 | EMEA | Paris | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship, July - December Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/150792",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "2026",
-"ty": "2026",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"3c3dcade22b2": {
-"id": "3c3dcade22b2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Human Capital Management | One Year Work Placement Warsaw · Poland · Seasonal",
-"url": "https://higher.gs.com/roles/170151",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"03618e022a6b": {
-"id": "03618e022a6b",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/170887",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"f996d8132d6c": {
-"id": "f996d8132d6c",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | FICC and Equities (Sales and Trading) Quantitative Strats | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/175429",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading",
-"Quant"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"d34482f488e4": {
-"id": "d34482f488e4",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Stockholm | Engineering | Summer Analyst Sweden · Summer Analyst",
-"url": "https://higher.gs.com/roles/175431",
-"loc": "EMEA; Stockholm",
-"countries": [
-"Europe",
-"Sweden"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0c5b0d267b79": {
-"id": "0c5b0d267b79",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Wealth Management, Private Wealth Management | WMP One Year Work Placement Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/170858",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"c8b94c69ddcd": {
-"id": "c8b94c69ddcd",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Global Investment Research | Macro Research, Commodities | Seasonal/Off-cycle Internship London · United Kingdom · Seasonal",
-"url": "https://higher.gs.com/roles/170874",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading",
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0805005ed9ed": {
-"id": "0805005ed9ed",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Johannesburg | Investment Banking, Classic | Seasonal/Off Cycle Internship Johannesburg · South Africa · Seasonal",
-"url": "https://higher.gs.com/roles/170839",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"e36cdd434365": {
-"id": "e36cdd434365",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Dubai | Investment Banking, Classic | Seasonal/Off Cycle Internship United Arab Emirates · Seasonal",
-"url": "https://higher.gs.com/roles/170837",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"d388fb6ebb57": {
-"id": "d388fb6ebb57",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | Engineering | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/170636",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"8c7f14a5ced2": {
-"id": "8c7f14a5ced2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Investment Banking, Classic, Consumer Retail Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170908",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"f409d2860cb2": {
-"id": "f409d2860cb2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Investment Banking, Capital Solutions Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170841",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"f94c971aa09b": {
-"id": "f94c971aa09b",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Dubai | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship United Arab Emirates · Seasonal",
-"url": "https://higher.gs.com/roles/170881",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"7d4b0100ef37": {
-"id": "7d4b0100ef37",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Warsaw | The Core Quantitative Strats | Summer Analyst Warsaw · Poland · Summer Analyst",
-"url": "https://higher.gs.com/roles/175433",
-"loc": "EMEA; Warsaw",
-"countries": [
-"Europe",
-"Poland"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"2aa2ccf5aae2": {
-"id": "2aa2ccf5aae2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | Engineering | Summer Analyst London · United Kingdom · Summer Analyst",
-"url": "https://higher.gs.com/roles/170644",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"459cf9bcaca6": {
-"id": "459cf9bcaca6",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | London | The Core Quantitative Strats | Summer Associate London · United Kingdom · Summer Associate",
-"url": "https://higher.gs.com/roles/175427",
-"loc": "EMEA; London",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"8e5e7672b2f6": {
-"id": "8e5e7672b2f6",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | The Hague | Asset and Wealth Management Quantitative Strats | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
-"url": "https://higher.gs.com/roles/170663",
-"loc": "EMEA; The Hague",
-"countries": [
-"Europe",
-"Netherlands"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"1735de6a4643": {
-"id": "1735de6a4643",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/175430",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Quant",
-"tags": [
-"Quant"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"497d7f494ba3": {
-"id": "497d7f494ba3",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Stockholm | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Sweden · Seasonal",
-"url": "https://higher.gs.com/roles/171246",
-"loc": "EMEA; Stockholm",
-"countries": [
-"Europe",
-"Sweden"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"fb8819fe83ed": {
-"id": "fb8819fe83ed",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Milan | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Milan · Italy · Seasonal",
-"url": "https://higher.gs.com/roles/170882",
-"loc": "EMEA; Milan",
-"countries": [
-"Europe",
-"Italy"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"f74d85086be6": {
-"id": "f74d85086be6",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Madrid | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Madrid · Spain · Seasonal",
-"url": "https://higher.gs.com/roles/170885",
-"loc": "EMEA; Madrid",
-"countries": [
-"Europe",
-"Spain"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"2cd87ff8c5a7": {
-"id": "2cd87ff8c5a7",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Tel Aviv | Investment Banking, Classic | Seasonal/Off Cycle Internship Tel Aviv · Israel · Seasonal",
-"url": "https://higher.gs.com/roles/170836",
-"loc": "EMEA",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"bf8e77146f94": {
-"id": "bf8e77146f94",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027| EMEA | Stockholm | Investment Banking, Classic | Seasonal/Off Cycle Internship Sweden · Seasonal",
-"url": "https://higher.gs.com/roles/170838",
-"loc": "EMEA; Stockholm",
-"countries": [
-"Europe",
-"Sweden"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"4fa73031cf13": {
-"id": "4fa73031cf13",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Investment Banking, Classic | Seasonal/Off Cycle Internship, September - December Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170847",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"5a21c270e5fe": {
-"id": "5a21c270e5fe",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Munich| Investment Banking, Classic | Seasonal/Off Cycle Internship Munich · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/170857",
-"loc": "EMEA; Munich",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0eacb941fce9": {
-"id": "0eacb941fce9",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | The Hague | Engineering | Seasonal/Off Cycle Internship The Hague · Netherlands · Seasonal",
-"url": "https://higher.gs.com/roles/175434",
-"loc": "EMEA; The Hague",
-"countries": [
-"Europe",
-"Netherlands"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"791ed0271085": {
-"id": "791ed0271085",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Madrid | Investment Banking, Classic | Seasonal/Off Cycle Internship Madrid · Spain · Seasonal",
-"url": "https://higher.gs.com/roles/170833",
-"loc": "EMEA; Madrid",
-"countries": [
-"Europe",
-"Spain"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"55b10d089d63": {
-"id": "55b10d089d63",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Investment Banking, Classic | Seasonal/Off Cycle Internship, July - September Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/170855",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"39e79138bd4f": {
-"id": "39e79138bd4f",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Investment Banking, Classic | Seasonal/Off Cycle Internship, July - August Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170845",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"95fa7d625115": {
-"id": "95fa7d625115",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Birmingham | Engineering | Summer Analyst Birmingham · United Kingdom · Summer Analyst",
-"url": "https://higher.gs.com/roles/170637",
-"loc": "EMEA; Birmingham",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"d5991334797e": {
-"id": "d5991334797e",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Investment Banking, Classic, Financial Institutions Group | Seasonal/Off Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170905",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"66e5bb33e945": {
-"id": "66e5bb33e945",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Paris | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/170878",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"0f4a3cd809d2": {
-"id": "0f4a3cd809d2",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2027 | EMEA | Frankfurt | Investment Banking, Classic | Seasonal/Off Cycle Internship,October - December Frankfurt · Germany · Seasonal",
-"url": "https://higher.gs.com/roles/170856",
-"loc": "EMEA; Frankfurt",
-"countries": [
-"Europe",
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"276d22c4e7c1": {
-"id": "276d22c4e7c1",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2026 | EMEA | Paris | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship, January - June Paris · France · Seasonal",
-"url": "https://higher.gs.com/roles/150791",
-"loc": "EMEA; Paris",
-"countries": [
-"Europe",
-"France"
-],
-"type": "internship",
-"fn": "Trading",
-"tags": [
-"Trading"
-],
-"start": "2026",
-"ty": "2026",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
-},
-"561f30cf2724": {
-"id": "561f30cf2724",
-"firm": "Goldman Sachs",
-"ft": "bank",
-"title": "2026 | EMEA | Birmingham | Asset Management, Controls Governance & Testing | New Analyst Birmingham · United Kingdom · Analyst",
-"url": "https://higher.gs.com/roles/154917",
-"loc": "EMEA; Birmingham",
-"countries": [
-"Europe",
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2026",
-"ty": "2026",
-"deadline": "",
-"posted": "",
-"src": "Goldman Sachs#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-22"
 },
 "06d9efbac6ec": {
 "id": "06d9efbac6ec",

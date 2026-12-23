@@ -1,4 +1,6 @@
 first_seen,firm,firm_type,title,type,function,start,location,deadline,url
+2026-12-23,Commerzbank,bank,Praktikant*in Financial Reporting - Schwerpunkt Finance Transactions,internship,Other,,"Frankfurt am Main, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63473
+2026-12-23,Commerzbank,bank,Praktikant*in im Bereich Unternehmerkunden Premium,internship,Other,,"Stralsund, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63478
 2026-12-22,UniCredit,bank,Internship - Client Solutions - Group Advisory & Financing Solutions - Milan,internship,Other,,Milan,,https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Internship-Client-Solutions-Group-Advisory-Financing-Solutions-Milan/114524
 2026-12-22,RBC Capital Markets,bank,Investment Banking Off Cycle Analyst,internship,Other,,"Madrid, Spain",,https://jobs.rbc.com/ca/en/job/R-0000195917/Investment-Banking-Off-Cycle-Analyst
 2026-12-22,Intesa Sanpaolo,bank,Junior System Engineer - Progettazione e Governance Soluzioni Contact Center,graduate,Tech,,"Milano - Bologna, IT",,https://jobs.intesasanpaolo.com/job/Milano-Bologna-Junior-System-Engineer-Progettazione-e-Governance-Soluzioni-Contact-Center/1459638933/
@@ -207,16 +209,16 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Jefferies,bank,"2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)",internship,Other,2027,Europe,,https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB
 2026-12-12,Jane Street,prop,Cybersecurity Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8842136002/
 2026-12-12,Jane Street,prop,Formal Methods Research and Development,internship,Macro & research,,London,,https://www.janestreet.com/join-jane-street/position/8927052002/
-2026-12-12,Jane Street,prop,Hardware Engineer (FPGA/ASIC),internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651323002/
 2026-12-12,Jane Street,prop,Hardware Engineer (FPGA/ASIC),graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651405002/
+2026-12-12,Jane Street,prop,Hardware Engineer (FPGA/ASIC),internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651323002/
 2026-12-12,Jane Street,prop,IT Operations Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651274002/
-2026-12-12,Jane Street,prop,Linux Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651286002/
 2026-12-12,Jane Street,prop,Linux Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8626146002/
+2026-12-12,Jane Street,prop,Linux Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651286002/
 2026-12-12,Jane Street,prop,Machine Learning Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8648474002/
 2026-12-12,Jane Street,prop,Machine Learning Researcher,graduate,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8576931002/
 2026-12-12,Jane Street,prop,Machine Learning Researcher,internship,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8594416002/
-2026-12-12,Jane Street,prop,Quantitative Researcher,internship,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8474416002/
 2026-12-12,Jane Street,prop,Quantitative Researcher,graduate,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8600948002/
+2026-12-12,Jane Street,prop,Quantitative Researcher,internship,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8474416002/
 2026-12-12,Jane Street,prop,Quantitative Trader,internship,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8474407002/
 2026-12-12,Jane Street,prop,Quantitative Trader,graduate,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8576270002/
 2026-12-12,Jane Street,prop,Sales and Trading,internship,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8537797002/
@@ -224,8 +226,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Jane Street,prop,Software Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8647260002/
 2026-12-12,Jane Street,prop,Strategy and Product,internship,Other,2028,London,rolling,https://www.janestreet.com/join-jane-street/position/8518854002/
 2026-12-12,Jane Street,prop,Tools & Compilers Research and Development,internship,Macro & research,,London,,https://www.janestreet.com/join-jane-street/position/5866838002/
-2026-12-12,Jane Street,prop,Trading Desk Operations Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8782247002/
 2026-12-12,Jane Street,prop,Trading Desk Operations Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8700980002/
+2026-12-12,Jane Street,prop,Trading Desk Operations Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8782247002/
 2026-12-12,Jane Street,prop,Windows Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8755768002/
 2026-12-12,J.P. Morgan,bank,2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship - Stockholm,internship,Other,2027,"STOCKHOLM, STOCKHOLM, Sweden",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210739544
 2026-12-12,J.P. Morgan,bank,2027 – Equity Research – Off-Cycle Internship Program – London (March-May),internship,Macro & research,2027,"LONDON, LONDON, United Kingdom; GB",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813508
@@ -241,8 +243,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Intesa Sanpaolo,bank,AI & Data Junior,graduate,Other,,"Torino, Brescia, Bergamo, IT; Torino%2C Brescia%2C Bergamo AI & Data Junior 1464593833 ",,https://jobs.intesasanpaolo.com/job/Torino%2C-Brescia%2C-Bergamo-AI-&-Data-Junior/1464593833/
 2026-12-12,Intesa Sanpaolo,bank,Rendicontazione ALM - Stage extra curricolare,internship,Other,,"Milano, IT",,https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/
 2026-12-12,Intesa Sanpaolo,bank,Anti Financial Crime - Stage extracurricolare,internship,Other,,"Torino/Milano, IT",,https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/
-2026-12-12,Intesa Sanpaolo,bank,AI-Augmented Developer - Stage extra curriculare,internship,Tech,,"Milano - Torino, IT",,https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/
 2026-12-12,Intesa Sanpaolo,bank,AI Prompt Engineer - Stage extra curriculare,internship,Tech,,"Milano - Torino, IT",,https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/
+2026-12-12,Intesa Sanpaolo,bank,AI-Augmented Developer - Stage extra curriculare,internship,Tech,,"Milano - Torino, IT",,https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/
 2026-12-12,Intesa Sanpaolo,bank,Junior Data Analyst,graduate,Other,,"Torino - Milano, IT; Torino Milano Junior Data Analyst 1465435533 ",,https://jobs.intesasanpaolo.com/job/Torino-Milano-Junior-Data-Analyst/1465435533/
 2026-12-12,ING,bank,Internship at Global Fraud Prevention,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-at-global-fraud-prevention/3121/47196459072
 2026-12-12,ING,bank,Trainee International Talent Programme - Finance (w/m/d) in Frankfurt,graduate,Other,,"Frankfurt am Main, Germany",,https://careers.ing.com/en/job/frankfurt-am-main/trainee-international-talent-programme-finance-w-m-d-in-frankfurt/3121/44724971520
@@ -430,18 +432,18 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Deutsche Bank,bank,Das Deutsche Bank Praktikum (d/m/w) im CEO Office 2027,internship,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/Cm7hUXypOXG4K2ymYy_l9g
 2026-12-12,Deutsche Bank,bank,Das Deutsche Bank Praktikum (d/m/w) in der Investment Bank: Corporate Finance: DCM 2027,internship,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/OwHObxiSLU363cW5VgTz0w
 2026-12-12,Deutsche Bank,bank,Das Deutsche Bank Praktikum (d/m/w) im Bereich Communications & Corporate Social Responsibility 2027,internship,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/zEAjS9xFkWIN34syLzTTUQ
-2026-12-12,Deutsche Bank,bank,Das Deutsche Bank Praktikum (d/m/w) in Legal 2027,internship,Other,2027,"Mehrere Standorte, Deutschland",,https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q
 2026-12-12,Deutsche Bank,bank,Das Deutsche Bank Praktikum (d/m/w) im Bereich Government & Public Affairs 2027,internship,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/OOddtNWUwKpmWbs2tmjgFw
+2026-12-12,Deutsche Bank,bank,Das Deutsche Bank Praktikum (d/m/w) in Legal 2027,internship,Other,2027,"Mehrere Standorte, Deutschland",,https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q
 2026-12-12,Deutsche Bank,bank,"Deutsche Bank Internship (f/m/x) in Technology, Data & Innovation 2027 - Berlin",internship,Tech,2027,"Berlin, Deutschland",,https://db.recsolu.com/external/requisitions/910rdOqxLdTWMuefIJsIfQ
 2026-12-12,Deutsche Bank,bank,"Deutsche Bank Internship (f/m/x) in Technology, Data & Innovation 2027 - Frankfurt am Main",internship,Tech,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/gsYJccYwxGiqpDgCBwf5sQ
-2026-12-12,Deutsche Bank,bank,Deutsche Bank Entry-level Programme (f/m/x) Investment Bank: Corporate Finance (M&A/ECM) 2027,graduate,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/pdn-MYEkhYvWbP6OxjbUNQ
 2026-12-12,Deutsche Bank,bank,Deutsche Bank Graduate Programme (d/m/w) Compliance & Anti-Financial Crime 2027,graduate,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/amrQbf6Z65HGCxJiwNgKig
 2026-12-12,Deutsche Bank,bank,Deutsche Bank Entry-level Programme (d/m/w) Investment Bank: Corporate Finance FIG 2027,graduate,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/rebJlKG7B1Z9GrCAWMVdug
 2026-12-12,Deutsche Bank,bank,"Deutsche Bank Graduate Programme (d/m/w) Strategy, Sustainability & Consulting 2027",graduate,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/9-WBFbdtagZOrS_HQHHFVw
 2026-12-12,Deutsche Bank,bank,Deutsche Bank Graduate Programme (d/m/w) Chief Risk Office 2027,graduate,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/J4fPDZbuQH8JG12i8vbeVw
-2026-12-12,Deutsche Bank,bank,Deutsche Bank Graduate Programme (f/m/x) Private Bank 2027,graduate,Other,2027,"deutschlandweit, Deutschland",,https://db.recsolu.com/external/requisitions/kXALhia5Ew686VIN1sLw8A
+2026-12-12,Deutsche Bank,bank,Deutsche Bank Entry-level Programme (f/m/x) Investment Bank: Corporate Finance (M&A/ECM) 2027,graduate,Other,2027,"Frankfurt am Main, Deutschland",,https://db.recsolu.com/external/requisitions/pdn-MYEkhYvWbP6OxjbUNQ
 2026-12-12,Deutsche Bank,bank,Deutsche Bank Graduate Programme (d/m/w) Corporate Bank 2027,graduate,Other,2027,"deutschlandweit, Deutschland",,https://db.recsolu.com/external/requisitions/d5npN_gr4n5GbD3tZ-MHFA
 2026-12-12,Deutsche Bank,bank,Deutsche Bank Graduate Programme (f/m/x) in Berlin Technology Centre 2027,graduate,Tech,2027,"Berlin, Deutschland",,https://db.recsolu.com/external/requisitions/0GUHhntQE2SJx8mR8ZJvug
+2026-12-12,Deutsche Bank,bank,Deutsche Bank Graduate Programme (f/m/x) Private Bank 2027,graduate,Other,2027,"deutschlandweit, Deutschland",,https://db.recsolu.com/external/requisitions/kXALhia5Ew686VIN1sLw8A
 2026-12-12,DRW,prop,Leadership Rotation Network Analyst,graduate,Tech,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7957747
 2026-12-12,DRW,prop,Quantitative Research Intern,internship,Quant,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7957756
 2026-12-12,DRW,prop,Quantitative Trading Analyst Intern,internship,Trading,,"London; London, United Kingdom",,https://job-boards.greenhouse.io/drweng/jobs/7957243
@@ -663,9 +665,9 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Capula,hedge fund,Quantitative Strategist (PhD),phd,Quant,,"London, United Kingdom",,https://apply.workable.com/j/9582487D5F
 2026-12-12,Capstone Investment Advisors,hedge fund,Summer 2027 - Tech Enterprise Internship,internship,Other,2027,"London; London, England, United Kingdom",,https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8888090002
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program – QIS, London",internship,Other,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101633/2027-Summer-Internship-Program-QIS-London
+2026-12-12,Brevan Howard,hedge fund,3 – 6 Month Off Cycle Internship,internship,Other,,"Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program - AI & Quantitative Analyst, London",internship,Quant,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101605/2027-Summer-Internship-Program-AI-Quantitative-Analyst-London
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program – Trading, London",internship,Trading,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101584/2027-Summer-Internship-Program-Trading-London
-2026-12-12,Brevan Howard,hedge fund,3 – 6 Month Off Cycle Internship,internship,Other,,"Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship
 2026-12-12,BlackRock,asset manager,2027 Full-Time Analyst Program - EMEA,graduate,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-full-time-analyst-program-emea/45831/97150826656
 2026-12-12,BlackRock,asset manager,2027 Summer Internship Program - EMEA,internship,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672
 2026-12-12,BlackRock,asset manager,2027 Placement Program - EMEA,internship,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-placement-program-emea/45831/97150826704
