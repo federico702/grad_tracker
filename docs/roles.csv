@@ -85,8 +85,6 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,UniCredit,bank,Trainee Immobiliengutachter (m/w/d) - UniCredit Graduate Program,graduate,Other,,2027 Trainee Immobiliengutachter m w d Berlin,,https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/2027-Trainee-Immobiliengutachter-m-w-d-Berlin/110396
 2026-12-12,UniCredit,bank,2027 Hamburg | Ausbildung Bankkaufmann / Bankkauffrau (m/w/d),apprenticeship,Other,2027,2027 Hamburg Ausbildung Bankkaufmann Bankkauffrau m w d,,https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/2027-Hamburg-Ausbildung-Bankkaufmann-Bankkauffrau-m-w-d/79541
 2026-12-12,UniCredit,bank,2027 Berlin | Ausbildung Bankkaufmann / Bankkauffrau (m/w/d),apprenticeship,Other,2027,2027 Berlin Ausbildung Bankkaufmann Bankkauffrau m w d,,https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/2027-Berlin-Ausbildung-Bankkaufmann-Bankkauffrau-m-w-d/79532
-2026-12-12,UniCredit,bank,"Consulente UniCredit Direct: contratto di apprendistato - Bologna, Milano, Verona",apprenticeship,Other,,"Bologna, Milano, Verona",,https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Consulente-UniCredit-Direct-contratto-di-apprendistato-Bologna-Milano-Verona/95682
-2026-12-12,UniCredit,bank,"Consulente buddy Junior - Milano, Roma e Napoli - contratto di apprendistato",apprenticeship,Other,,"Milano, Roma, Napoli",,https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/Consulente-buddy-Junior-Milano-Roma-e-Napoli-contratto-di-apprendistato/91525
 2026-12-12,Tower Research Capital,prop,Quantitative Developer Intern,internship,Tech,,"Paris; Paris, Paris, France",,https://www.tower-research.com/open-positions/?gh_jid=7011493
 2026-12-12,Susquehanna (SIG),prop,Trading Operations Analyst Graduate: 2027,graduate,Trading,2027,"Dublin, Ireland",,https://careers.sig.com/jobs/13928?lang=en-us
 2026-12-12,Susquehanna (SIG),prop,Discovery Programme: Trading System Engineer (On-site),insight,Tech,,"Dublin, Ireland",,https://careers.sig.com/jobs/14291?lang=en-us
@@ -158,8 +156,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Point72,hedge fund,Quantitative Researcher,graduate,Quant,,"London; UK; England, United Kingdom",,https://boards.greenhouse.io/point72/jobs/7752293002?gh_jid=7752293002
 2026-12-12,Point72,hedge fund,Quantitative Researcher - Intern,internship,Quant,,"London, Paris, Hong Kong, Tokyo; France; Paris, Paris, France",,https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002
 2026-12-12,Optiver,prop,FPGA Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam",,https://www.optiver.com/join-us/jobs/8713775002/?gh_jid=8713775002
-2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",,https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002
 2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"Amsterdam, North Holland, Netherlands; Amsterdam; London",,https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002
+2026-12-12,Optiver,prop,Software Engineer Internship (2027 Start),internship,Tech,2027,"London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",,https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002
 2026-12-12,Nomura,bank,2027 - Discover Nomura Programme - Insight Programme,insight,Other,2027,London,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB
 2026-12-12,Nomura,bank,2027 - Investment Banking Off Cycle Internship – Paris (January start),internship,Other,2027,Paris,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1429-2027-Investment-Banking-Off-Cycle-Internship-Paris-January-start/en-GB
 2026-12-12,Nomura,bank,2027 - Working Student Internal Audit - Frankfurt,internship,Other,2027,Frankfurt,,https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1583-2027-Working-Student-Internal-Audit-Frankfurt/en-GB
@@ -216,12 +214,12 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Jane Street,prop,Linux Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8626146002/
 2026-12-12,Jane Street,prop,Linux Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8651286002/
 2026-12-12,Jane Street,prop,Machine Learning Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8648474002/
-2026-12-12,Jane Street,prop,Machine Learning Researcher,graduate,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8576931002/
 2026-12-12,Jane Street,prop,Machine Learning Researcher,internship,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8594416002/
-2026-12-12,Jane Street,prop,Quantitative Researcher,graduate,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8600948002/
+2026-12-12,Jane Street,prop,Machine Learning Researcher,graduate,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8576931002/
 2026-12-12,Jane Street,prop,Quantitative Researcher,internship,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8474416002/
-2026-12-12,Jane Street,prop,Quantitative Trader,internship,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8474407002/
+2026-12-12,Jane Street,prop,Quantitative Researcher,graduate,Quant,,London,,https://www.janestreet.com/join-jane-street/position/8600948002/
 2026-12-12,Jane Street,prop,Quantitative Trader,graduate,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8576270002/
+2026-12-12,Jane Street,prop,Quantitative Trader,internship,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8474407002/
 2026-12-12,Jane Street,prop,Sales and Trading,internship,Trading,,London,,https://www.janestreet.com/join-jane-street/position/8537797002/
 2026-12-12,Jane Street,prop,Software Engineer,internship,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8589868002/
 2026-12-12,Jane Street,prop,Software Engineer,graduate,Tech,,London,,https://www.janestreet.com/join-jane-street/position/8647260002/
@@ -391,8 +389,8 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7862011
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8278361
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7770955
-2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8213037
 2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8156203
+2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8213037
 2026-12-12,Flow Traders,prop,PhD Graduate Quantitative Researcher,phd,Quant,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8266897
 2026-12-12,Five Rings,prop,Campus Full Time 2027 - Quantitative Trader - Amsterdam,graduate,Trading,2027,"Amsterdam; Amsterdam, North Holland, Netherlands",,https://job-boards.greenhouse.io/fiveringsllc/jobs/5344213008
 2026-12-12,Five Rings,prop,Campus Full Time 2027 - Quantitative Trader - London,graduate,Trading,2027,"London; City of London, England, United Kingdom",,https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008
