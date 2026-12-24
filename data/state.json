@@ -162,6 +162,30 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
+"63cdfc766def": {
+"id": "63cdfc766def",
+"firm": "Brevan Howard",
+"ft": "hedge fund",
+"title": "3 – 6 Month Off Cycle Internship",
+"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
+"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
+"countries": [
+"Switzerland",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-15",
+"src": "Brevan Howard#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24"
+},
 "1e265117b6cb": {
 "id": "1e265117b6cb",
 "firm": "Brevan Howard",
@@ -204,30 +228,6 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-09-07",
-"src": "Brevan Howard#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"63cdfc766def": {
-"id": "63cdfc766def",
-"firm": "Brevan Howard",
-"ft": "hedge fund",
-"title": "3 – 6 Month Off Cycle Internship",
-"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
-"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
-"countries": [
-"Switzerland",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-15",
 "src": "Brevan Howard#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
@@ -6112,13 +6112,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
-"4ab0227f7231": {
-"id": "4ab0227f7231",
+"8eed6d576630": {
+"id": "8eed6d576630",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) in der Corporate Bank 2027",
-"url": "https://db.recsolu.com/external/requisitions/Ie-w1WKyVdNBw0qNF9xieg",
-"loc": "deutschlandweit, Deutschland",
+"title": "Das Deutsche Bank Praktikum (d/m/w) im Chief Financial Office 2027",
+"url": "https://db.recsolu.com/external/requisitions/_l7ci-9XzuOP4hiWBD5QkQ",
+"loc": "Frankfurt am Main, Deutschland",
 "countries": [
 "Germany"
 ],
@@ -6135,13 +6135,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
-"8eed6d576630": {
-"id": "8eed6d576630",
+"4ab0227f7231": {
+"id": "4ab0227f7231",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) im Chief Financial Office 2027",
-"url": "https://db.recsolu.com/external/requisitions/_l7ci-9XzuOP4hiWBD5QkQ",
-"loc": "Frankfurt am Main, Deutschland",
+"title": "Das Deutsche Bank Praktikum (d/m/w) in der Corporate Bank 2027",
+"url": "https://db.recsolu.com/external/requisitions/Ie-w1WKyVdNBw0qNF9xieg",
+"loc": "deutschlandweit, Deutschland",
 "countries": [
 "Germany"
 ],
@@ -6276,29 +6276,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
-"bd62818f61e2": {
-"id": "bd62818f61e2",
-"firm": "Deutsche Bank",
-"ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
-"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
-"loc": "Mehrere Standorte, Deutschland",
-"countries": [
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-09-01",
-"src": "Deutsche Bank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
 "4dfb1867b81e": {
 "id": "4dfb1867b81e",
 "firm": "Deutsche Bank",
@@ -6359,6 +6336,29 @@
 "fn": "Tech",
 "tags": [
 "Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-01",
+"src": "Deutsche Bank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24"
+},
+"bd62818f61e2": {
+"id": "bd62818f61e2",
+"firm": "Deutsche Bank",
+"ft": "bank",
+"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
+"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
+"loc": "Mehrere Standorte, Deutschland",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
 ],
 "start": "2027",
 "ty": "2027",
@@ -6485,6 +6485,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
+"77fc47eb4d53": {
+"id": "77fc47eb4d53",
+"firm": "Deutsche Bank",
+"ft": "bank",
+"title": "Deutsche Bank Graduate Programme (f/m/x) in Berlin Technology Centre 2027",
+"url": "https://db.recsolu.com/external/requisitions/0GUHhntQE2SJx8mR8ZJvug",
+"loc": "Berlin, Deutschland",
+"countries": [
+"Germany"
+],
+"type": "graduate",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-31",
+"src": "Deutsche Bank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24"
+},
 "e9b71191dec7": {
 "id": "e9b71191dec7",
 "firm": "Deutsche Bank",
@@ -6522,29 +6545,6 @@
 "fn": "Other",
 "tags": [
 "Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-31",
-"src": "Deutsche Bank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"77fc47eb4d53": {
-"id": "77fc47eb4d53",
-"firm": "Deutsche Bank",
-"ft": "bank",
-"title": "Deutsche Bank Graduate Programme (f/m/x) in Berlin Technology Centre 2027",
-"url": "https://db.recsolu.com/external/requisitions/0GUHhntQE2SJx8mR8ZJvug",
-"loc": "Berlin, Deutschland",
-"countries": [
-"Germany"
-],
-"type": "graduate",
-"fn": "Tech",
-"tags": [
-"Tech"
 ],
 "start": "2027",
 "ty": "2027",
@@ -7062,30 +7062,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
-"4d859ade53e5": {
-"id": "4d859ade53e5",
-"firm": "Flow Traders",
-"ft": "prop",
-"title": "PhD Graduate Quantitative Researcher",
-"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
-"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
-"countries": [
-"Netherlands"
-],
-"type": "phd",
-"fn": "Quant",
-"tags": [
-"Quant",
-"Trading"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-18",
-"src": "Flow Traders#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
 "300a57f387fc": {
 "id": "300a57f387fc",
 "firm": "Flow Traders",
@@ -7106,6 +7082,30 @@
 "ty": "",
 "deadline": "",
 "posted": "2026-08-25",
+"src": "Flow Traders#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24"
+},
+"4d859ade53e5": {
+"id": "4d859ade53e5",
+"firm": "Flow Traders",
+"ft": "prop",
+"title": "PhD Graduate Quantitative Researcher",
+"url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
+"loc": "Amsterdam office; Amsterdam, Noord-Holland, Netherlands",
+"countries": [
+"Netherlands"
+],
+"type": "phd",
+"fn": "Quant",
+"tags": [
+"Quant",
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-18",
 "src": "Flow Traders#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
@@ -9165,213 +9165,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
-"95cd40f7e01c": {
-"id": "95cd40f7e01c",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Global Private Bank - Advisor Analyst Training Program - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773771",
-"loc": "LONDON, LONDON, United Kingdom; EDINBURGH, MIDLOTHIAN, United Kingdom; MANCHESTER, LANCASHIRE, United Kingdom",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-12-16",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-19",
-"last_seen": "2026-12-24"
-},
-"8e9e952f36b2": {
-"id": "8e9e952f36b2",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship - Stockholm",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210739544",
-"loc": "STOCKHOLM, STOCKHOLM, Sweden",
-"countries": [
-"Sweden"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-12-10",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"3940ebd95000": {
-"id": "3940ebd95000",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813508",
-"loc": "LONDON, LONDON, United Kingdom; GB",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-12-08",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"b144171e08d8": {
-"id": "b144171e08d8",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 – Firmwide – Switzerland Working Student – Asset Management Sales Support - Geneva",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813506",
-"loc": "Geneve, GE, Switzerland",
-"countries": [
-"Switzerland"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-12-04",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"1f6978d17470": {
-"id": "1f6978d17470",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Global Private Bank - Advisor Analyst Training Program - Geneva",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773747",
-"loc": "Geneve, GE, Switzerland",
-"countries": [
-"Switzerland"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-11-24",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"e0cb3b1b47b7": {
-"id": "e0cb3b1b47b7",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Applied Research Internship - Associate Program",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824",
-"loc": "LONDON, United Kingdom; GB",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-12-21",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-21",
-"last_seen": "2026-12-24"
-},
-"7f3487bfa85c": {
-"id": "7f3487bfa85c",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 AI Research Associate Program - Internship",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615",
-"loc": "LONDON, United Kingdom; GB",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Macro & research",
-"tags": [
-"Macro & research"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-10-15",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"1a18c3fd46b9": {
-"id": "1a18c3fd46b9",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Asset & Wealth Management U.S. Private Bank MBA Summer Associate Program",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210777867",
-"loc": "Birmingham, MI, United States",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-08-26",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
-"5844695fdbc6": {
-"id": "5844695fdbc6",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Global Private Bank Advisor Program (Full-time Analyst) - US Private Bank",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210763421",
-"loc": "Birmingham, MI, United States",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-07-10",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-24"
-},
 "75d64a0b4ae1": {
 "id": "75d64a0b4ae1",
 "firm": "Jane Street",
@@ -11247,16 +11040,16 @@
 "first_seen": "2026-12-18",
 "last_seen": "2026-12-24"
 },
-"57cfcba5476d": {
-"id": "57cfcba5476d",
+"f0a87d7fd222": {
+"id": "f0a87d7fd222",
 "firm": "Optiver",
 "ft": "prop",
 "title": "Software Engineer Internship (2027 Start)",
-"url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
-"loc": "London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",
+"url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+"loc": "Amsterdam, North Holland, Netherlands; Amsterdam; London",
 "countries": [
-"United Kingdom",
-"Netherlands"
+"Netherlands",
+"United Kingdom"
 ],
 "type": "internship",
 "fn": "Tech",
@@ -11271,16 +11064,16 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
 },
-"f0a87d7fd222": {
-"id": "f0a87d7fd222",
+"57cfcba5476d": {
+"id": "57cfcba5476d",
 "firm": "Optiver",
 "ft": "prop",
 "title": "Software Engineer Internship (2027 Start)",
-"url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
-"loc": "Amsterdam, North Holland, Netherlands; Amsterdam; London",
+"url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
+"loc": "London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",
 "countries": [
-"Netherlands",
-"United Kingdom"
+"United Kingdom",
+"Netherlands"
 ],
 "type": "internship",
 "fn": "Tech",
@@ -12969,6 +12762,222 @@
 "src": "Winton#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-24"
+},
+"95cd40f7e01c": {
+"id": "95cd40f7e01c",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Global Private Bank - Advisor Analyst Training Program - London",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773771",
+"loc": "LONDON, LONDON, United Kingdom; EDINBURGH, MIDLOTHIAN, United Kingdom; MANCHESTER, LANCASHIRE, United Kingdom",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-12-16",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-19",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"8e9e952f36b2": {
+"id": "8e9e952f36b2",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship - Stockholm",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210739544",
+"loc": "STOCKHOLM, STOCKHOLM, Sweden",
+"countries": [
+"Sweden"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-12-10",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"3940ebd95000": {
+"id": "3940ebd95000",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813508",
+"loc": "LONDON, LONDON, United Kingdom; GB",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-12-08",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"b144171e08d8": {
+"id": "b144171e08d8",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 – Firmwide – Switzerland Working Student – Asset Management Sales Support - Geneva",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813506",
+"loc": "Geneve, GE, Switzerland",
+"countries": [
+"Switzerland"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-12-04",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"1f6978d17470": {
+"id": "1f6978d17470",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Global Private Bank - Advisor Analyst Training Program - Geneva",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773747",
+"loc": "Geneve, GE, Switzerland",
+"countries": [
+"Switzerland"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-11-24",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"e0cb3b1b47b7": {
+"id": "e0cb3b1b47b7",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Applied Research Internship - Associate Program",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824",
+"loc": "LONDON, United Kingdom; GB",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-12-21",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-21",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"7f3487bfa85c": {
+"id": "7f3487bfa85c",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 AI Research Associate Program - Internship",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615",
+"loc": "LONDON, United Kingdom; GB",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Macro & research",
+"tags": [
+"Macro & research"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-10-15",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"1a18c3fd46b9": {
+"id": "1a18c3fd46b9",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Asset & Wealth Management U.S. Private Bank MBA Summer Associate Program",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210777867",
+"loc": "Birmingham, MI, United States",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-08-26",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
+},
+"5844695fdbc6": {
+"id": "5844695fdbc6",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Global Private Bank Advisor Program (Full-time Analyst) - US Private Bank",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210763421",
+"loc": "Birmingham, MI, United States",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-07-10",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-24",
+"stale": true
 },
 "ae012deab9c5": {
 "id": "ae012deab9c5",
