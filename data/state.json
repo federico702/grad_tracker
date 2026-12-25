@@ -6253,29 +6253,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-25"
 },
-"bd62818f61e2": {
-"id": "bd62818f61e2",
-"firm": "Deutsche Bank",
-"ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
-"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
-"loc": "Mehrere Standorte, Deutschland",
-"countries": [
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-09-01",
-"src": "Deutsche Bank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-25"
-},
 "4dfb1867b81e": {
 "id": "4dfb1867b81e",
 "firm": "Deutsche Bank",
@@ -6336,6 +6313,29 @@
 "fn": "Tech",
 "tags": [
 "Tech"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-01",
+"src": "Deutsche Bank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-25"
+},
+"bd62818f61e2": {
+"id": "bd62818f61e2",
+"firm": "Deutsche Bank",
+"ft": "bank",
+"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
+"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
+"loc": "Mehrere Standorte, Deutschland",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
 ],
 "start": "2027",
 "ty": "2027",
@@ -8842,6 +8842,52 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-25"
 },
+"489c4fa5c92c": {
+"id": "489c4fa5c92c",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "AI-Augmented Developer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
+"loc": "Milano - Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-25"
+},
+"179e638402c2": {
+"id": "179e638402c2",
+"firm": "Intesa Sanpaolo",
+"ft": "bank",
+"title": "AI Prompt Engineer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
+"loc": "Milano - Torino, IT",
+"countries": [
+"Italy"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Intesa Sanpaolo#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-25"
+},
 "2f9ac4f4eabe": {
 "id": "2f9ac4f4eabe",
 "firm": "Intesa Sanpaolo",
@@ -8995,52 +9041,6 @@
 "fn": "Other",
 "tags": [
 "Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-25"
-},
-"179e638402c2": {
-"id": "179e638402c2",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "AI Prompt Engineer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
-"loc": "Milano - Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Intesa Sanpaolo#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-25"
-},
-"489c4fa5c92c": {
-"id": "489c4fa5c92c",
-"firm": "Intesa Sanpaolo",
-"ft": "bank",
-"title": "AI-Augmented Developer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
-"loc": "Milano - Torino, IT",
-"countries": [
-"Italy"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
 ],
 "start": "",
 "ty": "",
