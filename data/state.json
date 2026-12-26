@@ -162,30 +162,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-26"
 },
-"63cdfc766def": {
-"id": "63cdfc766def",
-"firm": "Brevan Howard",
-"ft": "hedge fund",
-"title": "3 – 6 Month Off Cycle Internship",
-"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
-"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
-"countries": [
-"Switzerland",
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "2026-09-15",
-"src": "Brevan Howard#0",
-"first_seen": "2026-12-12",
-"last_seen": "2026-12-26"
-},
 "1e265117b6cb": {
 "id": "1e265117b6cb",
 "firm": "Brevan Howard",
@@ -228,6 +204,30 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-09-07",
+"src": "Brevan Howard#0",
+"first_seen": "2026-12-12",
+"last_seen": "2026-12-26"
+},
+"63cdfc766def": {
+"id": "63cdfc766def",
+"firm": "Brevan Howard",
+"ft": "hedge fund",
+"title": "3 – 6 Month Off Cycle Internship",
+"url": "https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship",
+"loc": "Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",
+"countries": [
+"Switzerland",
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "2026-09-15",
 "src": "Brevan Howard#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-26"
@@ -6089,13 +6089,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-26"
 },
-"4ab0227f7231": {
-"id": "4ab0227f7231",
+"8eed6d576630": {
+"id": "8eed6d576630",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) in der Corporate Bank 2027",
-"url": "https://db.recsolu.com/external/requisitions/Ie-w1WKyVdNBw0qNF9xieg",
-"loc": "deutschlandweit, Deutschland",
+"title": "Das Deutsche Bank Praktikum (d/m/w) im Chief Financial Office 2027",
+"url": "https://db.recsolu.com/external/requisitions/_l7ci-9XzuOP4hiWBD5QkQ",
+"loc": "Frankfurt am Main, Deutschland",
 "countries": [
 "Germany"
 ],
@@ -6112,13 +6112,13 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-26"
 },
-"8eed6d576630": {
-"id": "8eed6d576630",
+"4ab0227f7231": {
+"id": "4ab0227f7231",
 "firm": "Deutsche Bank",
 "ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) im Chief Financial Office 2027",
-"url": "https://db.recsolu.com/external/requisitions/_l7ci-9XzuOP4hiWBD5QkQ",
-"loc": "Frankfurt am Main, Deutschland",
+"title": "Das Deutsche Bank Praktikum (d/m/w) in der Corporate Bank 2027",
+"url": "https://db.recsolu.com/external/requisitions/Ie-w1WKyVdNBw0qNF9xieg",
+"loc": "deutschlandweit, Deutschland",
 "countries": [
 "Germany"
 ],
@@ -10902,16 +10902,16 @@
 "first_seen": "2026-12-18",
 "last_seen": "2026-12-26"
 },
-"f0a87d7fd222": {
-"id": "f0a87d7fd222",
+"57cfcba5476d": {
+"id": "57cfcba5476d",
 "firm": "Optiver",
 "ft": "prop",
 "title": "Software Engineer Internship (2027 Start)",
-"url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
-"loc": "Amsterdam, North Holland, Netherlands; Amsterdam; London",
+"url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
+"loc": "London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",
 "countries": [
-"Netherlands",
-"United Kingdom"
+"United Kingdom",
+"Netherlands"
 ],
 "type": "internship",
 "fn": "Tech",
@@ -10926,16 +10926,16 @@
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-26"
 },
-"57cfcba5476d": {
-"id": "57cfcba5476d",
+"f0a87d7fd222": {
+"id": "f0a87d7fd222",
 "firm": "Optiver",
 "ft": "prop",
 "title": "Software Engineer Internship (2027 Start)",
-"url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
-"loc": "London, England, United Kingdom; Amsterdam; Amsterdam, North Holland, Netherlands",
+"url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+"loc": "Amsterdam, North Holland, Netherlands; Amsterdam; London",
 "countries": [
-"United Kingdom",
-"Netherlands"
+"Netherlands",
+"United Kingdom"
 ],
 "type": "internship",
 "fn": "Tech",
