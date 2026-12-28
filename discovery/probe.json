@@ -17,14 +17,14 @@
   "firm": "Akuna Capital",
   "adapter": "greenhouse",
   "token": "akunacapital",
-  "jobs": 32,
+  "jobs": 31,
   "url": "https://boards-api.greenhouse.io/v1/boards/akunacapital/jobs"
  },
  {
   "firm": "Belvedere Trading",
   "adapter": "lever",
   "token": "belvederetrading",
-  "jobs": 8,
+  "jobs": 9,
   "url": "https://api.lever.co/v0/postings/belvederetrading?mode=json"
  },
  {
@@ -87,7 +87,7 @@
   "firm": "Hudson River Trading",
   "adapter": "greenhouse",
   "token": "wehrtyou",
-  "jobs": 81,
+  "jobs": 76,
   "url": "https://boards-api.greenhouse.io/v1/boards/wehrtyou/jobs"
  },
  {
@@ -101,21 +101,21 @@
   "firm": "Qube RT",
   "adapter": "greenhouse",
   "token": "quberesearchandtechnologies",
-  "jobs": 208,
+  "jobs": 204,
   "url": "https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs"
  },
  {
   "firm": "Jane Street",
   "adapter": "greenhouse",
   "token": "janestreet",
-  "jobs": 214,
+  "jobs": 212,
   "url": "https://boards-api.greenhouse.io/v1/boards/janestreet/jobs"
  },
  {
   "firm": "Man Group",
   "adapter": "greenhouse",
   "token": "mangroup",
-  "jobs": 54,
+  "jobs": 55,
   "url": "https://boards-api.greenhouse.io/v1/boards/mangroup/jobs"
  },
  {
@@ -129,14 +129,14 @@
   "firm": "Capstone",
   "adapter": "greenhouse",
   "token": "capstoneinvestmentadvisors",
-  "jobs": 6,
+  "jobs": 7,
   "url": "https://boards-api.greenhouse.io/v1/boards/capstoneinvestmentadvisors/jobs"
  },
  {
   "firm": "Graviton",
   "adapter": "greenhouse",
   "token": "gravitonresearchcapital",
-  "jobs": 19,
+  "jobs": 16,
   "url": "https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs"
  },
  {
@@ -185,21 +185,21 @@
   "firm": "B2C2",
   "adapter": "greenhouse",
   "token": "b2c2",
-  "jobs": 4,
+  "jobs": 5,
   "url": "https://boards-api.greenhouse.io/v1/boards/b2c2/jobs"
  },
  {
   "firm": "Flow Traders",
   "adapter": "greenhouse",
   "token": "flowtraders",
-  "jobs": 41,
+  "jobs": 42,
   "url": "https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs"
  },
  {
   "firm": "Virtu",
   "adapter": "greenhouse",
   "token": "virtu",
-  "jobs": 40,
+  "jobs": 39,
   "url": "https://boards-api.greenhouse.io/v1/boards/virtu/jobs"
  }
 ]
