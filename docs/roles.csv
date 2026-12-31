@@ -1,4 +1,5 @@
 first_seen,firm,firm_type,title,type,function,start,location,deadline,url
+2026-12-31,ING,bank,Stagiaire Marketing ING Private Banking,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/stagiaire-marketing-ing-private-banking/3121/48249965248
 2026-12-30,SMBC,bank,Student Intern | Corporate and Investmentbanking | MADRID (m/f/d),internship,Other,,"Madrid, M, ES, 28020;   Madrid, M, ES, 28020 Madrid, M, ES, 28020",,https://careersemea.smbcgroup.com/job/Madrid-Student-Intern-Corporate-and-Investmentbanking-MADRID-%28mfd%29-M-28020/1469864133/
 2026-12-30,ING,bank,INTERNSHIP - Risk Management,internship,Other,,"Luxembourg, Luxembourg",,https://careers.ing.com/en/job/luxembourg/internship-risk-management/3121/48221466624
 2026-12-30,ING,bank,Internship - Azure Devops CICD,internship,Tech,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-azure-devops-cicd/3121/48232141760
@@ -30,7 +31,6 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-21,J.P. Morgan,bank,2027 Applied Research Internship - Associate Program,internship,Macro & research,2027,"LONDON, United Kingdom; GB",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824
 2026-12-21,ING,bank,Internship - Mechanical Engineering - AI-Ready Data Centre Cooling,internship,Tech,,"Rotterdam, Netherlands",,https://careers.ing.com/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528
 2026-12-21,ING,bank,Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-robust-and-stable-evidence-retrieval-in-retrieval-augmented-generation/3121/47967441536
-2026-12-21,ING,bank,Internship - Generative AI Product Testing,internship,Other,,"Amsterdam, Netherlands",,https://careers.ing.com/en/job/amsterdam/internship-generative-ai-product-testing/3121/47967440576
 2026-12-21,ING,bank,Praktikant Transaction Service Sales – Wholesale Banking (w/m/d),internship,Other,,"Frankfurt am Main, Germany",,https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-service-sales-wholesale-banking-w-m-d/3121/43201372352
 2026-12-21,Commerzbank,bank,Praktikant*in im Bereich Digital Solutions & AI – Firmenkunden,internship,Other,,"Frankfurt am Main, Germany",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63298
 2026-12-21,Commerzbank,bank,Vocational Trainee,graduate,Macro & research,,"London, United Kingdom",,https://jobs.commerzbank.com/index.php?ac=jobad&id=63469
@@ -231,9 +231,9 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,J.P. Morgan,bank,2027 AI Research Associate Program - Internship,internship,Macro & research,2027,"LONDON, United Kingdom; GB",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615
 2026-12-12,J.P. Morgan,bank,2027 Asset & Wealth Management U.S. Private Bank MBA Summer Associate Program,internship,Other,2027,"Birmingham, MI, United States",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210777867
 2026-12-12,J.P. Morgan,bank,2027 Global Private Bank Advisor Program (Full-time Analyst) - US Private Bank,graduate,Other,2027,"Birmingham, MI, United States",,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210763421
-2026-12-12,Intesa Sanpaolo,bank,Anti Financial Crime - Stage extracurricolare,internship,Other,,"Torino/Milano, IT",,https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/
 2026-12-12,Intesa Sanpaolo,bank,Cyber and Infrastructure Security Audit - Stage extra curriculare,internship,Tech,,"Milano/Torino, IT",,https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/
 2026-12-12,Intesa Sanpaolo,bank,"Audit AI, Digital Innovation & Training - Stage extra curriculare",internship,Other,,"Milano/Torino/Brescia/Bologna, IT",,https://jobs.intesasanpaolo.com/job/MilanoTorinoBresciaBologna-Audit-AI%2C-Digital-Innovation-&-Training-Stage-extra-curriculare/1434986533/
+2026-12-12,Intesa Sanpaolo,bank,Anti Financial Crime - Stage extracurricolare,internship,Other,,"Torino/Milano, IT",,https://jobs.intesasanpaolo.com/job/TorinoMilano-Anti-Financial-Crime-Stage-extracurricolare/1462134133/
 2026-12-12,Intesa Sanpaolo,bank,AI Prompt Engineer - Stage extra curriculare,internship,Tech,,"Milano - Torino, IT",,https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/
 2026-12-12,Intesa Sanpaolo,bank,AI-Augmented Developer - Stage extra curriculare,internship,Tech,,"Milano - Torino, IT",,https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/
 2026-12-12,Intesa Sanpaolo,bank,AI & Data Junior,graduate,Other,,"Torino, Brescia, Bergamo, IT; Torino%2C Brescia%2C Bergamo AI & Data Junior 1464593833 ",,https://jobs.intesasanpaolo.com/job/Torino%2C-Brescia%2C-Bergamo-AI-&-Data-Junior/1464593833/
@@ -369,10 +369,10 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,GSA Capital,hedge fund,Quantitative Researcher - Intern,internship,Quant,,"London, New York; London; London, Greater London, England, United Kingdom",,https://job-boards.greenhouse.io/gsacapital/jobs/8570661002
 2026-12-12,GSA Capital,hedge fund,Software Developer - Intern,internship,Tech,,"London; London, Greater London, England, United Kingdom",,https://job-boards.greenhouse.io/gsacapital/jobs/8570668002
 2026-12-12,GSA Capital,hedge fund,Women in Trading & Technology Insight Programme - 2027,insight,Tech,2027,"London; London, Greater London, England, United Kingdom",rolling,https://job-boards.greenhouse.io/gsacapital/jobs/8518528002
-2026-12-12,G-Research,prop,Machine Learning Research Internship,internship,Quant,,Europe,,https://www.gresearch.com/vacancies/machine-learning-research-internship/
-2026-12-12,G-Research,prop,Natural Language Processing Internship,internship,Other,,Europe,,https://www.gresearch.com/vacancies/natural-language-processing-internship/
 2026-12-12,G-Research,prop,Quant Research Internship,internship,Quant,,Europe,,https://www.gresearch.com/vacancies/quant-research-internship/
 2026-12-12,G-Research,prop,Data Science Internship,internship,Quant,,Europe,,https://www.gresearch.com/vacancies/data-science-internship/
+2026-12-12,G-Research,prop,Machine Learning Research Internship,internship,Quant,,Europe,,https://www.gresearch.com/vacancies/machine-learning-research-internship/
+2026-12-12,G-Research,prop,Natural Language Processing Internship,internship,Other,,Europe,,https://www.gresearch.com/vacancies/natural-language-processing-internship/
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam; Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/8278361
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7862011
 2026-12-12,Flow Traders,prop,Digital Assets Trader,graduate,Trading,,"Amsterdam office; Amsterdam, Noord-Holland, Netherlands",,https://job-boards.greenhouse.io/flowtraders/jobs/7770955
@@ -637,9 +637,9 @@ first_seen,firm,firm_type,title,type,function,start,location,deadline,url
 2026-12-12,Capula,hedge fund,Capula Analyst Programme,graduate,Other,,"London, United Kingdom",,https://apply.workable.com/j/7603F96755
 2026-12-12,Capula,hedge fund,Quantitative Strategist (PhD),phd,Quant,,"London, United Kingdom",,https://apply.workable.com/j/9582487D5F
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program – QIS, London",internship,Other,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101633/2027-Summer-Internship-Program-QIS-London
+2026-12-12,Brevan Howard,hedge fund,3 – 6 Month Off Cycle Internship,internship,Other,,"Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program - AI & Quantitative Analyst, London",internship,Quant,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101605/2027-Summer-Internship-Program-AI-Quantitative-Analyst-London
 2026-12-12,Brevan Howard,hedge fund,"2027 Summer Internship Program – Trading, London",internship,Trading,2027,"London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101584/2027-Summer-Internship-Program-Trading-London
-2026-12-12,Brevan Howard,hedge fund,3 – 6 Month Off Cycle Internship,internship,Other,,"Geneva, Geneva, Switzerland; Geneva, Switzerland; London, United Kingdom",,https://careers.brevanhoward.com/gb/en/job/JR101609/3-6-Month-Off-Cycle-Internship
 2026-12-12,BlackRock,asset manager,2027 Full-Time Analyst Program - EMEA,graduate,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-full-time-analyst-program-emea/45831/97150826656
 2026-12-12,BlackRock,asset manager,2027 Summer Internship Program - EMEA,internship,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672
 2026-12-12,BlackRock,asset manager,2027 Placement Program - EMEA,internship,Other,2027,"London, England",,https://careers.blackrock.com/job/london/2027-placement-program-emea/45831/97150826704
