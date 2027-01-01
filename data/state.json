@@ -24,29 +24,6 @@
 "first_seen": "2026-12-12",
 "last_seen": "2027-01-01"
 },
-"e54f0ca18fd3": {
-"id": "e54f0ca18fd3",
-"firm": "BlackRock",
-"ft": "asset manager",
-"title": "2027 Summer Internship Program - EMEA",
-"url": "https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672",
-"loc": "London, England",
-"countries": [
-"United Kingdom"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "BlackRock#0",
-"first_seen": "2026-12-12",
-"last_seen": "2027-01-01"
-},
 "97fe7dec03e3": {
 "id": "97fe7dec03e3",
 "firm": "BlackRock",
@@ -6230,6 +6207,29 @@
 "first_seen": "2026-12-12",
 "last_seen": "2027-01-01"
 },
+"bd62818f61e2": {
+"id": "bd62818f61e2",
+"firm": "Deutsche Bank",
+"ft": "bank",
+"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
+"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
+"loc": "Mehrere Standorte, Deutschland",
+"countries": [
+"Germany"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-09-01",
+"src": "Deutsche Bank#0",
+"first_seen": "2026-12-12",
+"last_seen": "2027-01-01"
+},
 "4dfb1867b81e": {
 "id": "4dfb1867b81e",
 "firm": "Deutsche Bank",
@@ -6290,29 +6290,6 @@
 "fn": "Tech",
 "tags": [
 "Tech"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-09-01",
-"src": "Deutsche Bank#0",
-"first_seen": "2026-12-12",
-"last_seen": "2027-01-01"
-},
-"bd62818f61e2": {
-"id": "bd62818f61e2",
-"firm": "Deutsche Bank",
-"ft": "bank",
-"title": "Das Deutsche Bank Praktikum (d/m/w) in Legal 2027",
-"url": "https://db.recsolu.com/external/requisitions/9_UPyvsB_H-n_7paYd7l1Q",
-"loc": "Mehrere Standorte, Deutschland",
-"countries": [
-"Germany"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
 ],
 "start": "2027",
 "ty": "2027",
@@ -6715,29 +6692,6 @@
 "first_seen": "2026-12-19",
 "last_seen": "2027-01-01"
 },
-"f4b4be089cea": {
-"id": "f4b4be089cea",
-"firm": "Fidelity International",
-"ft": "asset manager",
-"title": "Client Relationship Intern",
-"url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1454-Client-Relationship-Intern/en-GB",
-"loc": "Europe",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Fidelity International#1",
-"first_seen": "2026-12-19",
-"last_seen": "2027-01-01"
-},
 "a6956ce1f705": {
 "id": "a6956ce1f705",
 "firm": "Fidelity International",
@@ -6778,52 +6732,6 @@
 ],
 "start": "2027",
 "ty": "2027",
-"deadline": "",
-"posted": "",
-"src": "Fidelity International#1",
-"first_seen": "2026-12-19",
-"last_seen": "2027-01-01"
-},
-"e14cfa683009": {
-"id": "e14cfa683009",
-"firm": "Fidelity International",
-"ft": "asset manager",
-"title": "Real Estate Working Student",
-"url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1446-Real-Estate-Working-Student/en-GB",
-"loc": "Europe",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "Fidelity International#1",
-"first_seen": "2026-12-19",
-"last_seen": "2027-01-01"
-},
-"c3162c265b7d": {
-"id": "c3162c265b7d",
-"firm": "Fidelity International",
-"ft": "asset manager",
-"title": "Working Student IT Delivery",
-"url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1445-Working-Student-IT-Delivery/en-GB",
-"loc": "Europe",
-"countries": [
-"Europe"
-],
-"type": "internship",
-"fn": "Tech",
-"tags": [
-"Tech"
-],
-"start": "",
-"ty": "",
 "deadline": "",
 "posted": "",
 "src": "Fidelity International#1",
@@ -8819,12 +8727,12 @@
 "first_seen": "2026-12-12",
 "last_seen": "2027-01-01"
 },
-"179e638402c2": {
-"id": "179e638402c2",
+"489c4fa5c92c": {
+"id": "489c4fa5c92c",
 "firm": "Intesa Sanpaolo",
 "ft": "bank",
-"title": "AI Prompt Engineer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
+"title": "AI-Augmented Developer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
 "loc": "Milano - Torino, IT",
 "countries": [
 "Italy"
@@ -8842,12 +8750,12 @@
 "first_seen": "2026-12-12",
 "last_seen": "2027-01-01"
 },
-"489c4fa5c92c": {
-"id": "489c4fa5c92c",
+"179e638402c2": {
+"id": "179e638402c2",
 "firm": "Intesa Sanpaolo",
 "ft": "bank",
-"title": "AI-Augmented Developer - Stage extra curriculare",
-"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
+"title": "AI Prompt Engineer - Stage extra curriculare",
+"url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
 "loc": "Milano - Torino, IT",
 "countries": [
 "Italy"
@@ -9160,29 +9068,6 @@
 "ty": "2027",
 "deadline": "",
 "posted": "2026-08-26",
-"src": "J.P. Morgan#0",
-"first_seen": "2026-12-12",
-"last_seen": "2027-01-01"
-},
-"5844695fdbc6": {
-"id": "5844695fdbc6",
-"firm": "J.P. Morgan",
-"ft": "bank",
-"title": "2027 Global Private Bank Advisor Program (Full-time Analyst) - US Private Bank",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210763421",
-"loc": "Birmingham, MI, United States",
-"countries": [
-"United Kingdom"
-],
-"type": "graduate",
-"fn": "Other",
-"tags": [
-"Other"
-],
-"start": "2027",
-"ty": "2027",
-"deadline": "",
-"posted": "2026-07-10",
 "src": "J.P. Morgan#0",
 "first_seen": "2026-12-12",
 "last_seen": "2027-01-01"
@@ -11617,6 +11502,29 @@
 "first_seen": "2026-12-18",
 "last_seen": "2027-01-01"
 },
+"616e69a6b4f2": {
+"id": "616e69a6b4f2",
+"firm": "SMBC",
+"ft": "bank",
+"title": "Structured Finance Intern (m/f/d)",
+"url": "https://careersemea.smbcgroup.com/job/Madrid-Structured-Finance-Intern-%28mfd%29-28020/1454324833/",
+"loc": "Madrid, ES, 28020;   Madrid, ES, 28020 Madrid, ES, 28020; Madrid Structured Finance Intern %28mfd%29 28020 1454324833 ",
+"countries": [
+"Spain"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Trading"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "SMBC#0",
+"first_seen": "2026-12-12",
+"last_seen": "2027-01-01"
+},
 "25e502fdf04e": {
 "id": "25e502fdf04e",
 "firm": "SMBC",
@@ -11700,29 +11608,6 @@
 "fn": "Other",
 "tags": [
 "Macro & research"
-],
-"start": "",
-"ty": "",
-"deadline": "",
-"posted": "",
-"src": "SMBC#0",
-"first_seen": "2026-12-12",
-"last_seen": "2027-01-01"
-},
-"616e69a6b4f2": {
-"id": "616e69a6b4f2",
-"firm": "SMBC",
-"ft": "bank",
-"title": "Structured Finance Intern (m/f/d)",
-"url": "https://careersemea.smbcgroup.com/job/Madrid-Structured-Finance-Intern-%28mfd%29-28020/1454324833/",
-"loc": "Madrid, ES, 28020;   Madrid, ES, 28020 Madrid, ES, 28020; Madrid Structured Finance Intern %28mfd%29 28020 1454324833 ",
-"countries": [
-"Spain"
-],
-"type": "internship",
-"fn": "Other",
-"tags": [
-"Trading"
 ],
 "start": "",
 "ty": "",
@@ -14492,6 +14377,126 @@
 "src": "Goldman Sachs#0",
 "first_seen": "2026-12-12",
 "last_seen": "2026-12-31"
+},
+"e54f0ca18fd3": {
+"id": "e54f0ca18fd3",
+"firm": "BlackRock",
+"ft": "asset manager",
+"title": "2027 Summer Internship Program - EMEA",
+"url": "https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672",
+"loc": "London, England",
+"countries": [
+"United Kingdom"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "",
+"src": "BlackRock#0",
+"first_seen": "2026-12-12",
+"last_seen": "2027-01-01",
+"closed": "2027-01-01"
+},
+"f4b4be089cea": {
+"id": "f4b4be089cea",
+"firm": "Fidelity International",
+"ft": "asset manager",
+"title": "Client Relationship Intern",
+"url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1454-Client-Relationship-Intern/en-GB",
+"loc": "Europe",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Fidelity International#1",
+"first_seen": "2026-12-19",
+"last_seen": "2027-01-01",
+"closed": "2027-01-01"
+},
+"e14cfa683009": {
+"id": "e14cfa683009",
+"firm": "Fidelity International",
+"ft": "asset manager",
+"title": "Real Estate Working Student",
+"url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1446-Real-Estate-Working-Student/en-GB",
+"loc": "Europe",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Fidelity International#1",
+"first_seen": "2026-12-19",
+"last_seen": "2027-01-01",
+"closed": "2027-01-01"
+},
+"c3162c265b7d": {
+"id": "c3162c265b7d",
+"firm": "Fidelity International",
+"ft": "asset manager",
+"title": "Working Student IT Delivery",
+"url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1445-Working-Student-IT-Delivery/en-GB",
+"loc": "Europe",
+"countries": [
+"Europe"
+],
+"type": "internship",
+"fn": "Tech",
+"tags": [
+"Tech"
+],
+"start": "",
+"ty": "",
+"deadline": "",
+"posted": "",
+"src": "Fidelity International#1",
+"first_seen": "2026-12-19",
+"last_seen": "2027-01-01",
+"closed": "2027-01-01"
+},
+"5844695fdbc6": {
+"id": "5844695fdbc6",
+"firm": "J.P. Morgan",
+"ft": "bank",
+"title": "2027 Global Private Bank Advisor Program (Full-time Analyst) - US Private Bank",
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210763421",
+"loc": "Birmingham, MI, United States",
+"countries": [
+"United Kingdom"
+],
+"type": "graduate",
+"fn": "Other",
+"tags": [
+"Other"
+],
+"start": "2027",
+"ty": "2027",
+"deadline": "",
+"posted": "2026-07-10",
+"src": "J.P. Morgan#0",
+"first_seen": "2026-12-12",
+"last_seen": "2027-01-01",
+"closed": "2027-01-01"
 },
 "fff5dafc18ec": {
 "id": "fff5dafc18ec",
